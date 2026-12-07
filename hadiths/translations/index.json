@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "updatedAt": "2026-12-07T14:49:51.7685527+00:00",
-  "contentHash": "0667d666d82edce08fe778886bed591970e838c6b7bb0ffbdeb55633de9d5429",
+  "version": "1.0.2",
+  "updatedAt": "2026-12-07T15:30:47.4762618+00:00",
+  "contentHash": "bfb2a85f4637a69cf0e0b3b365751c201dd71c8e4581bfa84616bffbf61ebc88",
   "translations": [
     {
       "id": "tr",
@@ -13,8 +13,8 @@
       "isDefaultForLanguage": true,
       "categoryCount": 433,
       "hadithCount": 2150,
-      "version": "1.0.1",
-      "contentHash": "8fa0d69d380a16b208c03bab7b7f25f2d234bb22c3db9fb4924c5edb09436b09",
+      "version": "1.0.2",
+      "contentHash": "3121e42d4dbbd51ddba898f94de7e0e857ba6d299acda53b1f02d54f6dd76e47",
       "file": "translations/tr.json"
     },
     {
