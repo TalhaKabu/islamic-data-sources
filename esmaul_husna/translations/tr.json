@@ -1,0 +1,605 @@
+{
+  "id": "tr",
+  "language": "tr",
+  "title": "Türkçe (Esmaül Hüsna)",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-17T14:08:44.818Z",
+  "contentHash": "d2289f6564953cf19d85dd1a2fb7ecc8d26496795c9e6774320f986fb5443678",
+  "nameCount": 99,
+  "items": [
+    {
+      "id": 1,
+      "name": "Allah",
+      "meaning": "Eşi ve benzeri olmayan, bütün kemal sıfatları kendinde toplayan tek ilah.",
+      "explanation": "Lafzatullah, bütün güzel isimlerin anlamlarını kendinde toplayan en kapsamlı özel isimdir. Kul bu ismi zikrettikçe tevhid bilinci güçlenir ve kalbi yalnızca O'na bağlanır."
+    },
+    {
+      "id": 2,
+      "name": "Er-Rahmân",
+      "meaning": "Dünyada mümin-kâfir ayırt etmeden bütün mahlukata merhamet eden.",
+      "explanation": "Sonsuz rahmetiyle tüm varlıkları kuşatan ve nimetlerini ayırt etmeksizin ihsan eden demektir. Bu ismi anan kul, tüm yaratılmışlara şefkat ve merhametle yaklaşır."
+    },
+    {
+      "id": 3,
+      "name": "Er-Rahîm",
+      "meaning": "Ahirette yalnızca müminlere sonsuz merhamet ve ikramda bulunan.",
+      "explanation": "İman edip salih amel işleyen kullarına özel rahmetiyle muamele eden ve onları bağışlayan demektir. Kalbe ümit, huzur ve şükür bilinci kazandırır."
+    },
+    {
+      "id": 4,
+      "name": "El-Melik",
+      "meaning": "Bütün kâinatın mutlak sahibi, tek hükümdarı ve yöneticisi.",
+      "explanation": "Mülkünde ortağı olmayan, dilediği gibi hükmeden mutlak egemenlik sahibidir. Bu ismi tefekkür eden kul, fani güçlere değil yalnızca Allah'a boyun eğer."
+    },
+    {
+      "id": 5,
+      "name": "El-Kuddûs",
+      "meaning": "Her türlü eksiklikten, kusurdan ve acizlikten münezzeh olan.",
+      "explanation": "Zatında, sıfatlarında ve fiillerinde mutlak kemal ve temizlik sahibidir. Kul bu isimle kalbini mânevî kirlerden arındırmaya gayret eder."
+    },
+    {
+      "id": 6,
+      "name": "Es-Selâm",
+      "meaning": "Her türlü eksiklikten uzak olan ve kullarına esenlik, huzur veren.",
+      "explanation": "Selamet ve barışın kaynağı olup kullarını tehlikelerden koruyan, cennette selamla karşılayandır. Bu ismi anmak kalbe sekinet ve güven verir."
+    },
+    {
+      "id": 7,
+      "name": "El-Mü'min",
+      "meaning": "Gönüllerde iman nurunu uyandıran, kullarına güven ve emniyet veren.",
+      "explanation": "Korkulardan emin kılan, vaadine sadık olan ve kullarına güven bahşedendir. Mümin kul da bu isimden nasibini alarak çevresine güven veren bir insan olur."
+    },
+    {
+      "id": 8,
+      "name": "El-Müheymin",
+      "meaning": "Bütün varlıkları görüp gözeten, koruyan ve her şeye şahit olan.",
+      "explanation": "Kâinattaki her hareketi ilmiyle kuşatan, koruyup kollayan mutlak gözetleyicidir. Kul her an Allah'ın gözetimi altında olduğu bilinciyle yaşar."
+    },
+    {
+      "id": 9,
+      "name": "El-Azîz",
+      "meaning": "Mutlak güç ve izzet sahibi, mağlup edilmesi imkânsız olan.",
+      "explanation": "Üstün kudretiyle her şeye galip gelen ve dilediğine izzet verendir. Gerçek onur ve gücün yalnızca Allah katında olduğunu hatırlatır."
+    },
+    {
+      "id": 10,
+      "name": "El-Cebbâr",
+      "meaning": "İradesini her şeyin üzerinde yürüten, kırık gönülleri onaran.",
+      "explanation": "Hem mutlak kudret sahibi hem de kırılan kalpleri ve eksikleri rahmetiyle saran, düzelten demektir. Mazlumlara teselli, gönüllere şifa kaynağıdır."
+    },
+    {
+      "id": 11,
+      "name": "El-Mütekebbir",
+      "meaning": "Büyüklük ve azamet yalnızca kendisine yakışan, yüceler yücesi.",
+      "explanation": "Kibriya ve azametin gerçek sahibi olup her türlü noksanlıktan yücedir. Bu ismi bilen kul, kibirden uzaklaşır ve tevazuyu kuşanır."
+    },
+    {
+      "id": 12,
+      "name": "El-Hâlık",
+      "meaning": "Her şeyi yoktan, örneksiz ve kusursuz bir ölçüyle yaratan.",
+      "explanation": "Varlıkları henüz yokken takdir edip varlık sahasına çıkarandır. Kâinattaki eşsiz düzeni tefekkür etmek kulun Rabbine olan hayranlığını artırır."
+    },
+    {
+      "id": 13,
+      "name": "El-Bâri'",
+      "meaning": "Varlıkları birbirine uyumlu, kusursuz ve eksiksiz olarak yaratan.",
+      "explanation": "Her canlıyı ve evrendeki her parçayı hikmetli bir ahenk içinde, kusursuzca var edendir. Yaratılıştaki denge ve uyumu işaret eder."
+    },
+    {
+      "id": 14,
+      "name": "El-Musavvir",
+      "meaning": "Her varlığa en güzel sureti, şekli ve özellikleri veren.",
+      "explanation": "Yarattığı her şeye kendine özgü bir biçim, güzellik ve kimlik kazandırandır. İnsanın ve tabiatın benzersiz estetiği bu ismin tecellisidir."
+    },
+    {
+      "id": 15,
+      "name": "El-Gaffâr",
+      "meaning": "Günahları tekrar tekrar örten ve çokça bağışlayan.",
+      "explanation": "Kullarının kusurlarını setreden, tövbe edenleri defalarca affeden sonsuz mağfiret sahibidir. Umutsuzluğa kapılmadan tövbeye yönelmeyi öğretir."
+    },
+    {
+      "id": 16,
+      "name": "El-Kahhâr",
+      "meaning": "Her şeye galip gelen, bütün varlıkları kudreti altında tutan.",
+      "explanation": "Mutlak hakimiyetiyle zalimleri ve tüm güçleri hükmü altına alan tek kudrettir. Kul nefsini terbiye etmek için bu ismin bilincine sığınır."
+    },
+    {
+      "id": 17,
+      "name": "El-Vehhâb",
+      "meaning": "Karşılıksız olarak bol bol nimet ve ihsanda bulunan.",
+      "explanation": "Hiçbir menfaat gözetmeden kullarına sonsuz lütuf, hidayet ve rızık bağışlayandır. Cömertlik ve gönül zenginliğinin ilahi kaynağıdır."
+    },
+    {
+      "id": 18,
+      "name": "Er-Rezzâk",
+      "meaning": "Bütün canlıların maddi ve manevi rızkını yaratan ve ulaştıran.",
+      "explanation": "Yeryüzündeki her canlının ihtiyacını eksiksiz karşılayan, rızkı kefil olandır. Kul sebeplere sarılırken rızık endişesinden kurtulup Rabbine tevekkül eder."
+    },
+    {
+      "id": 19,
+      "name": "El-Fettâh",
+      "meaning": "Her türlü müşkülü çözen, hayır ve rahmet kapılarını açan.",
+      "explanation": "Kapalı gönülleri hidayete, zorlukları kolaylığa açan ve hak ile batıl arasında adaletle hükmedendir. Darlık anlarında ferahlık için anılır."
+    },
+    {
+      "id": 20,
+      "name": "El-Alîm",
+      "meaning": "Gizli ve açık, geçmiş ve gelecek her şeyi eksiksiz bilen.",
+      "explanation": "İlmi her şeyi kuşatan, kalplerden geçen en ince düşüncelere dahi vakıf olandır. Kula ilim talep etme ve ihlasla yaşama şuuru verir."
+    },
+    {
+      "id": 21,
+      "name": "El-Kâbıd",
+      "meaning": "Hikmeti gereği rızkı, imkânı veya gönlü daraltan, ruhları kabzeden.",
+      "explanation": "Her şeyin ölçüsünü hikmetle belirleyen, imtihan ve terbiye amacıyla dilediğinde daraltandır. Genişlik de darlık da O'nun elindedir."
+    },
+    {
+      "id": 22,
+      "name": "El-Bâsıt",
+      "meaning": "Rahmetiyle rızkı, imkânı ve gönülleri genişletip ferahlatan.",
+      "explanation": "Kullarına bereket, sevinç ve gönül genişliği bahşedendir. Darlığın ardından gelen ferahlığın ve inşirahın sahibidir."
+    },
+    {
+      "id": 23,
+      "name": "El-Hâfıd",
+      "meaning": "Kibirlenenleri ve zalimleri alçaltan, dereceleri düşüren.",
+      "explanation": "Hakkı tanımayıp büyüklenenleri adaletiyle aşağı indiren, hak ettikleri yere koyandır. Kulun gururdan sakınmasına vesile olur."
+    },
+    {
+      "id": 24,
+      "name": "Er-Râfi'",
+      "meaning": "İman, ilim ve takva sahiplerini yücelten, şeref ve derece veren.",
+      "explanation": "Samimi kullarının mertebesini dünyada ve ahirette yükseltendir. Gerçek yükselmenin tevazu ve salih amelle olduğunu hatırlatır."
+    },
+    {
+      "id": 25,
+      "name": "El-Muiz",
+      "meaning": "Dilediğini aziz kılan, şeref ve üstünlük bahşeden.",
+      "explanation": "Kullarına izzet, itibar ve manevi güç verendir. İzzeti kulların kapısında değil yalnızca Allah'ın rızasında aramayı öğretir."
+    },
+    {
+      "id": 26,
+      "name": "El-Müzil",
+      "meaning": "Dilediğini hak ettiği zillet ve düşkünlüğe uğratan.",
+      "explanation": "Zulümde ve isyanda ısrar edenleri itibarsızlaştıran adalet sahibidir. Kulu haksızlıktan ve günahtan uzak durmaya sevk eder."
+    },
+    {
+      "id": 27,
+      "name": "Es-Semî'",
+      "meaning": "En gizli fısıltıdan kalpteki niyaza kadar her şeyi işiten.",
+      "explanation": "Hiçbir ses ve dua O'na gizli kalmaz; her yakarışı aynı anda eksiksiz işitir. Kul sözlerine dikkat eder ve dualarının duyulduğundan emin olur."
+    },
+    {
+      "id": 28,
+      "name": "El-Basîr",
+      "meaning": "Aydınlıkta ve karanlıkta her şeyi en ince ayrıntısıyla gören.",
+      "explanation": "Göklerdeki ve yerdeki her hareketi eksiksiz müşahede edendir. Kula ihsan bilinciyle, her an Allah'ın huzurundaymış gibi yaşama şuuru kazandırır."
+    },
+    {
+      "id": 29,
+      "name": "El-Hakem",
+      "meaning": "Mutlak adaletle hükmeden, hükmü asla bozulmayan tek hâkim.",
+      "explanation": "Hak ile batılı ayıran, hükmünde asla yanılmayan ve haksızlık etmeyendir. Kul adaleti gözetir ve ilahi hükme rıza gösterir."
+    },
+    {
+      "id": 30,
+      "name": "El-Adl",
+      "meaning": "Mutlak adalet sahibi, her şeyi yerli yerine koyan.",
+      "explanation": "Hiç kimseye zerre kadar zulmetmeyen, her varlığa hakkını eksiksiz verendir. İnsanı her işinde hakkaniyetli ve dengeli olmaya çağırır."
+    },
+    {
+      "id": 31,
+      "name": "El-Latîf",
+      "meaning": "En ince işleri bilen, kullarına sezdirmeden lütufta bulunan.",
+      "explanation": "Görünmeyen hikmetlerle kullarına iyilikler ulaştıran, merhamet ve incelikle muamele edendir. Zorlukların içindeki gizli rahmeti fark ettirir."
+    },
+    {
+      "id": 32,
+      "name": "El-Habîr",
+      "meaning": "Her şeyin iç yüzünden, gizli hikmetinden eksiksiz haberdar olan.",
+      "explanation": "Varlıkların hem dışını hem en derin sırlarını bilen, hiçbir şeyin kendisinden saklı kalmadığıdır. Samimiyet ve içtenliği besler."
+    },
+    {
+      "id": 33,
+      "name": "El-Halîm",
+      "meaning": "Kudreti yettiği halde cezalandırmada acele etmeyen, çok yumuşak huylu.",
+      "explanation": "Kullarına tövbe ve dönüş fırsatı tanıyan, engin sabır ve hilim sahibidir. Kula öfkesini yenmeyi ve bağışlayıcı olmayı öğretir."
+    },
+    {
+      "id": 34,
+      "name": "El-Azîm",
+      "meaning": "Zatında ve sıfatlarında aklın kavrayamayacağı kadar yüce ve ulu olan.",
+      "explanation": "Büyüklüğünün sınırı olmayan, bütün kâinatın azametine şahitlik ettiği yüceler yücesidir. Kalbe huşu ve derin bir saygı yerleştirir."
+    },
+    {
+      "id": 35,
+      "name": "El-Gafûr",
+      "meaning": "Bağışlaması sonsuz, günahları ne kadar çok olursa olsun affeden.",
+      "explanation": "Tövbe ile kendisine yönelen kullarının kusurlarını örten ve rahmetiyle bağışlayandır. Allah'ın rahmetinden asla ümit kesilmemesi gerektiğini müjdeler."
+    },
+    {
+      "id": 36,
+      "name": "Eş-Şekûr",
+      "meaning": "Az bir salih amele bile kat kat karşılık ve mükâfat veren.",
+      "explanation": "Kullarının küçük iyiliklerini zayi etmeyen, şükredenlerin nimetini artıran cömerttir. Kula hem Rabbine hem insanlara teşekkür etmeyi sevdirir."
+    },
+    {
+      "id": 37,
+      "name": "El-Aliyy",
+      "meaning": "Yücelikte eşi bulunmayan, her şeyin üzerinde mutlak üstün olan.",
+      "explanation": "Zatıyla, kudretiyle ve şanıyla her türlü eksiklikten yüce olandır. Kulun himmetini ve hedeflerini ulvi değerlere yöneltir."
+    },
+    {
+      "id": 38,
+      "name": "El-Kebîr",
+      "meaning": "Büyüklüğüne erişilemeyen, her şeyden ulu ve yüce olan.",
+      "explanation": "Kâinattaki her şey O'nun azameti karşısında küçüktür. Namazda 'Allahu Ekber' diyerek dünyevi dertlerin O'ndan büyük olmadığını hatırlarız."
+    },
+    {
+      "id": 39,
+      "name": "El-Hafîz",
+      "meaning": "Bütün varlıkları koruyan, yapılan her şeyi eksiksiz muhafaza eden.",
+      "explanation": "Kâinatı dengede tutan, kullarını görünür görünmez tehlikelerden koruyan ve amelleri kaydedendir. Kul kendini ve sevdiklerini O'nun korumasına emanet eder."
+    },
+    {
+      "id": 40,
+      "name": "El-Mukît",
+      "meaning": "Her canlının ihtiyacına göre gıdasını, kuvvetini ve rızkını veren.",
+      "explanation": "Bedenlere gıda, ruhlara manevi kuvvet bahşeden ve her şeyi koruyup gözetendir. İhtiyaçların tam zamanında karşılanmasının kaynağıdır."
+    },
+    {
+      "id": 41,
+      "name": "El-Hasîb",
+      "meaning": "Kullarına her hususta kâfi gelen ve her şeyin hesabını eksiksiz gören.",
+      "explanation": "Kendisine dayananlara yeten, iyilik ve kötülüklerin en ince hesabını bilendir. Kula öz muhasebe yapma ve Allah'a güvenme bilinci verir."
+    },
+    {
+      "id": 42,
+      "name": "El-Celîl",
+      "meaning": "Azamet, heybet ve ululuk sıfatlarının mutlak sahibi.",
+      "explanation": "Kemal sıfatlarıyla yüce, celal ve ikram sahibi olan Rabbimizdir. Kalpte derin bir saygı ve tazim duygusu uyandırır."
+    },
+    {
+      "id": 43,
+      "name": "El-Kerîm",
+      "meaning": "Sonsuz cömertlik, ikram ve lütuf sahibi, istemeden de veren.",
+      "explanation": "İkramı tükenmeyen, affı bol ve vaadini yerine getiren en cömerttir. Mümin de bu isimden ilhamla paylaşımcı ve gönlü geniş olur."
+    },
+    {
+      "id": 44,
+      "name": "Er-Rakîb",
+      "meaning": "Her an bütün varlıkları gözetleyen, hiçbir şeyden gafil olmayan.",
+      "explanation": "Kullarının her halini, sözünü ve niyetini daima kontrol altında tutandır. Yalnızken dahi doğruluk ve edep üzere olmayı kazandırır."
+    },
+    {
+      "id": 45,
+      "name": "El-Mucîb",
+      "meaning": "Kendisine yönelenlerin dualarını işiten ve en hayırlı şekilde karşılık veren.",
+      "explanation": "Samimi yakarışları geri çevirmeyen, kullarına şah damarından daha yakın olan Rabbimizdir. Dua etmeye ve ümidi diri tutmaya vesiledir."
+    },
+    {
+      "id": 46,
+      "name": "El-Vâsi'",
+      "meaning": "İlmi, rahmeti, mağfireti ve lütfu sınırsız derecede geniş olan.",
+      "explanation": "Hazineleri tükenmeyen, rahmeti her şeyi kuşatan sonsuz genişlik sahibidir. Daralan gönüllere ümit ve ferahlık verir."
+    },
+    {
+      "id": 47,
+      "name": "El-Hakîm",
+      "meaning": "Her işinde sonsuz hikmet bulunan, hiçbir şeyi boşuna yaratmayan.",
+      "explanation": "Kâinattaki her kanunu ve her imtihanı derin bir gaye ile takdir edendir. Kulun olayların ardındaki hikmeti aramasını ve teslimiyetini artırır."
+    },
+    {
+      "id": 48,
+      "name": "El-Vedûd",
+      "meaning": "Kullarını çok seven ve sevilmeye en layık olan.",
+      "explanation": "İyilik eden kullarına derin muhabbet besleyen ve kalplere sevgiyi yerleştirendir. Kalpleri birbirine ısındıran ilahi muhabbetin kaynağıdır."
+    },
+    {
+      "id": 49,
+      "name": "El-Mecîd",
+      "meaning": "Şanı çok yüce, keremi ve ihsanı sonsuz olan.",
+      "explanation": "Hem azamet hem de sonsuz cömertlik ve şeref sahibi demektir. Kulu güzel ahlaka ve yüce değerlere yönlendirir."
+    },
+    {
+      "id": 50,
+      "name": "El-Bâis",
+      "meaning": "Ölüleri kıyamet günü yeniden dirilten, peygamberler gönderen.",
+      "explanation": "Çürümüş kemiklere yeniden hayat veren ve gönülleri imanla diriltendir. Ahiret bilincini canlı tutar ve yeni başlangıçlara umut verir."
+    },
+    {
+      "id": 51,
+      "name": "Eş-Şehîd",
+      "meaning": "Her zaman ve her yerde hazır bulunan, her şeye şahit olan.",
+      "explanation": "Kâinatta gerçekleşen hiçbir olay O'nun şahitliğinin dışında kalmaz. Mazlumun hakkının zayi olmayacağına dair en büyük güvencedir."
+    },
+    {
+      "id": 52,
+      "name": "El-Hakk",
+      "meaning": "Varlığı mutlak ve değişmez olan, gerçeğin tek kaynağı.",
+      "explanation": "Zatı hak, sözü hak, vaadi hak olan ve hiçbir zaman yok olmayandır. Kula hakikati aramayı ve doğruluktan ayrılmamayı öğretir."
+    },
+    {
+      "id": 53,
+      "name": "El-Vekîl",
+      "meaning": "Kendisine tevekkül edenlerin işlerini en güzel şekilde üstlenen.",
+      "explanation": "Kullarına güvenilecek en sağlam dayanak olan ve işlerini hikmetle yönetendir. 'Hasbünallahu ve ni'mel vekîl' zikriyle kalplere huzur verir."
+    },
+    {
+      "id": 54,
+      "name": "El-Kaviyy",
+      "meaning": "Kudreti sonsuz, asla yorulmayan ve zayıflık arız olmayan.",
+      "explanation": "Bütün güç ve kuvvetin kaynağı olup hiçbir iş kendisine ağır gelmeyendir. Kul acizliğini bilip gücünü O'na dayanarak kazanır."
+    },
+    {
+      "id": 55,
+      "name": "El-Metîn",
+      "meaning": "Kudreti son derece sağlam, sarsılmaz ve dayanıklı olan.",
+      "explanation": "Gücü asla eksilmeyen, her türlü zorluğu kolayca aşan mutlak metanet sahibidir. Kula imanda sebat ve kararlılık ilham eder."
+    },
+    {
+      "id": 56,
+      "name": "El-Velî",
+      "meaning": "Müminlerin gerçek dostu, yardımcısı ve koruyucusu.",
+      "explanation": "İman edenleri karanlıklardan aydınlığa çıkaran, onları yalnız bırakmayan en yakın dosttur. Kulun en büyük sığınağıdır."
+    },
+    {
+      "id": 57,
+      "name": "El-Hamîd",
+      "meaning": "Her türlü övgüye, hamde ve şükre en layık olan.",
+      "explanation": "Bütün varlıkların diliyle övülen, her fiili güzel ve hikmetli olandır. Kulun her halükârda 'Elhamdülillah' diyebilme bilincini besler."
+    },
+    {
+      "id": 58,
+      "name": "El-Muhsî",
+      "meaning": "Kâinattaki her şeyin sayısını ve ölçüsünü tek tek bilen.",
+      "explanation": "Yağmur damlalarından nefeslere kadar her varlığı ve ameli eksiksiz sayıp kaydedendir. Kul zamanını ve ömrünü bilinçli değerlendirir."
+    },
+    {
+      "id": 59,
+      "name": "El-Mübdi'",
+      "meaning": "Bütün varlıkları ilk kez, örneksiz ve yoktan var eden.",
+      "explanation": "Yaratmayı ilk olarak başlatan ve her şeye hayat verendir. Her yeni başlangıcın O'nun izni ve kudretiyle olduğunu hatırlatır."
+    },
+    {
+      "id": 60,
+      "name": "El-Muîd",
+      "meaning": "Varlıkları yok olduktan sonra tekrar diriltip eski haline döndüren.",
+      "explanation": "Ölümden sonra yeniden hayat verecek ve her şeyi kendisine döndürecek olandır. Hayatın geçiciliğini ve ebedi dönüşü hatırlatır."
+    },
+    {
+      "id": 61,
+      "name": "El-Muhyî",
+      "meaning": "Canlılara hayat veren, ölü toprağı ve gönülleri dirilten.",
+      "explanation": "Hayatın yegâne kaynağı olup kurumuş yeryüzünü baharla, bunalmış kalpleri imanla canlandırandır. Her nefesin bir lütuf olduğunu gösterir."
+    },
+    {
+      "id": 62,
+      "name": "El-Mümît",
+      "meaning": "Her canlı için ölümü yaratan, eceli geldiğinde hayatı sonlandıran.",
+      "explanation": "Ölümü de hayat gibi bir imtihan ve ebediyete geçiş kapısı olarak yaratandır. Kul fani dünyaya aldanmadan ahiretine hazırlanır."
+    },
+    {
+      "id": 63,
+      "name": "El-Hayy",
+      "meaning": "Ezeli ve ebedi, ölümsüz ve mutlak hayat sahibi.",
+      "explanation": "Hayatı kendinden olan, hiç uyumayan ve yok olmayan tek diridir. Bütün canlıların hayatı O'nun 'Hayy' isminin bir yansımasıdır."
+    },
+    {
+      "id": 64,
+      "name": "El-Kayyûm",
+      "meaning": "Kendi zatıyla kaim olan, bütün kâinatı ayakta tutan ve yöneten.",
+      "explanation": "Hiçbir şeye muhtaç olmayan, fakat göklerin ve yerin varlığını her an sürdürmesi kendisine bağlı olandır. İsm-i Azam'dan sayılan yüce isimlerdendir."
+    },
+    {
+      "id": 65,
+      "name": "El-Vâcid",
+      "meaning": "Hiçbir şeye muhtaç olmayan, dilediğini anında bulan ve zengin olan.",
+      "explanation": "Sonsuz zenginlik ve kemal sahibi olup hiçbir eksiklikten söz edilemeyendir. Gerçek zenginliğin gönül tokluğu olduğunu öğretir."
+    },
+    {
+      "id": 66,
+      "name": "El-Mâcid",
+      "meaning": "Şanı, kadri ve cömertliği son derece yüce olan.",
+      "explanation": "Üstün şeref, kerem ve ihsan sahibi olup kullarına bol bol lütfedendir. İnsanı yüce ahlak ve cömertliğe teşvik eder."
+    },
+    {
+      "id": 67,
+      "name": "El-Vâhid",
+      "meaning": "Zatında, sıfatlarında ve fiillerinde tek olup ortağı bulunmayan.",
+      "explanation": "Bölünmeyen, benzeri ve dengi olmayan mutlak birlik sahibidir. Tevhid inancının özü ve kalbin dağılmaktan kurtuluşudur."
+    },
+    {
+      "id": 68,
+      "name": "Es-Samed",
+      "meaning": "Her şey kendisine muhtaç olduğu halde kendisi hiçbir şeye muhtaç olmayan.",
+      "explanation": "Bütün ihtiyaçların arz edildiği tek merci ve eksiksiz sığınaktır. Kul yalnızca O'na el açar ve O'ndan yardım diler."
+    },
+    {
+      "id": 69,
+      "name": "El-Kâdir",
+      "meaning": "Dilediği her şeyi eksiksiz ve kolayca yapmaya gücü yeten.",
+      "explanation": "Kudreti önünde hiçbir engel bulunmayan, 'Ol' demesiyle her şeyin gerçekleştiği mutlak güç sahibidir. İmkânsız görünende dahi ümit verir."
+    },
+    {
+      "id": 70,
+      "name": "El-Muktedir",
+      "meaning": "Her şey üzerinde mutlak kudret ve tasarruf sahibi.",
+      "explanation": "Kuvvet ve kudret sahiplerinin üzerinde mutlak hakimiyet kurandır. Zorluklar karşısında kulun en büyük güç kaynağıdır."
+    },
+    {
+      "id": 71,
+      "name": "El-Mukaddim",
+      "meaning": "Dilediğini hikmetiyle öne geçiren, derece ve zaman bakımından öncelik veren.",
+      "explanation": "Kullarından dilediğini hayırda, ilimde ve manevi derecede ileri geçirendir. Hayırlı işlerde öncü olmayı teşvik eder."
+    },
+    {
+      "id": 72,
+      "name": "El-Muahhir",
+      "meaning": "Dilediğini hikmeti gereği erteleyen, sonraya bırakan.",
+      "explanation": "Her olayın en doğru vaktini bilen ve dilediğini geriye bırakandır. Sabretmeyi ve ilahi zamanlamaya güvenmeyi öğretir."
+    },
+    {
+      "id": 73,
+      "name": "El-Evvel",
+      "meaning": "Varlığının başlangıcı olmayan, her şeyden önce var olan.",
+      "explanation": "Zaman ve mekân yaratılmadan önce de var olan ezeli Rabbimizdir. Her işin başında O'nun adını anmayı hatırlatır."
+    },
+    {
+      "id": 74,
+      "name": "El-Âhir",
+      "meaning": "Varlığının sonu olmayan, her şey yok olduktan sonra da baki kalacak olan.",
+      "explanation": "Ebedi ve sonsuz olup bütün varlıkların nihai dönüş yeridir. Geçici olana değil baki olana bağlanmayı öğretir."
+    },
+    {
+      "id": 75,
+      "name": "Ez-Zâhir",
+      "meaning": "Varlığı ve birliği kâinattaki delilleriyle apaçık görünen.",
+      "explanation": "Her zerreden yıldızlara kadar yaratılışın her köşesinde kudret ve sanatının izleri aşikâr olandır. Tefekkürle imanı derinleştirir."
+    },
+    {
+      "id": 76,
+      "name": "El-Bâtın",
+      "meaning": "Zatının mahiyeti duyularla kavranamayan, her şeyin iç yüzüne vakıf olan.",
+      "explanation": "Gözlerin göremediği ancak kalplerin imanla hissettiği, her şeyin en gizli sırlarını bilendir. Kalbin derinliklerinde O'nu bulmayı işaret eder."
+    },
+    {
+      "id": 77,
+      "name": "El-Vâlî",
+      "meaning": "Bütün kâinatı tek başına idare eden, yöneten ve sahiplenen.",
+      "explanation": "Göklerdeki ve yerdeki tüm işleri kusursuz bir düzenle çekip çevirendir. Kul işlerini O'nun tedbirine bırakarak huzur bulur."
+    },
+    {
+      "id": 78,
+      "name": "El-Müteâlî",
+      "meaning": "Aklın tasavvur edebileceği her türlü eksiklikten son derece yüce olan.",
+      "explanation": "Yaratılmışların sıfatlarından tamamen münezzeh, mutlak aşkın ve yücedir. Allah'ı layıkıyla tenzih etme bilincini pekiştirir."
+    },
+    {
+      "id": 79,
+      "name": "El-Berr",
+      "meaning": "Kullarına karşı son derece iyiliksever, lütuf ve ihsanı bol olan.",
+      "explanation": "İyilik ve şefkatin mutlak kaynağı olup kullarına daima hayır ve kolaylık murat edendir. İnsanı iyilik yapmaya ve vefalı olmaya yöneltir."
+    },
+    {
+      "id": 80,
+      "name": "Et-Tevvâb",
+      "meaning": "Tövbeleri çokça kabul eden, kullarını tövbeye yönelten.",
+      "explanation": "Pişmanlıkla kendisine dönen kullarının tövbesini tekrar tekrar kabul edip günahlarını affedendir. Yeni ve temiz bir sayfa açmanın kapısıdır."
+    },
+    {
+      "id": 81,
+      "name": "El-Müntekim",
+      "meaning": "Zalimlere ve isyanda ısrar edenlere adaletiyle hak ettikleri cezayı veren.",
+      "explanation": "Mazlumun hakkını zalimde bırakmayan, ilahi adaleti eksiksiz tecelli ettirendir. Haksızlığa uğrayan kalplere adalet tesellisi verir."
+    },
+    {
+      "id": 82,
+      "name": "El-Afüvv",
+      "meaning": "Günahları tamamen silip yok eden, affı son derece geniş olan.",
+      "explanation": "Kullarının kusurlarını yalnızca örtmekle kalmayıp izini dahi silen yüce affedicidir. Kadir Gecesi duasında özellikle anılan mübarek isimdir."
+    },
+    {
+      "id": 83,
+      "name": "Er-Raûf",
+      "meaning": "Çok şefkatli, kullarına karşı son derece merhametli ve esirgeyici.",
+      "explanation": "Kullarına taşıyamayacakları yükü yüklemeyen, engin şefkat ve nezaket sahibidir. Gönüllere yumuşaklık ve merhamet aşılar."
+    },
+    {
+      "id": 84,
+      "name": "Mâlikü'l-Mülk",
+      "meaning": "Bütün mülkün ve saltanatın ebedi, mutlak sahibi.",
+      "explanation": "Mülkü dilediğine veren, dilediğinden alan tek gerçek maliktir. Elimizdeki her nimetin bir emanet olduğu bilincini diri tutar."
+    },
+    {
+      "id": 85,
+      "name": "Zü'l-Celâli ve'l-İkrâm",
+      "meaning": "Hem büyük azamet hem de sonsuz ikram ve lütuf sahibi.",
+      "explanation": "Celal ve cemal sıfatlarını, heybet ve cömertliği birlikte kendinde toplayandır. Dualarda sıkça zikredilmesi tavsiye edilen yüce bir isimdir."
+    },
+    {
+      "id": 86,
+      "name": "El-Muksit",
+      "meaning": "Bütün işlerini denk, dengeli ve tam bir adaletle yürüten.",
+      "explanation": "Mazlumun hakkını zalimden alan ve her hükmünde mutlak dengeyi gözetendir. Kula insaf ve hakkaniyet ölçüsü kazandırır."
+    },
+    {
+      "id": 87,
+      "name": "El-Câmi'",
+      "meaning": "İstediğini istediği zaman ve yerde bir araya getiren, kıyamette insanları toplayan.",
+      "explanation": "Zıtları hikmetle birleştiren, dağılmış kalpleri buluşturan ve hesap günü tüm insanlığı toplayandır. Birlik ve kardeşlik ruhunu besler."
+    },
+    {
+      "id": 88,
+      "name": "El-Ganî",
+      "meaning": "Sonsuz zenginlik sahibi, hiçbir şeye ve hiç kimseye muhtaç olmayan.",
+      "explanation": "Bütün varlıklar O'na muhtaç iken O mutlak müstağnidir. Kul bu isimle başkalarına el açmaktan kurtulup gönül zenginliğine erer."
+    },
+    {
+      "id": 89,
+      "name": "El-Mugnî",
+      "meaning": "Dilediğini maddi ve manevi zenginliğe kavuşturan, ihtiyaçlarını gideren.",
+      "explanation": "Kullarını darlıktan kurtaran, kanaat ve bereket ihsan ederek gönüllerini doyurandır. Helal kazanç ve bereket niyazında anılır."
+    },
+    {
+      "id": 90,
+      "name": "El-Mâni'",
+      "meaning": "Dilediği şeyin gerçekleşmesine hikmetiyle engel olan, kötülükleri önleyen.",
+      "explanation": "Kullarına zarar verecek musibetleri engelleyen, vermemesi dahi rahmet ve koruma olan Rabbimizdir. Bazen engelin aslında bir lütuf olduğunu öğretir."
+    },
+    {
+      "id": 91,
+      "name": "Ed-Dârr",
+      "meaning": "Hikmeti gereği imtihan ve uyarı için elem ve zarar verici sebepleri yaratan.",
+      "explanation": "Fayda gibi zararın da yaratıcısı yalnızca Allah'tır; O'nun izni olmadan kimse kimseye zarar veremez. Genellikle 'En-Nâfi'' ismiyle birlikte zikredilir."
+    },
+    {
+      "id": 92,
+      "name": "En-Nâfi'",
+      "meaning": "Faydalı olan her şeyi yaratan, kullarına hayır ve menfaat ulaştıran.",
+      "explanation": "Gerçek şifa, bereket ve faydanın tek kaynağıdır. Kul faydalı ilim, hayırlı iş ve şifayı yalnızca O'ndan ister."
+    },
+    {
+      "id": 93,
+      "name": "En-Nûr",
+      "meaning": "Gökleri, yeri ve gönülleri aydınlatan, hidayet ışığının kaynağı.",
+      "explanation": "Karanlıkları iman ve Kur'an nuruyla aydınlatan, kalplere basiret verendir. Kulun yolunu ve gönül dünyasını ışıtır."
+    },
+    {
+      "id": 94,
+      "name": "El-Hâdî",
+      "meaning": "Kullarına doğru yolu gösteren, hidayete erdiren.",
+      "explanation": "Her varlığa yaratılış gayesine uygun yolu öğreten ve samimi kalpleri hakikate ulaştırandır. Her namazda Fatiha ile O'nun hidayetini dileriz."
+    },
+    {
+      "id": 95,
+      "name": "El-Bedî'",
+      "meaning": "Eşsiz ve benzersiz güzellikleri örneksiz olarak yaratan.",
+      "explanation": "Gökleri ve yeri hiçbir örneği olmadan muhteşem bir sanatla icat edendir. Kâinattaki hayranlık uyandıran estetiğin yegâne sanatkârıdır."
+    },
+    {
+      "id": 96,
+      "name": "El-Bâkî",
+      "meaning": "Varlığı sonsuz olan, asla yok olmayan ebedi varlık.",
+      "explanation": "Her şey fani iken yalnızca O'nun zatı ve O'nun rızası için yapılan salih ameller baki kalır. Kalbe ebediyet huzuru verir."
+    },
+    {
+      "id": 97,
+      "name": "El-Vâris",
+      "meaning": "Bütün mülk ve servetlerin gerçek ve ebedi sahibi.",
+      "explanation": "Her şeyin nihayetinde kendisine kalacağı tek varistir. İnsanı dünya malına hırsla değil emanet bilinciyle yaklaşmaya davet eder."
+    },
+    {
+      "id": 98,
+      "name": "Er-Reşîd",
+      "meaning": "Bütün işlerini en doğru ve hikmetli sonuca ulaştıran, irşat eden.",
+      "explanation": "Hiçbir işinde yanılmayan, kullarına olgunluk, doğru karar ve hikmet bahşedendir. Hayırlı kararlarda istişare ve basiret için anılır."
+    },
+    {
+      "id": 99,
+      "name": "Es-Sabûr",
+      "meaning": "Sonsuz sabır sahibi, günahkârları cezalandırmada asla acele etmeyen.",
+      "explanation": "Her şeyi en uygun vaktine bırakan, kullarına dönüş için engin mühlet tanıyan yüce sabır sahibidir. Kula zorluklar karşısında metanet ve sabır kazandırır."
+    }
+  ]
+}

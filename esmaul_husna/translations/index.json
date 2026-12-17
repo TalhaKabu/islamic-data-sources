@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-17T14:08:44.818Z",
+  "contentHash": "d67ea7ebc79ac8cafa519338e22a8072f162bf18b91eb28ae295fb640ff33a54",
+  "translations": [
+    {
+      "id": "tr",
+      "language": "tr",
+      "title": "Türkçe (Esmaül Hüsna)",
+      "description": "99 Esmaül Hüsna Türkçe okunuş, anlam ve açıklamaları.",
+      "direction": "ltr",
+      "isDefaultForLanguage": true,
+      "nameCount": 99,
+      "version": "1.0.0",
+      "contentHash": "d2289f6564953cf19d85dd1a2fb7ecc8d26496795c9e6774320f986fb5443678",
+      "file": "translations/tr.json"
+    },
+    {
+      "id": "en",
+      "language": "en",
+      "title": "English (99 Names of Allah)",
+      "description": "99 Names of Allah transliteration, meanings, and reflections in English.",
+      "direction": "ltr",
+      "isDefaultForLanguage": true,
+      "nameCount": 99,
+      "version": "1.0.0",
+      "contentHash": "af89a40a1aafc48b30c4cb9a634fad2ff1816eea1f6fc0fc6cbc7079418c0463",
+      "file": "translations/en.json"
+    }
+  ]
+}

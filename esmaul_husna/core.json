@@ -1,0 +1,1609 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-17T14:08:44.818Z",
+  "contentHash": "04a198d1e40d2c6dbfc04bf1131dc1d6c63d528ce512fd384231a82d7d7cf822",
+  "nameCount": 99,
+  "names": [
+    {
+      "id": 1,
+      "arabic": "ٱللَّٰهُ",
+      "ebced": 66,
+      "quranRefs": [
+        {
+          "chapterId": 1,
+          "verseNumber": 1
+        },
+        {
+          "chapterId": 112,
+          "verseNumber": 1
+        },
+        {
+          "chapterId": 2,
+          "verseNumber": 255
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "arabic": "ٱلرَّحْمَـٰنُ",
+      "ebced": 298,
+      "quranRefs": [
+        {
+          "chapterId": 1,
+          "verseNumber": 3
+        },
+        {
+          "chapterId": 55,
+          "verseNumber": 1
+        },
+        {
+          "chapterId": 17,
+          "verseNumber": 110
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "arabic": "ٱلرَّحِيمُ",
+      "ebced": 258,
+      "quranRefs": [
+        {
+          "chapterId": 1,
+          "verseNumber": 3
+        },
+        {
+          "chapterId": 33,
+          "verseNumber": 43
+        },
+        {
+          "chapterId": 2,
+          "verseNumber": 163
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "arabic": "ٱلْمَلِكُ",
+      "ebced": 90,
+      "quranRefs": [
+        {
+          "chapterId": 59,
+          "verseNumber": 23
+        },
+        {
+          "chapterId": 20,
+          "verseNumber": 114
+        },
+        {
+          "chapterId": 23,
+          "verseNumber": 116
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "arabic": "ٱلْقُدُّوسُ",
+      "ebced": 170,
+      "quranRefs": [
+        {
+          "chapterId": 59,
+          "verseNumber": 23
+        },
+        {
+          "chapterId": 62,
+          "verseNumber": 1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "arabic": "ٱلسَّلَامُ",
+      "ebced": 131,
+      "quranRefs": [
+        {
+          "chapterId": 59,
+          "verseNumber": 23
+        },
+        {
+          "chapterId": 10,
+          "verseNumber": 25
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "arabic": "ٱلْمُؤْمِنُ",
+      "ebced": 136,
+      "quranRefs": [
+        {
+          "chapterId": 59,
+          "verseNumber": 23
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "arabic": "ٱلْمُهَيْمِنُ",
+      "ebced": 145,
+      "quranRefs": [
+        {
+          "chapterId": 59,
+          "verseNumber": 23
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "arabic": "ٱلْعَزِيزُ",
+      "ebced": 94,
+      "quranRefs": [
+        {
+          "chapterId": 59,
+          "verseNumber": 23
+        },
+        {
+          "chapterId": 3,
+          "verseNumber": 6
+        },
+        {
+          "chapterId": 35,
+          "verseNumber": 10
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "arabic": "ٱلْجَبَّارُ",
+      "ebced": 206,
+      "quranRefs": [
+        {
+          "chapterId": 59,
+          "verseNumber": 23
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "arabic": "ٱلْمُتَكَبِّرُ",
+      "ebced": 662,
+      "quranRefs": [
+        {
+          "chapterId": 59,
+          "verseNumber": 23
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "arabic": "ٱلْخَالِقُ",
+      "ebced": 731,
+      "quranRefs": [
+        {
+          "chapterId": 59,
+          "verseNumber": 24
+        },
+        {
+          "chapterId": 13,
+          "verseNumber": 16
+        },
+        {
+          "chapterId": 39,
+          "verseNumber": 62
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "arabic": "ٱلْبَارِئُ",
+      "ebced": 213,
+      "quranRefs": [
+        {
+          "chapterId": 59,
+          "verseNumber": 24
+        },
+        {
+          "chapterId": 2,
+          "verseNumber": 54
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "arabic": "ٱلْمُصَوِّرُ",
+      "ebced": 336,
+      "quranRefs": [
+        {
+          "chapterId": 59,
+          "verseNumber": 24
+        },
+        {
+          "chapterId": 3,
+          "verseNumber": 6
+        },
+        {
+          "chapterId": 64,
+          "verseNumber": 3
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "arabic": "ٱلْغَفَّارُ",
+      "ebced": 1281,
+      "quranRefs": [
+        {
+          "chapterId": 20,
+          "verseNumber": 82
+        },
+        {
+          "chapterId": 38,
+          "verseNumber": 66
+        },
+        {
+          "chapterId": 71,
+          "verseNumber": 10
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "arabic": "ٱلْقَهَّارُ",
+      "ebced": 306,
+      "quranRefs": [
+        {
+          "chapterId": 12,
+          "verseNumber": 39
+        },
+        {
+          "chapterId": 13,
+          "verseNumber": 16
+        },
+        {
+          "chapterId": 14,
+          "verseNumber": 48
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "arabic": "ٱلْوَهَّابُ",
+      "ebced": 14,
+      "quranRefs": [
+        {
+          "chapterId": 3,
+          "verseNumber": 8
+        },
+        {
+          "chapterId": 38,
+          "verseNumber": 9
+        },
+        {
+          "chapterId": 38,
+          "verseNumber": 35
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "arabic": "ٱلرَّزَّاقُ",
+      "ebced": 308,
+      "quranRefs": [
+        {
+          "chapterId": 51,
+          "verseNumber": 58
+        },
+        {
+          "chapterId": 11,
+          "verseNumber": 6
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "arabic": "ٱلْفَتَّاحُ",
+      "ebced": 489,
+      "quranRefs": [
+        {
+          "chapterId": 34,
+          "verseNumber": 26
+        },
+        {
+          "chapterId": 7,
+          "verseNumber": 89
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "arabic": "ٱلْعَلِيمُ",
+      "ebced": 150,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 29
+        },
+        {
+          "chapterId": 6,
+          "verseNumber": 59
+        },
+        {
+          "chapterId": 49,
+          "verseNumber": 16
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "arabic": "ٱلْقَابِضُ",
+      "ebced": 903,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 245
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "arabic": "ٱلْبَاسِطُ",
+      "ebced": 72,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 245
+        },
+        {
+          "chapterId": 13,
+          "verseNumber": 26
+        },
+        {
+          "chapterId": 17,
+          "verseNumber": 30
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "arabic": "ٱلْخَافِضُ",
+      "ebced": 1481,
+      "quranRefs": [
+        {
+          "chapterId": 56,
+          "verseNumber": 3
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "arabic": "ٱلرَّافِعُ",
+      "ebced": 351,
+      "quranRefs": [
+        {
+          "chapterId": 56,
+          "verseNumber": 3
+        },
+        {
+          "chapterId": 58,
+          "verseNumber": 11
+        },
+        {
+          "chapterId": 6,
+          "verseNumber": 83
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "arabic": "ٱلْمُعِزُّ",
+      "ebced": 117,
+      "quranRefs": [
+        {
+          "chapterId": 3,
+          "verseNumber": 26
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "arabic": "ٱلْمُذِلُّ",
+      "ebced": 770,
+      "quranRefs": [
+        {
+          "chapterId": 3,
+          "verseNumber": 26
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "arabic": "ٱلسَّمِيعُ",
+      "ebced": 180,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 127
+        },
+        {
+          "chapterId": 42,
+          "verseNumber": 11
+        },
+        {
+          "chapterId": 58,
+          "verseNumber": 1
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "arabic": "ٱلْبَصِيرُ",
+      "ebced": 302,
+      "quranRefs": [
+        {
+          "chapterId": 42,
+          "verseNumber": 11
+        },
+        {
+          "chapterId": 17,
+          "verseNumber": 1
+        },
+        {
+          "chapterId": 49,
+          "verseNumber": 18
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "arabic": "ٱلْحَكَمُ",
+      "ebced": 68,
+      "quranRefs": [
+        {
+          "chapterId": 6,
+          "verseNumber": 114
+        },
+        {
+          "chapterId": 22,
+          "verseNumber": 69
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "arabic": "ٱلْعَدْلُ",
+      "ebced": 104,
+      "quranRefs": [
+        {
+          "chapterId": 6,
+          "verseNumber": 115
+        },
+        {
+          "chapterId": 16,
+          "verseNumber": 90
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "arabic": "ٱللَّطِيفُ",
+      "ebced": 129,
+      "quranRefs": [
+        {
+          "chapterId": 6,
+          "verseNumber": 103
+        },
+        {
+          "chapterId": 42,
+          "verseNumber": 19
+        },
+        {
+          "chapterId": 67,
+          "verseNumber": 14
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "arabic": "ٱلْخَبِيرُ",
+      "ebced": 812,
+      "quranRefs": [
+        {
+          "chapterId": 6,
+          "verseNumber": 18
+        },
+        {
+          "chapterId": 49,
+          "verseNumber": 13
+        },
+        {
+          "chapterId": 67,
+          "verseNumber": 14
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "arabic": "ٱلْحَلِيمُ",
+      "ebced": 88,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 225
+        },
+        {
+          "chapterId": 17,
+          "verseNumber": 44
+        },
+        {
+          "chapterId": 35,
+          "verseNumber": 41
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "arabic": "ٱلْعَظِيمُ",
+      "ebced": 1020,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 255
+        },
+        {
+          "chapterId": 42,
+          "verseNumber": 4
+        },
+        {
+          "chapterId": 56,
+          "verseNumber": 96
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "arabic": "ٱلْغَفُورُ",
+      "ebced": 1286,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 173
+        },
+        {
+          "chapterId": 39,
+          "verseNumber": 53
+        },
+        {
+          "chapterId": 40,
+          "verseNumber": 3
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "arabic": "ٱلشَّكُورُ",
+      "ebced": 526,
+      "quranRefs": [
+        {
+          "chapterId": 35,
+          "verseNumber": 30
+        },
+        {
+          "chapterId": 35,
+          "verseNumber": 34
+        },
+        {
+          "chapterId": 42,
+          "verseNumber": 23
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "arabic": "ٱلْعَلِيُّ",
+      "ebced": 110,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 255
+        },
+        {
+          "chapterId": 4,
+          "verseNumber": 34
+        },
+        {
+          "chapterId": 42,
+          "verseNumber": 4
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "arabic": "ٱلْكَبِيرُ",
+      "ebced": 232,
+      "quranRefs": [
+        {
+          "chapterId": 13,
+          "verseNumber": 9
+        },
+        {
+          "chapterId": 22,
+          "verseNumber": 62
+        },
+        {
+          "chapterId": 34,
+          "verseNumber": 23
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "arabic": "ٱلْحَفِيظُ",
+      "ebced": 998,
+      "quranRefs": [
+        {
+          "chapterId": 11,
+          "verseNumber": 57
+        },
+        {
+          "chapterId": 34,
+          "verseNumber": 21
+        },
+        {
+          "chapterId": 42,
+          "verseNumber": 6
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "arabic": "ٱلْمُقِيتُ",
+      "ebced": 550,
+      "quranRefs": [
+        {
+          "chapterId": 4,
+          "verseNumber": 85
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "arabic": "ٱلْحَسِيبُ",
+      "ebced": 80,
+      "quranRefs": [
+        {
+          "chapterId": 4,
+          "verseNumber": 6
+        },
+        {
+          "chapterId": 4,
+          "verseNumber": 86
+        },
+        {
+          "chapterId": 33,
+          "verseNumber": 39
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "arabic": "ٱلْجَلِيلُ",
+      "ebced": 73,
+      "quranRefs": [
+        {
+          "chapterId": 55,
+          "verseNumber": 27
+        },
+        {
+          "chapterId": 55,
+          "verseNumber": 78
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "arabic": "ٱلْكَرِيمُ",
+      "ebced": 270,
+      "quranRefs": [
+        {
+          "chapterId": 27,
+          "verseNumber": 40
+        },
+        {
+          "chapterId": 82,
+          "verseNumber": 6
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "arabic": "ٱلرَّقِيبُ",
+      "ebced": 312,
+      "quranRefs": [
+        {
+          "chapterId": 4,
+          "verseNumber": 1
+        },
+        {
+          "chapterId": 5,
+          "verseNumber": 117
+        },
+        {
+          "chapterId": 33,
+          "verseNumber": 52
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "arabic": "ٱلْمُجِيبُ",
+      "ebced": 55,
+      "quranRefs": [
+        {
+          "chapterId": 11,
+          "verseNumber": 61
+        },
+        {
+          "chapterId": 2,
+          "verseNumber": 186
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "arabic": "ٱلْوَاسِعُ",
+      "ebced": 137,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 115
+        },
+        {
+          "chapterId": 2,
+          "verseNumber": 247
+        },
+        {
+          "chapterId": 2,
+          "verseNumber": 268
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "arabic": "ٱلْحَكِيمُ",
+      "ebced": 78,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 32
+        },
+        {
+          "chapterId": 31,
+          "verseNumber": 27
+        },
+        {
+          "chapterId": 59,
+          "verseNumber": 24
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "arabic": "ٱلْوَدُودُ",
+      "ebced": 20,
+      "quranRefs": [
+        {
+          "chapterId": 11,
+          "verseNumber": 90
+        },
+        {
+          "chapterId": 85,
+          "verseNumber": 14
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "arabic": "ٱلْمَجِيدُ",
+      "ebced": 57,
+      "quranRefs": [
+        {
+          "chapterId": 11,
+          "verseNumber": 73
+        },
+        {
+          "chapterId": 85,
+          "verseNumber": 15
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "arabic": "ٱلْبَاعِثُ",
+      "ebced": 573,
+      "quranRefs": [
+        {
+          "chapterId": 22,
+          "verseNumber": 7
+        },
+        {
+          "chapterId": 36,
+          "verseNumber": 52
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "arabic": "ٱلشَّهِيدُ",
+      "ebced": 319,
+      "quranRefs": [
+        {
+          "chapterId": 4,
+          "verseNumber": 79
+        },
+        {
+          "chapterId": 22,
+          "verseNumber": 17
+        },
+        {
+          "chapterId": 41,
+          "verseNumber": 53
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "arabic": "ٱلْحَقُّ",
+      "ebced": 108,
+      "quranRefs": [
+        {
+          "chapterId": 22,
+          "verseNumber": 6
+        },
+        {
+          "chapterId": 20,
+          "verseNumber": 114
+        },
+        {
+          "chapterId": 24,
+          "verseNumber": 25
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "arabic": "ٱلْوَكِيلُ",
+      "ebced": 66,
+      "quranRefs": [
+        {
+          "chapterId": 3,
+          "verseNumber": 173
+        },
+        {
+          "chapterId": 33,
+          "verseNumber": 3
+        },
+        {
+          "chapterId": 73,
+          "verseNumber": 9
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "arabic": "ٱلْقَوِيُّ",
+      "ebced": 116,
+      "quranRefs": [
+        {
+          "chapterId": 11,
+          "verseNumber": 66
+        },
+        {
+          "chapterId": 22,
+          "verseNumber": 40
+        },
+        {
+          "chapterId": 42,
+          "verseNumber": 19
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "arabic": "ٱلْمَتِينُ",
+      "ebced": 500,
+      "quranRefs": [
+        {
+          "chapterId": 51,
+          "verseNumber": 58
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "arabic": "ٱلْوَلِيُّ",
+      "ebced": 46,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 257
+        },
+        {
+          "chapterId": 42,
+          "verseNumber": 9
+        },
+        {
+          "chapterId": 45,
+          "verseNumber": 19
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "arabic": "ٱلْحَمِيدُ",
+      "ebced": 62,
+      "quranRefs": [
+        {
+          "chapterId": 14,
+          "verseNumber": 1
+        },
+        {
+          "chapterId": 31,
+          "verseNumber": 12
+        },
+        {
+          "chapterId": 41,
+          "verseNumber": 42
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "arabic": "ٱلْمُحْصِي",
+      "ebced": 148,
+      "quranRefs": [
+        {
+          "chapterId": 19,
+          "verseNumber": 94
+        },
+        {
+          "chapterId": 72,
+          "verseNumber": 28
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "arabic": "ٱلْمُبْدِئُ",
+      "ebced": 56,
+      "quranRefs": [
+        {
+          "chapterId": 10,
+          "verseNumber": 4
+        },
+        {
+          "chapterId": 29,
+          "verseNumber": 19
+        },
+        {
+          "chapterId": 85,
+          "verseNumber": 13
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "arabic": "ٱلْمُعِيدُ",
+      "ebced": 124,
+      "quranRefs": [
+        {
+          "chapterId": 10,
+          "verseNumber": 4
+        },
+        {
+          "chapterId": 30,
+          "verseNumber": 11
+        },
+        {
+          "chapterId": 85,
+          "verseNumber": 13
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "arabic": "ٱلْمُحْيِي",
+      "ebced": 68,
+      "quranRefs": [
+        {
+          "chapterId": 30,
+          "verseNumber": 50
+        },
+        {
+          "chapterId": 41,
+          "verseNumber": 39
+        },
+        {
+          "chapterId": 57,
+          "verseNumber": 2
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "arabic": "ٱلْمُمِيتُ",
+      "ebced": 490,
+      "quranRefs": [
+        {
+          "chapterId": 3,
+          "verseNumber": 156
+        },
+        {
+          "chapterId": 15,
+          "verseNumber": 23
+        },
+        {
+          "chapterId": 57,
+          "verseNumber": 2
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "arabic": "ٱلْحَيُّ",
+      "ebced": 18,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 255
+        },
+        {
+          "chapterId": 3,
+          "verseNumber": 2
+        },
+        {
+          "chapterId": 25,
+          "verseNumber": 58
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "arabic": "ٱلْقَيُّومُ",
+      "ebced": 156,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 255
+        },
+        {
+          "chapterId": 3,
+          "verseNumber": 2
+        },
+        {
+          "chapterId": 20,
+          "verseNumber": 111
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "arabic": "ٱلْوَاجِدُ",
+      "ebced": 14,
+      "quranRefs": [
+        {
+          "chapterId": 38,
+          "verseNumber": 44
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "arabic": "ٱلْمَاجِدُ",
+      "ebced": 48,
+      "quranRefs": [
+        {
+          "chapterId": 11,
+          "verseNumber": 73
+        },
+        {
+          "chapterId": 85,
+          "verseNumber": 15
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "arabic": "ٱلْوَاحِدُ",
+      "ebced": 19,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 163
+        },
+        {
+          "chapterId": 12,
+          "verseNumber": 39
+        },
+        {
+          "chapterId": 38,
+          "verseNumber": 65
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "arabic": "ٱلصَّمَدُ",
+      "ebced": 134,
+      "quranRefs": [
+        {
+          "chapterId": 112,
+          "verseNumber": 2
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "arabic": "ٱلْقَادِرُ",
+      "ebced": 305,
+      "quranRefs": [
+        {
+          "chapterId": 6,
+          "verseNumber": 65
+        },
+        {
+          "chapterId": 36,
+          "verseNumber": 81
+        },
+        {
+          "chapterId": 75,
+          "verseNumber": 40
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "arabic": "ٱلْمُقْتَدِرُ",
+      "ebced": 744,
+      "quranRefs": [
+        {
+          "chapterId": 18,
+          "verseNumber": 45
+        },
+        {
+          "chapterId": 54,
+          "verseNumber": 42
+        },
+        {
+          "chapterId": 54,
+          "verseNumber": 55
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "arabic": "ٱلْمُقَدِّمُ",
+      "ebced": 184,
+      "quranRefs": [
+        {
+          "chapterId": 16,
+          "verseNumber": 61
+        },
+        {
+          "chapterId": 50,
+          "verseNumber": 28
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "arabic": "ٱلْمُؤَخِّرُ",
+      "ebced": 846,
+      "quranRefs": [
+        {
+          "chapterId": 14,
+          "verseNumber": 42
+        },
+        {
+          "chapterId": 71,
+          "verseNumber": 4
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "arabic": "ٱلْأَوَّلُ",
+      "ebced": 37,
+      "quranRefs": [
+        {
+          "chapterId": 57,
+          "verseNumber": 3
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "arabic": "ٱلْآخِرُ",
+      "ebced": 801,
+      "quranRefs": [
+        {
+          "chapterId": 57,
+          "verseNumber": 3
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "arabic": "ٱلظَّاهِرُ",
+      "ebced": 1106,
+      "quranRefs": [
+        {
+          "chapterId": 57,
+          "verseNumber": 3
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "arabic": "ٱلْبَاطِنُ",
+      "ebced": 62,
+      "quranRefs": [
+        {
+          "chapterId": 57,
+          "verseNumber": 3
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "arabic": "ٱلْوَالِي",
+      "ebced": 47,
+      "quranRefs": [
+        {
+          "chapterId": 13,
+          "verseNumber": 11
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "arabic": "ٱلْمُتَعَالِي",
+      "ebced": 551,
+      "quranRefs": [
+        {
+          "chapterId": 13,
+          "verseNumber": 9
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "arabic": "ٱلْبَرُّ",
+      "ebced": 202,
+      "quranRefs": [
+        {
+          "chapterId": 52,
+          "verseNumber": 28
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "arabic": "ٱلتَّوَّابُ",
+      "ebced": 409,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 37
+        },
+        {
+          "chapterId": 2,
+          "verseNumber": 128
+        },
+        {
+          "chapterId": 49,
+          "verseNumber": 12
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "arabic": "ٱلْمُنْتَقِمُ",
+      "ebced": 630,
+      "quranRefs": [
+        {
+          "chapterId": 32,
+          "verseNumber": 22
+        },
+        {
+          "chapterId": 43,
+          "verseNumber": 41
+        },
+        {
+          "chapterId": 44,
+          "verseNumber": 16
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "arabic": "ٱلْعَفُوُّ",
+      "ebced": 156,
+      "quranRefs": [
+        {
+          "chapterId": 4,
+          "verseNumber": 99
+        },
+        {
+          "chapterId": 22,
+          "verseNumber": 60
+        },
+        {
+          "chapterId": 42,
+          "verseNumber": 30
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "arabic": "ٱلرَّؤُوفُ",
+      "ebced": 286,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 143
+        },
+        {
+          "chapterId": 9,
+          "verseNumber": 117
+        },
+        {
+          "chapterId": 59,
+          "verseNumber": 10
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "arabic": "مَالِكُ ٱلْمُلْكِ",
+      "ebced": 212,
+      "quranRefs": [
+        {
+          "chapterId": 3,
+          "verseNumber": 26
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "arabic": "ذُو ٱلْجَلَالِ وَٱلْإِكْرَامِ",
+      "ebced": 1100,
+      "quranRefs": [
+        {
+          "chapterId": 55,
+          "verseNumber": 27
+        },
+        {
+          "chapterId": 55,
+          "verseNumber": 78
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "arabic": "ٱلْمُقْسِطُ",
+      "ebced": 209,
+      "quranRefs": [
+        {
+          "chapterId": 3,
+          "verseNumber": 18
+        },
+        {
+          "chapterId": 7,
+          "verseNumber": 29
+        },
+        {
+          "chapterId": 21,
+          "verseNumber": 47
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "arabic": "ٱلْجَامِعُ",
+      "ebced": 114,
+      "quranRefs": [
+        {
+          "chapterId": 3,
+          "verseNumber": 9
+        },
+        {
+          "chapterId": 4,
+          "verseNumber": 140
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "arabic": "ٱلْغَنِيُّ",
+      "ebced": 1060,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 267
+        },
+        {
+          "chapterId": 35,
+          "verseNumber": 15
+        },
+        {
+          "chapterId": 47,
+          "verseNumber": 38
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "arabic": "ٱلْمُغْنِي",
+      "ebced": 1100,
+      "quranRefs": [
+        {
+          "chapterId": 9,
+          "verseNumber": 28
+        },
+        {
+          "chapterId": 53,
+          "verseNumber": 48
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "arabic": "ٱلْمَانِعُ",
+      "ebced": 161,
+      "quranRefs": [
+        {
+          "chapterId": 35,
+          "verseNumber": 2
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "arabic": "ٱلضَّارُّ",
+      "ebced": 1001,
+      "quranRefs": [
+        {
+          "chapterId": 6,
+          "verseNumber": 17
+        },
+        {
+          "chapterId": 10,
+          "verseNumber": 107
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "arabic": "ٱلنَّافِعُ",
+      "ebced": 201,
+      "quranRefs": [
+        {
+          "chapterId": 6,
+          "verseNumber": 17
+        },
+        {
+          "chapterId": 10,
+          "verseNumber": 107
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "arabic": "ٱلنُّورُ",
+      "ebced": 256,
+      "quranRefs": [
+        {
+          "chapterId": 24,
+          "verseNumber": 35
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "arabic": "ٱلْهَادِي",
+      "ebced": 20,
+      "quranRefs": [
+        {
+          "chapterId": 22,
+          "verseNumber": 54
+        },
+        {
+          "chapterId": 25,
+          "verseNumber": 31
+        },
+        {
+          "chapterId": 28,
+          "verseNumber": 56
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "arabic": "ٱلْبَدِيعُ",
+      "ebced": 86,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 117
+        },
+        {
+          "chapterId": 6,
+          "verseNumber": 101
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "arabic": "ٱلْبَاقِي",
+      "ebced": 113,
+      "quranRefs": [
+        {
+          "chapterId": 55,
+          "verseNumber": 27
+        },
+        {
+          "chapterId": 28,
+          "verseNumber": 88
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "arabic": "ٱلْوَارِثُ",
+      "ebced": 707,
+      "quranRefs": [
+        {
+          "chapterId": 15,
+          "verseNumber": 23
+        },
+        {
+          "chapterId": 19,
+          "verseNumber": 40
+        },
+        {
+          "chapterId": 21,
+          "verseNumber": 89
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "arabic": "ٱلرَّشِيدُ",
+      "ebced": 514,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 256
+        },
+        {
+          "chapterId": 11,
+          "verseNumber": 87
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "arabic": "ٱلصَّبُورُ",
+      "ebced": 298,
+      "quranRefs": [
+        {
+          "chapterId": 2,
+          "verseNumber": 153
+        },
+        {
+          "chapterId": 16,
+          "verseNumber": 127
+        }
+      ]
+    }
+  ]
+}

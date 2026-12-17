@@ -1,0 +1,605 @@
+{
+  "id": "en",
+  "language": "en",
+  "title": "English (99 Names of Allah)",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-17T14:08:44.818Z",
+  "contentHash": "af89a40a1aafc48b30c4cb9a634fad2ff1816eea1f6fc0fc6cbc7079418c0463",
+  "nameCount": 99,
+  "items": [
+    {
+      "id": 1,
+      "name": "Allah",
+      "meaning": "The One and Only God, possessor of all perfection.",
+      "explanation": "The supreme proper name of God encompassing all His beautiful attributes. Remembering this name strengthens pure monotheism and anchors the heart solely in Him."
+    },
+    {
+      "id": 2,
+      "name": "Ar-Rahman",
+      "meaning": "The Most Gracious, the Entirely Merciful.",
+      "explanation": "The One whose vast mercy encompasses all creation in this world without distinction. Reflecting on this name inspires compassion and kindness toward every creature."
+    },
+    {
+      "id": 3,
+      "name": "Ar-Rahim",
+      "meaning": "The Most Merciful, the Especially Merciful.",
+      "explanation": "The One who bestows special, eternal mercy upon the believers in the Hereafter. It fills the heart with hope, gratitude, and gentleness."
+    },
+    {
+      "id": 4,
+      "name": "Al-Malik",
+      "meaning": "The King and Owner of Dominion.",
+      "explanation": "The absolute Sovereign and Ruler of the entire universe with no partner. Contemplating this name frees the heart from attachment to worldly power."
+    },
+    {
+      "id": 5,
+      "name": "Al-Quddus",
+      "meaning": "The Absolutely Pure and Most Holy.",
+      "explanation": "The One completely free from every imperfection, flaw, or limitation. Remembering this name inspires purification of the heart, intentions, and deeds."
+    },
+    {
+      "id": 6,
+      "name": "As-Salam",
+      "meaning": "The Source of Peace and Perfection.",
+      "explanation": "The One free from all defects and the Giver of true peace, safety, and tranquility. Invoking this name brings serenity to the soul."
+    },
+    {
+      "id": 7,
+      "name": "Al-Mu'min",
+      "meaning": "The Granter of Security and Faith.",
+      "explanation": "The One who illuminates hearts with faith and grants safety from fear. Inspired by this name, a believer strives to be trustworthy and a source of safety for others."
+    },
+    {
+      "id": 8,
+      "name": "Al-Muhaymin",
+      "meaning": "The Guardian, the Overseer.",
+      "explanation": "The Ever-Watchful Protector who witnesses and guards every detail of creation. Awareness of this name cultivates mindfulness and integrity."
+    },
+    {
+      "id": 9,
+      "name": "Al-Aziz",
+      "meaning": "The Almighty, the All-Honorable.",
+      "explanation": "The Invincible possessor of supreme might and honor. It reminds the believer that true dignity and strength belong solely to Allah."
+    },
+    {
+      "id": 10,
+      "name": "Al-Jabbar",
+      "meaning": "The Compeller, the Restorer.",
+      "explanation": "The Irresistible whose will prevails, and the Compassionate Mender of broken hearts. He heals wounds and restores what is broken."
+    },
+    {
+      "id": 11,
+      "name": "Al-Mutakabbir",
+      "meaning": "The Supreme, the Majestic.",
+      "explanation": "The One to whom all greatness and majesty exclusively belong. Knowing this name humbles the servant and removes arrogance from the heart."
+    },
+    {
+      "id": 12,
+      "name": "Al-Khaliq",
+      "meaning": "The Creator.",
+      "explanation": "The One who brings all things into existence from nothing with perfect measure. Reflecting on creation deepens awe and gratitude toward the Creator."
+    },
+    {
+      "id": 13,
+      "name": "Al-Bari",
+      "meaning": "The Evolver, the Maker from Nothing.",
+      "explanation": "The One who originates creation in complete harmony and perfection without any flaw or prior model."
+    },
+    {
+      "id": 14,
+      "name": "Al-Musawwir",
+      "meaning": "The Fashioner, the Bestower of Forms.",
+      "explanation": "The One who shapes and gives every creature its unique form, beauty, and distinguishing features."
+    },
+    {
+      "id": 15,
+      "name": "Al-Ghaffar",
+      "meaning": "The Repeatedly Forgiving.",
+      "explanation": "The One who constantly conceals faults and forgives sins again and again whenever His servants turn back in repentance."
+    },
+    {
+      "id": 16,
+      "name": "Al-Qahhar",
+      "meaning": "The All-Subduer, the Dominant.",
+      "explanation": "The One who has absolute mastery and dominance over all creation, subduing every force by His will."
+    },
+    {
+      "id": 17,
+      "name": "Al-Wahhab",
+      "meaning": "The Supreme Bestower.",
+      "explanation": "The One who generously gives countless blessings freely and without expecting anything in return."
+    },
+    {
+      "id": 18,
+      "name": "Ar-Razzaq",
+      "meaning": "The Provider, the Sustainer.",
+      "explanation": "The One who creates and continuously delivers both physical and spiritual sustenance to every living being."
+    },
+    {
+      "id": 19,
+      "name": "Al-Fattah",
+      "meaning": "The Opener, the Judge.",
+      "explanation": "The One who opens doors of mercy, guidance, and relief, and judges between truth and falsehood with perfect justice."
+    },
+    {
+      "id": 20,
+      "name": "Al-Alim",
+      "meaning": "The All-Knowing.",
+      "explanation": "The One whose knowledge encompasses everything—past, present, future, seen, and unseen, including the secrets of every heart."
+    },
+    {
+      "id": 21,
+      "name": "Al-Qabid",
+      "meaning": "The Withholder, the Restrainer.",
+      "explanation": "The One who constricts or withholds sustenance and ease according to His infinite wisdom, testing and refining His servants."
+    },
+    {
+      "id": 22,
+      "name": "Al-Basit",
+      "meaning": "The Expander, the Extender.",
+      "explanation": "The One who expands sustenance, mercy, and serenity in the hearts of His servants, bringing relief after hardship."
+    },
+    {
+      "id": 23,
+      "name": "Al-Khafid",
+      "meaning": "The Abaser, the Humbler.",
+      "explanation": "The One who lowers the arrogant and oppressors by His justice, reminding humanity to remain humble."
+    },
+    {
+      "id": 24,
+      "name": "Ar-Rafi",
+      "meaning": "The Exalter, the Elevator.",
+      "explanation": "The One who raises in honor and rank those who hold fast to faith, knowledge, and humility."
+    },
+    {
+      "id": 25,
+      "name": "Al-Mu'izz",
+      "meaning": "The Honorer, the Bestower of Honor.",
+      "explanation": "The One who grants true honor, strength, and dignity to whomever He wills."
+    },
+    {
+      "id": 26,
+      "name": "Al-Mudhill",
+      "meaning": "The Dishonorer, the Humiliator.",
+      "explanation": "The One who humiliates those who persist in tyranny and arrogance, demonstrating that all authority is His alone."
+    },
+    {
+      "id": 27,
+      "name": "As-Sami",
+      "meaning": "The All-Hearing.",
+      "explanation": "The One who hears every sound, whisper, and silent prayer without anything escaping Him."
+    },
+    {
+      "id": 28,
+      "name": "Al-Basir",
+      "meaning": "The All-Seeing.",
+      "explanation": "The One who sees all things clearly, both manifest and hidden, cultivating mindfulness in every action."
+    },
+    {
+      "id": 29,
+      "name": "Al-Hakam",
+      "meaning": "The Impartial Judge.",
+      "explanation": "The Ultimate Arbitrator whose judgment is always just, final, and free from error."
+    },
+    {
+      "id": 30,
+      "name": "Al-Adl",
+      "meaning": "The Utterly Just.",
+      "explanation": "The One who is absolute justice itself, placing everything in its rightful place without the slightest wrong."
+    },
+    {
+      "id": 31,
+      "name": "Al-Latif",
+      "meaning": "The Subtle One, the Most Gentle.",
+      "explanation": "The One who knows the finest subtleties and bestows kindness upon His servants in gentle, often unseen ways."
+    },
+    {
+      "id": 32,
+      "name": "Al-Khabir",
+      "meaning": "The All-Aware.",
+      "explanation": "The One who is fully aware of the inner reality, secrets, and hidden dimensions of all things."
+    },
+    {
+      "id": 33,
+      "name": "Al-Halim",
+      "meaning": "The Most Forbearing.",
+      "explanation": "The One who is gentle and patient, never hastening punishment despite having complete power, granting time to repent."
+    },
+    {
+      "id": 34,
+      "name": "Al-Azim",
+      "meaning": "The Magnificent, the Supreme.",
+      "explanation": "The One whose greatness and majesty transcend all human comprehension, inspiring deep reverence."
+    },
+    {
+      "id": 35,
+      "name": "Al-Ghafur",
+      "meaning": "The Great Forgiver.",
+      "explanation": "The One whose forgiveness is boundless, pardoning sins no matter how great when a servant sincerely repents."
+    },
+    {
+      "id": 36,
+      "name": "Ash-Shakur",
+      "meaning": "The Most Appreciative.",
+      "explanation": "The One who richly rewards even the smallest sincere good deed many times over."
+    },
+    {
+      "id": 37,
+      "name": "Al-Aliyy",
+      "meaning": "The Most High, the Exalted.",
+      "explanation": "The One who is infinitely above all creation in rank, power, and majesty."
+    },
+    {
+      "id": 38,
+      "name": "Al-Kabir",
+      "meaning": "The Most Great.",
+      "explanation": "The One whose greatness is beyond all measure; every worldly worry is small beside His majesty."
+    },
+    {
+      "id": 39,
+      "name": "Al-Hafiz",
+      "meaning": "The Preserver, the Protector.",
+      "explanation": "The One who guards and preserves all creation in balance and protects His servants from harm."
+    },
+    {
+      "id": 40,
+      "name": "Al-Muqit",
+      "meaning": "The Sustainer, the Nourisher.",
+      "explanation": "The One who provides nourishment and strength to both body and soul, watching over every need."
+    },
+    {
+      "id": 41,
+      "name": "Al-Hasib",
+      "meaning": "The Reckoner, the Sufficient.",
+      "explanation": "The One who is completely sufficient for His servants and takes accurate account of all deeds."
+    },
+    {
+      "id": 42,
+      "name": "Al-Jalil",
+      "meaning": "The Majestic.",
+      "explanation": "The One endowed with supreme glory, splendor, and awe-inspiring majesty."
+    },
+    {
+      "id": 43,
+      "name": "Al-Karim",
+      "meaning": "The Most Generous, the Noble.",
+      "explanation": "The One of boundless generosity and nobility who gives abundantly even before being asked."
+    },
+    {
+      "id": 44,
+      "name": "Ar-Raqib",
+      "meaning": "The Watchful.",
+      "explanation": "The Ever-Vigilant Observer who continuously watches over all creatures and their innermost intentions."
+    },
+    {
+      "id": 45,
+      "name": "Al-Mujib",
+      "meaning": "The Responsive One.",
+      "explanation": "The One who listens to every sincere supplication and responds in the wisest and best manner."
+    },
+    {
+      "id": 46,
+      "name": "Al-Wasi",
+      "meaning": "The All-Encompassing, the Boundless.",
+      "explanation": "The One whose knowledge, mercy, forgiveness, and bounty are limitless and all-embracing."
+    },
+    {
+      "id": 47,
+      "name": "Al-Hakim",
+      "meaning": "The All-Wise.",
+      "explanation": "The One whose every decree and creation is filled with perfect wisdom and purpose."
+    },
+    {
+      "id": 48,
+      "name": "Al-Wadud",
+      "meaning": "The Most Loving.",
+      "explanation": "The One who deeply loves His righteous servants and is most worthy of pure love and devotion."
+    },
+    {
+      "id": 49,
+      "name": "Al-Majid",
+      "meaning": "The Most Glorious.",
+      "explanation": "The One of supreme glory, honor, and abundant generosity."
+    },
+    {
+      "id": 50,
+      "name": "Al-Ba'ith",
+      "meaning": "The Resurrector.",
+      "explanation": "The One who resurrects all creation on the Day of Judgment and revives dead hearts with guidance."
+    },
+    {
+      "id": 51,
+      "name": "Ash-Shahid",
+      "meaning": "The All-Witnessing.",
+      "explanation": "The One who is ever-present and witnesses everything that occurs in the heavens and the earth."
+    },
+    {
+      "id": 52,
+      "name": "Al-Haqq",
+      "meaning": "The Absolute Truth.",
+      "explanation": "The One whose existence is eternal reality and whose word and promise are absolute truth."
+    },
+    {
+      "id": 53,
+      "name": "Al-Wakil",
+      "meaning": "The Trustee, the Disposer of Affairs.",
+      "explanation": "The Ultimate Guardian who manages the affairs of those who place their complete trust in Him."
+    },
+    {
+      "id": 54,
+      "name": "Al-Qawiyy",
+      "meaning": "The All-Strong.",
+      "explanation": "The One of inexhaustible strength and power, untouched by fatigue or weakness."
+    },
+    {
+      "id": 55,
+      "name": "Al-Matin",
+      "meaning": "The Firm, the Steadfast.",
+      "explanation": "The One of unshakable power and firmness, inspiring steadfastness and resilience in faith."
+    },
+    {
+      "id": 56,
+      "name": "Al-Waliyy",
+      "meaning": "The Protecting Friend and Ally.",
+      "explanation": "The Loving Patron and Protector of the believers who guides them out of darkness into light."
+    },
+    {
+      "id": 57,
+      "name": "Al-Hamid",
+      "meaning": "The Praiseworthy.",
+      "explanation": "The One who is inherently worthy of all praise and gratitude in every circumstance."
+    },
+    {
+      "id": 58,
+      "name": "Al-Muhsi",
+      "meaning": "The All-Enumerating, the Counter.",
+      "explanation": "The One who encompasses and counts every single detail, creature, and deed in exact measure."
+    },
+    {
+      "id": 59,
+      "name": "Al-Mubdi",
+      "meaning": "The Originator.",
+      "explanation": "The One who initiates and brings forth all creation for the first time without any precedent."
+    },
+    {
+      "id": 60,
+      "name": "Al-Mu'id",
+      "meaning": "The Restorer, the Reinstater.",
+      "explanation": "The One who brings creation back to life after death and returns all things to Himself."
+    },
+    {
+      "id": 61,
+      "name": "Al-Muhyi",
+      "meaning": "The Giver of Life.",
+      "explanation": "The One who grants life to every living being, reviving both barren earth and weary hearts."
+    },
+    {
+      "id": 62,
+      "name": "Al-Mumit",
+      "meaning": "The Creator of Death.",
+      "explanation": "The One who ordains death as a passage to eternal life, reminding believers to prepare wisely."
+    },
+    {
+      "id": 63,
+      "name": "Al-Hayy",
+      "meaning": "The Ever-Living.",
+      "explanation": "The One who possesses eternal, self-sustaining life that never ends or diminishes."
+    },
+    {
+      "id": 64,
+      "name": "Al-Qayyum",
+      "meaning": "The Self-Subsisting Sustainer.",
+      "explanation": "The One who exists independently and continuously sustains and upholds the entire universe."
+    },
+    {
+      "id": 65,
+      "name": "Al-Wajid",
+      "meaning": "The Perceiver, the Finder.",
+      "explanation": "The Self-Sufficient One who lacks nothing and has everything within His reach."
+    },
+    {
+      "id": 66,
+      "name": "Al-Majid",
+      "meaning": "The Illustrious, the Noble.",
+      "explanation": "The One of sublime nobility, grandeur, and limitless generosity."
+    },
+    {
+      "id": 67,
+      "name": "Al-Wahid",
+      "meaning": "The One, the Indivisible.",
+      "explanation": "The Unique One without partner, equal, or division in His essence, attributes, or actions."
+    },
+    {
+      "id": 68,
+      "name": "As-Samad",
+      "meaning": "The Eternal Refuge.",
+      "explanation": "The Self-Sufficient Master upon whom all creation depends while He depends on nothing."
+    },
+    {
+      "id": 69,
+      "name": "Al-Qadir",
+      "meaning": "The All-Capable, the Omnipotent.",
+      "explanation": "The One who has complete power and ability to decree and accomplish whatever He wills."
+    },
+    {
+      "id": 70,
+      "name": "Al-Muqtadir",
+      "meaning": "The All-Determiner, the Dominant in Power.",
+      "explanation": "The One who possesses absolute, prevailing power and complete authority over every decree."
+    },
+    {
+      "id": 71,
+      "name": "Al-Muqaddim",
+      "meaning": "The Expediter, the Advancer.",
+      "explanation": "The One who brings forward and advances whomever and whatever He wills in wisdom."
+    },
+    {
+      "id": 72,
+      "name": "Al-Mu'akhkhir",
+      "meaning": "The Delayer, the Postponer.",
+      "explanation": "The One who delays or holds back whatever He wills according to His perfect timing and wisdom."
+    },
+    {
+      "id": 73,
+      "name": "Al-Awwal",
+      "meaning": "The First.",
+      "explanation": "The Eternal First whose existence has no beginning, preceding all of creation."
+    },
+    {
+      "id": 74,
+      "name": "Al-Akhir",
+      "meaning": "The Last.",
+      "explanation": "The Eternal Last whose existence has no end, remaining forever after all else perishes."
+    },
+    {
+      "id": 75,
+      "name": "Az-Zahir",
+      "meaning": "The Manifest.",
+      "explanation": "The One whose existence and majesty are unmistakably evident through all signs in the universe."
+    },
+    {
+      "id": 76,
+      "name": "Al-Batin",
+      "meaning": "The Hidden, the Intimately Near.",
+      "explanation": "The One whose essence transcends physical perception while being closer and more aware of hidden realities than anything."
+    },
+    {
+      "id": 77,
+      "name": "Al-Wali",
+      "meaning": "The Sole Governor.",
+      "explanation": "The One who singularly governs, directs, and oversees every affair of the cosmos."
+    },
+    {
+      "id": 78,
+      "name": "Al-Muta'ali",
+      "meaning": "The Self-Exalted, the Most High.",
+      "explanation": "The One supremely exalted above every imperfection, limitation, or likeness to creation."
+    },
+    {
+      "id": 79,
+      "name": "Al-Barr",
+      "meaning": "The Source of All Goodness.",
+      "explanation": "The Most Kind and Beneficent, from whom every goodness, mercy, and gentle favor flows."
+    },
+    {
+      "id": 80,
+      "name": "At-Tawwab",
+      "meaning": "The Ever-Acceptor of Repentance.",
+      "explanation": "The One who continually guides servants to repent and repeatedly accepts their sincere return."
+    },
+    {
+      "id": 81,
+      "name": "Al-Muntaqim",
+      "meaning": "The Avenger, the Enforcer of Justice.",
+      "explanation": "The One who justly holds persistent oppressors accountable and vindicates the wronged."
+    },
+    {
+      "id": 82,
+      "name": "Al-Afuww",
+      "meaning": "The Pardoner, the Effacer of Sins.",
+      "explanation": "The One who completely erases sins as though they never happened, pardoning with boundless grace."
+    },
+    {
+      "id": 83,
+      "name": "Ar-Ra'uf",
+      "meaning": "The Most Compassionate, the Tenderly Merciful.",
+      "explanation": "The One of immense tenderness and pity who eases burdens and cares gently for His servants."
+    },
+    {
+      "id": 84,
+      "name": "Malik-ul-Mulk",
+      "meaning": "Master of the Kingdom, Owner of All Sovereignty.",
+      "explanation": "The Eternal Owner of all dominion who grants and withdraws authority as He wills."
+    },
+    {
+      "id": 85,
+      "name": "Dhul-Jalali wal-Ikram",
+      "meaning": "Possessor of Majesty and Generosity.",
+      "explanation": "The Lord of awe-inspiring Majesty and boundless Honor and Generosity, deeply cherished in supplication."
+    },
+    {
+      "id": 86,
+      "name": "Al-Muqsit",
+      "meaning": "The Equitable, the Justly Balanced.",
+      "explanation": "The One who establishes complete fairness, harmony, and equitable justice in all affairs."
+    },
+    {
+      "id": 87,
+      "name": "Al-Jami",
+      "meaning": "The Gatherer, the Uniter.",
+      "explanation": "The One who brings together whatever He wills and will gather all humanity on the Day of Resurrection."
+    },
+    {
+      "id": 88,
+      "name": "Al-Ghaniyy",
+      "meaning": "The Self-Sufficient, the Wealthy.",
+      "explanation": "The One who is completely rich and free of all need, while all of creation depends on Him."
+    },
+    {
+      "id": 89,
+      "name": "Al-Mughni",
+      "meaning": "The Enricher.",
+      "explanation": "The One who enriches His servants materially and spiritually, granting contentment and sufficiency."
+    },
+    {
+      "id": 90,
+      "name": "Al-Mani",
+      "meaning": "The Preventer, the Shielder.",
+      "explanation": "The One who withholds or prevents harm out of wisdom and protection, shielding servants from what is bad for them."
+    },
+    {
+      "id": 91,
+      "name": "Ad-Darr",
+      "meaning": "The Creator of Harm and Trial.",
+      "explanation": "The One who permits hardship or trial purely by His wisdom; no harm can touch anyone without His leave. Usually invoked together with An-Nafi."
+    },
+    {
+      "id": 92,
+      "name": "An-Nafi",
+      "meaning": "The Propitious, the Benefactor.",
+      "explanation": "The One who creates all benefit, goodness, and healing, bestowing lasting profit upon His servants."
+    },
+    {
+      "id": 93,
+      "name": "An-Nur",
+      "meaning": "The Light.",
+      "explanation": "The Light of the heavens and the earth who illuminates hearts with faith, clarity, and guidance."
+    },
+    {
+      "id": 94,
+      "name": "Al-Hadi",
+      "meaning": "The Guide.",
+      "explanation": "The One who guides every creature to its purpose and leads sincere hearts along the straight path."
+    },
+    {
+      "id": 95,
+      "name": "Al-Badi",
+      "meaning": "The Incomparable Originator.",
+      "explanation": "The One who innovates and creates the heavens and the earth with breathtaking beauty and no prior model."
+    },
+    {
+      "id": 96,
+      "name": "Al-Baqi",
+      "meaning": "The Everlasting.",
+      "explanation": "The One whose existence is eternal and unchanging while everything else passes away."
+    },
+    {
+      "id": 97,
+      "name": "Al-Warith",
+      "meaning": "The Inheritor of All.",
+      "explanation": "The Supreme Inheritor to whom all possessions and dominion ultimately return."
+    },
+    {
+      "id": 98,
+      "name": "Ar-Rashid",
+      "meaning": "The Guide to the Right Path.",
+      "explanation": "The Infallible Teacher who directs all affairs with unerring wisdom and grants sound judgment."
+    },
+    {
+      "id": 99,
+      "name": "As-Sabur",
+      "meaning": "The Most Patient.",
+      "explanation": "The Patient One who never hastens retribution and ordains everything at its exact, wisest time."
+    }
+  ]
+}
