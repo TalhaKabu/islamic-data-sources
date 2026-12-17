@@ -1,0 +1,48 @@
+{
+  "version": "1.0.0",
+  "contentHash": "3049e2ae7f59216e9b903be4ab6d5b59cb20ea683af062d203aeb04dbd6fa7d6",
+  "tafsirs": [
+    {
+      "id": "tr_el_muhtasar",
+      "language": "tr",
+      "title": "El-Muhtasar Tefsiri",
+      "author": "Tefsir Araştırmaları Merkezi",
+      "description": "Kur'an-ı Kerim'in kısa ve öz açıklaması.",
+      "source": "QuranEnc — Al-Mukhtasar (TR)",
+      "direction": "ltr",
+      "isDefaultForLanguage": true,
+      "sizeBytes": 2492749,
+      "version": "1.0.0",
+      "contentHash": "abc1023edf896989c1f1fd0e715f2543f66620af42244ce221450498c39ffa2f",
+      "file": "tr_el_muhtasar.json"
+    },
+    {
+      "id": "tr_elmalili",
+      "language": "tr",
+      "title": "Elmalılı Hamdi Yazır Tefsiri",
+      "author": "Elmalılı M. Hamdi Yazır",
+      "description": "Hak Dini Kur'an Dili tefsiri.",
+      "source": "Hak Dini Kur'an Dili",
+      "direction": "ltr",
+      "isDefaultForLanguage": false,
+      "sizeBytes": 11957334,
+      "version": "1.0.0",
+      "contentHash": "ffc5e9391f479af6da348341e2f2d6dc7a07e8d5c62357379e9d51e0219ac31a",
+      "file": "tr_elmalili.json"
+    },
+    {
+      "id": "en_ibn_kathir",
+      "language": "en",
+      "title": "Tafsir Ibn Kathir",
+      "author": "Imam Ismail ibn Kathir",
+      "description": "Abridged English commentary of the Noble Quran.",
+      "source": "spa5k/tafsir_api — Tafsir Ibn Kathir",
+      "direction": "ltr",
+      "isDefaultForLanguage": true,
+      "sizeBytes": 11761945,
+      "version": "1.0.0",
+      "contentHash": "291579f1ce182173485c50be180ca59c5fc9014a9f7eaca9fb6d3034de6e8b3d",
+      "file": "en_ibn_kathir.json"
+    }
+  ]
+}
