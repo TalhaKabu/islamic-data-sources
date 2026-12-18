@@ -2,11 +2,13 @@
   {
     "id": 0,
     "name": "Mişari bin Raşid El-Afasi",
-    "fileName": "alafasy"
+    "fileName": "alafasy",
+    "timingsVersion": 3
   },
   {
     "id": 1,
     "name": "Yasir bin Raşid El-Davsari",
-    "fileName": "dussary"
+    "fileName": "dussary",
+    "timingsVersion": 3
   }
 ]
