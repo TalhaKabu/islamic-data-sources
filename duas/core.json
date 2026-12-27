@@ -1,0 +1,4715 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T21:59:00.296Z",
+  "contentHash": "2ccd13806d53069752adf30b7230fb5cdaec0a5c436e023de55d592c4a133c7d",
+  "duaCount": 436,
+  "categories": [
+    {
+      "id": "sabah_aksam",
+      "iconKey": "wb_twilight",
+      "sourceGroup": "hadith",
+      "sortOrder": 1
+    },
+    {
+      "id": "uyku_uyanma",
+      "iconKey": "bedtime",
+      "sourceGroup": "hadith",
+      "sortOrder": 2
+    },
+    {
+      "id": "abdest_ev_mescid",
+      "iconKey": "mosque",
+      "sourceGroup": "hadith",
+      "sortOrder": 3
+    },
+    {
+      "id": "ezan_namaz",
+      "iconKey": "self_improvement",
+      "sourceGroup": "hadith",
+      "sortOrder": 4
+    },
+    {
+      "id": "gunluk_hayat",
+      "iconKey": "restaurant",
+      "sourceGroup": "hadith",
+      "sortOrder": 5
+    },
+    {
+      "id": "yolculuk_hac_tabiat",
+      "iconKey": "flight_takeoff",
+      "sourceGroup": "hadith",
+      "sortOrder": 6
+    },
+    {
+      "id": "sikinti_borc_korunma",
+      "iconKey": "shield",
+      "sourceGroup": "hadith",
+      "sortOrder": 7
+    },
+    {
+      "id": "hasta_cenaze_kabir",
+      "iconKey": "healing",
+      "sourceGroup": "hadith",
+      "sortOrder": 8
+    },
+    {
+      "id": "cevaami_dualar",
+      "iconKey": "auto_awesome",
+      "sourceGroup": "hadith",
+      "sortOrder": 9
+    },
+    {
+      "id": "zikir_tesbih_istigfar",
+      "iconKey": "grain",
+      "sourceGroup": "hadith",
+      "sortOrder": 10
+    },
+    {
+      "id": "kuran_fatiha_rabbena",
+      "iconKey": "menu_book",
+      "sourceGroup": "quran",
+      "sortOrder": 11
+    },
+    {
+      "id": "kuran_peygamberler",
+      "iconKey": "history_edu",
+      "sourceGroup": "quran",
+      "sortOrder": 12
+    },
+    {
+      "id": "kuran_istiaze_allahumme",
+      "iconKey": "security",
+      "sourceGroup": "quran",
+      "sortOrder": 13
+    },
+    {
+      "id": "kuran_zikir_ayetleri",
+      "iconKey": "brightness_7",
+      "sourceGroup": "quran",
+      "sortOrder": 14
+    },
+    {
+      "id": "fazilet_adap",
+      "iconKey": "lightbulb",
+      "sourceGroup": "principle",
+      "sortOrder": 15
+    }
+  ],
+  "duas": [
+    {
+      "id": 1,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحٖیمِ ﴿1﴾ اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمٖینَۙ ﴿2﴾ اَلرَّحْمٰنِ الرَّحٖیمِۙ ﴿3﴾ مَالِكِ یَوْمِ الدّٖینِؕ ﴿4﴾ اِیَّاكَ نَعْبُدُ وَاِیَّاكَ نَسْتَعٖینُؕ ﴿5﴾ اِهْدِنَا الصِّرَاطَ الْمُسْتَقٖیمَۙ ﴿6﴾ صِرَاطَ الَّذٖینَ اَنْعَمْتَ عَلَیْهِمْۙ غَیْرِ الْمَغْضُوبِ عَلَیْهِمْ وَلَا الضَّٓالّٖینَ ﴿7﴾",
+      "recommendedCount": 7,
+      "quranRef": {
+        "chapterId": 1,
+        "startVerse": 1,
+        "endVerse": 7
+      }
+    },
+    {
+      "id": 2,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا تَقَبَّلْ مِنَّا ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 2,
+        "startVerse": 127,
+        "endVerse": 127
+      }
+    },
+    {
+      "id": 3,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا وَاجْعَلْنَا مُسْلِمَیْنِ لَكَ وَمِنْ ذُرِّیَّتِنَٓا اُمَّةً مُسْلِمَةً لَكَࣕ وَاَرِنَا مَنَاسِكَنَا وَتُبْ عَلَیْنَاۚ اِنَّكَ اَنْتَ التَّوَّابُ الرَّحٖیمُ ﴿128﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 2,
+        "startVerse": 128,
+        "endVerse": 128
+      }
+    },
+    {
+      "id": 4,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا وَابْعَثْ فٖیهِمْ رَسُولًا مِنْهُمْ یَتْلُوا عَلَیْهِمْ اٰیَاتِكَ وَیُعَلِّمُهُمُ الْكِتَابَ وَالْحِكْمَةَ وَیُزَكّٖیهِمْؕ اِنَّكَ اَنْتَ الْعَزٖیزُ الْحَكٖیمُࣖ ﴿129﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 2,
+        "startVerse": 129,
+        "endVerse": 129
+      }
+    },
+    {
+      "id": 5,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 2,
+        "startVerse": 201,
+        "endVerse": 201
+      }
+    },
+    {
+      "id": 6,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَثَبِّتْ أَقْدَامَنَا وَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 2,
+        "startVerse": 250,
+        "endVerse": 250
+      }
+    },
+    {
+      "id": 7,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "سَمِعْنَا وَأَطَعْنَا ۖ غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 2,
+        "startVerse": 285,
+        "endVerse": 285
+      }
+    },
+    {
+      "id": 8,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا ۚ رَبَّنَا وَلَا تَحْمِلْ عَلَيْنَا إِصْرًا كَمَا حَمَلْتَهُ عَلَى الَّذِينَ مِن قَبْلِنَا ۚ رَبَّنَا وَلَا تُحَمِّلْنَا مَا لَا طَاقَةَ لَنَا بِهِ ۖ وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنتَ مَوْلَانَا فَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 2,
+        "startVerse": 286,
+        "endVerse": 286
+      }
+    },
+    {
+      "id": 9,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ اِذْ هَدَیْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةًۚ اِنَّكَ اَنْتَ الْوَهَّابُ ﴿8﴾ رَبَّنَٓا اِنَّكَ جَامِعُ النَّاسِ لِیَوْمٍ لَا رَیْبَ فٖیهِؕ اِنَّ اللّٰهَ لَا یُخْلِفُ الْمٖیعَادَࣖ ﴿9﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 3,
+        "startVerse": 8,
+        "endVerse": 9
+      }
+    },
+    {
+      "id": 10,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ النَّارِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 3,
+        "startVerse": 16,
+        "endVerse": 16
+      }
+    },
+    {
+      "id": 11,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَٓا اٰمَنَّا بِمَٓا اَنْزَلْتَ وَاتَّبَعْنَا الرَّسُولَ فَاكْتُبْنَا مَعَ الشَّاهِدٖینَ ﴿53﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 3,
+        "startVerse": 53,
+        "endVerse": 53
+      }
+    },
+    {
+      "id": 12,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا اغْفِرْ لَنَا ذُنُوبَنَا وَإِسْرَافَنَا فِي أَمْرِنَا وَثَبِّتْ أَقْدَامَنَا وَانصُرْنَا عَلَى الْقَوْمِ الْكَافِرِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 3,
+        "startVerse": 147,
+        "endVerse": 147
+      }
+    },
+    {
+      "id": 13,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "رَبَّنَا مَا خَلَقْتَ هَٰذَا بَاطِلًا سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ ۝ رَبَّنَا إِنَّكَ مَن تُدْخِلِ النَّارَ فَقَدْ أَخْزَيْتَهُ ۖ وَمَا لِلظَّالِمِينَ مِنْ أَنصَارٍ ۝ رَّبَّنَا إِنَّنَا سَمِعْنَا مُنَادِيًا يُنَادِي لِلْإِيمَانِ أَنْ آمِنُوا بِرَبِّكُمْ فَآمَنَّا ۚ رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الْأَبْرَارِ ۝ رَبَّنَا وَآتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ الْقِيَامَةِ ۗ إِنَّكَ لَا تُخْلِفُ الْمِيعَادَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 3,
+        "startVerse": 191,
+        "endVerse": 194
+      }
+    },
+    {
+      "id": 14,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا أَخْرِجْنَا مِنْ هَٰذِهِ الْقَرْيَةِ الظَّالِمِ أَهْلُهَا وَاجْعَل لَّنَا مِن لَّدُنكَ وَلِيًّا وَاجْعَل لَّنَا مِن لَّدُنكَ نَصِيرًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 4,
+        "startVerse": 75,
+        "endVerse": 75
+      }
+    },
+    {
+      "id": 15,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا آمَنَّا فَاكْتُبْنَا مَعَ الشَّاهِدِينَ ۝ وَمَا لَنَا لَا نُؤْمِنُ بِاللَّهِ وَمَا جَاءَنَا مِنَ الْحَقِّ وَنَطْمَعُ أَن يُدْخِلَنَا رَبُّنَا مَعَ الْقَوْمِ الصَّالِحِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 5,
+        "startVerse": 83,
+        "endVerse": 84
+      }
+    },
+    {
+      "id": 16,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا ظَلَمْنَا أَنفُسَنَا وَإِن لَّمْ تَغْفِرْ لَنَا وَتَرْحَمْنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 7,
+        "startVerse": 23,
+        "endVerse": 23
+      }
+    },
+    {
+      "id": 17,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا لَا تَجْعَلْنَا مَعَ الْقَوْمِ الظَّالِمِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 7,
+        "startVerse": 47,
+        "endVerse": 47
+      }
+    },
+    {
+      "id": 18,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "عَلَى اللَّهِ تَوَكَّلْنَا ۚ رَبَّنَا افْتَحْ بَيْنَنَا وَبَيْنَ قَوْمِنَا بِالْحَقِّ وَأَنتَ خَيْرُ الْفَاتِحِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 7,
+        "startVerse": 89,
+        "endVerse": 89
+      }
+    },
+    {
+      "id": 19,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا أَفْرِغْ عَلَيْنَا صَبْرًا وَتَوَفَّنَا مُسْلِمِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 7,
+        "startVerse": 126,
+        "endVerse": 126
+      }
+    },
+    {
+      "id": 20,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "لَئِن لَّمْ يَرْحَمْنَا رَبُّنَا وَيَغْفِرْ لَنَا لَنَكُونَنَّ مِنَ الْخَاسِرِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 7,
+        "startVerse": 149,
+        "endVerse": 149
+      }
+    },
+    {
+      "id": 21,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "عَلَى اللَّهِ تَوَكَّلْنَا رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلْقَوْمِ الظَّالِمِينَ ۝ وَنَجِّنَا بِرَحْمَتِكَ مِنَ الْقَوْمِ الْكَافِرِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 10,
+        "startVerse": 85,
+        "endVerse": 86
+      }
+    },
+    {
+      "id": 22,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا إِنَّكَ آتَيْتَ فِرْعَوْنَ وَمَلَأَهُ زِينَةً وَأَمْوَالًا فِي الْحَيَاةِ الدُّنْيَا رَبَّنَا لِيُضِلُّوا عَن سَبِيلِكَ ۖ رَبَّنَا اطْمِسْ عَلَىٰ أَمْوَالِهِمْ وَاشْدُدْ عَلَىٰ قُلُوبِهِمْ فَلَا يُؤْمِنُوا حَتَّىٰ يَرَوُا الْعَذَابَ الْأَلِيمَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 10,
+        "startVerse": 88,
+        "endVerse": 88
+      }
+    },
+    {
+      "id": 23,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَّبَّنَا إِنِّي أَسْكَنتُ مِن ذُرِّيَّتِي بِوَادٍ غَيْرِ ذِي زَرْعٍ عِندَ بَيْتِكَ الْمُحَرَّمِ رَبَّنَا لِيُقِيمُوا الصَّلَاةَ فَاجْعَلْ أَفْئِدَةً مِّنَ النَّاسِ تَهْوِي إِلَيْهِمْ وَارْزُقْهُم مِّنَ الثَّمَرَاتِ لَعَلَّهُمْ يَشْكُرُونَ ۝ رَبَّنَا إِنَّكَ تَعْلَمُ مَا نُخْفِي وَمَا نُعْلِنُ ۗ وَمَا يَخْفَىٰ عَلَى اللَّهِ مِن شَيْءٍ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 14,
+        "startVerse": 37,
+        "endVerse": 38
+      }
+    },
+    {
+      "id": 24,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ اجْعَلْنٖی مُقٖیمَ الصَّلٰوةِ وَمِنْ ذُرِّیَّتٖیࣗ رَبَّنَا وَتَقَبَّلْ دُعَٓاءِ ﴿40﴾ رَبَّنَا اغْفِرْ لٖی وَلِوَالِدَیَّ وَلِلْمُؤْمِنٖینَ یَوْمَ یَقُومُ الْحِسَابُࣖ ﴿41﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 14,
+        "startVerse": 40,
+        "endVerse": 41
+      }
+    },
+    {
+      "id": 25,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 18,
+        "startVerse": 10,
+        "endVerse": 10
+      }
+    },
+    {
+      "id": 26,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا إِنَّنَا نَخَافُ أَن يَفْرُطَ عَلَيْنَا أَوْ أَن يَطْغَىٰ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 20,
+        "startVerse": 45,
+        "endVerse": 45
+      }
+    },
+    {
+      "id": 27,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا آمَنَّا فَاغْفِرْ لَنَا وَارْحَمْنَا وَأَنتَ خَيْرُ الرَّاحِمِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 23,
+        "startVerse": 109,
+        "endVerse": 109
+      }
+    },
+    {
+      "id": 28,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا اصْرِفْ عَنَّا عَذَابَ جَهَنَّمَ ۖ إِنَّ عَذَابَهَا كَانَ غَرَامًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 25,
+        "startVerse": 65,
+        "endVerse": 65
+      }
+    },
+    {
+      "id": 29,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 25,
+        "startVerse": 74,
+        "endVerse": 74
+      }
+    },
+    {
+      "id": 30,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا وَسِعْتَ كُلَّ شَيْءٍ رَّحْمَةً وَعِلْمًا فَاغْفِرْ لِلَّذِينَ تَابُوا وَاتَّبَعُوا سَبِيلَكَ وَقِهِمْ عَذَابَ الْجَحِيمِ ۝ رَبَّنَا وَأَدْخِلْهُمْ جَنَّاتِ عَدْنٍ الَّتِي وَعَدتَّهُمْ وَمَن صَلَحَ مِنْ آبَائِهِمْ وَأَزْوَاجِهِمْ وَذُرِّيَّاتِهِمْ ۚ إِنَّكَ أَنتَ الْعَزِيزُ الْحَكِيمُ ۝ وَقِهِمُ السَّيِّئَاتِ ۚ وَمَن تَقِ السَّيِّئَاتِ يَوْمَئِذٍ فَقَدْ رَحِمْتَهُ ۚ وَذَٰلِكَ هُوَ الْفَوْزُ الْعَظِيمُ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 40,
+        "startVerse": 7,
+        "endVerse": 9
+      }
+    },
+    {
+      "id": 31,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِّلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَّحِيمٌ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 59,
+        "startVerse": 10,
+        "endVerse": 10
+      }
+    },
+    {
+      "id": 32,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَّبَّنَا عَلَيْكَ تَوَكَّلْنَا وَإِلَيْكَ أَنَبْنَا وَإِلَيْكَ الْمَصِيرُ ۝ رَبَّنَا لَا تَجْعَلْنَا فِتْنَةً لِّلَّذِينَ كَفَرُوا وَاغْفِرْ لَنَا رَبَّنَا ۖ إِنَّكَ أَنتَ الْعَزِيزُ الْحَكِيمُ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 60,
+        "startVerse": 4,
+        "endVerse": 5
+      }
+    },
+    {
+      "id": 33,
+      "categoryId": "kuran_fatiha_rabbena",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبَّنَا أَتْمِمْ لَنَا نُورَنَا وَاغْفِرْ لَنَا ۖ إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 66,
+        "startVerse": 8,
+        "endVerse": 8
+      }
+    },
+    {
+      "id": 34,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ اجْعَلْ هَٰذَا بَلَدًا آمِنًا وَارْزُقْ أَهْلَهُ مِنَ الثَّمَرَاتِ مَنْ آمَنَ مِنْهُم بِاللَّهِ وَالْيَوْمِ الْآخِرِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 2,
+        "startVerse": 126,
+        "endVerse": 126
+      }
+    },
+    {
+      "id": 35,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ إِنِّي نَذَرْتُ لَكَ مَا فِي بَطْنِي مُحَرَّرًا فَتَقَبَّلْ مِنِّي ۖ إِنَّكَ أَنتَ السَّمِيعُ الْعَلِيمُ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 3,
+        "startVerse": 35,
+        "endVerse": 35
+      }
+    },
+    {
+      "id": 36,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "وَإِنِّي أُعِيذُهَا بِكَ وَذُرِّيَّتَهَا مِنَ الشَّيْطَانِ الرَّجِيمِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 3,
+        "startVerse": 36,
+        "endVerse": 36
+      }
+    },
+    {
+      "id": 37,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ هَبْ لِي مِن لَّدُنكَ ذُرِّيَّةً طَيِّبَةً ۖ إِنَّكَ سَمِيعُ الدُّعَاءِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 3,
+        "startVerse": 38,
+        "endVerse": 38
+      }
+    },
+    {
+      "id": 38,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ إِنِّي لَا أَمْلِكُ إِلَّا نَفْسِي وَأَخِي ۖ فَافْرُقْ بَيْنَنَا وَبَيْنَ الْقَوْمِ الْفَاسِقِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 5,
+        "startVerse": 25,
+        "endVerse": 25
+      }
+    },
+    {
+      "id": 39,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "إِنِّي وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا ۖ وَمَا أَنَا مِنَ الْمُشْرِكِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 6,
+        "startVerse": 79,
+        "endVerse": 79
+      }
+    },
+    {
+      "id": 40,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "إِنَّ صَلَاتِي وَنُسُكِي وَمَحْيَايَ وَمَمَاتِي لِلَّهِ رَبِّ الْعَالَمِينَ ۝ لَا شَرِيكَ لَهُ ۖ وَبِذَٰلِكَ أُمِرْتُ وَأَنَا أَوَّلُ الْمُسْلِمِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 6,
+        "startVerse": 162,
+        "endVerse": 163
+      }
+    },
+    {
+      "id": 41,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "سُبْحَانَكَ تُبْتُ إِلَيْكَ وَأَنَا أَوَّلُ الْمُؤْمِنِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 7,
+        "startVerse": 143,
+        "endVerse": 143
+      }
+    },
+    {
+      "id": 42,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ اغْفِرْ لِي وَلِأَخِي وَأَدْخِلْنَا فِي رَحْمَتِكَ ۖ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 7,
+        "startVerse": 151,
+        "endVerse": 151
+      }
+    },
+    {
+      "id": 43,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "أَنتَ وَلِيُّنَا فَاغْفِرْ لَنَا وَارْحَمْنَا ۖ وَأَنتَ خَيْرُ الْغَافِرِينَ ۝ وَاكْتُبْ لَنَا فِي هَٰذِهِ الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ إِنَّا هُدْنَا إِلَيْكَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 7,
+        "startVerse": 155,
+        "endVerse": 156
+      }
+    },
+    {
+      "id": 44,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ إِنِّي أَعُوذُ بِكَ أَنْ أَسْأَلَكَ مَا لَيْسَ لِي بِهِ عِلْمٌ ۖ وَإِلَّا تَغْفِرْ لِي وَتَرْحَمْنِي أَكُن مِّنَ الْخَاسِرِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 11,
+        "startVerse": 47,
+        "endVerse": 47
+      }
+    },
+    {
+      "id": 45,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ السِّجْنُ أَحَبُّ إِلَيَّ مِمَّا يَدْعُونَنِي إِلَيْهِ ۖ وَإِلَّا تَصْرِفْ عَنِّي كَيْدَهُنَّ أَصْبُ إِلَيْهِنَّ وَأَكُن مِّنَ الْجَاهِلِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 12,
+        "startVerse": 33,
+        "endVerse": 33
+      }
+    },
+    {
+      "id": 46,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ قَدْ آتَيْتَنِي مِنَ الْمُلْكِ وَعَلَّمْتَنِي مِن تَأْوِيلِ الْأَحَادِيثِ ۚ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ أَنتَ وَلِيِّي فِي الدُّنْيَا وَالْآخِرَةِ ۖ تَوَفَّنِي مُسْلِمًا وَأَلْحِقْنِي بِالصَّالِحِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 12,
+        "startVerse": 101,
+        "endVerse": 101
+      }
+    },
+    {
+      "id": 47,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا وَاجْنُبْنِي وَبَنِيَّ أَن نَّعْبُدَ الْأَصْنَامَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 14,
+        "startVerse": 35,
+        "endVerse": 36
+      }
+    },
+    {
+      "id": 48,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 17,
+        "startVerse": 24,
+        "endVerse": 24
+      }
+    },
+    {
+      "id": 49,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَّبِّ أَدْخِلْنِي مُدْخَلَ صِدْقٍ وَأَخْرِجْنِي مُخْرَجَ صِدْقٍ وَاجْعَل لِّي مِن لَّدُنكَ سُلْطَانًا نَّصِيرًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 17,
+        "startVerse": 80,
+        "endVerse": 80
+      }
+    },
+    {
+      "id": 50,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ إِنِّي وَهَنَ الْعَظْمُ مِنِّي وَاشْتَعَلَ الرَّأْسُ شَيْبًا وَلَمْ أَكُن بِدُعَائِكَ رَبِّ شَقِيًّا ... فَهَبْ لِي مِن لَّدُنكَ وَلِيًّا ... وَاجْعَلْهُ رَبِّ رَضِيًّا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 19,
+        "startVerse": 4,
+        "endVerse": 6
+      }
+    },
+    {
+      "id": 51,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ اشْرَحْ لِي صَدْرِي ۝ وَيَسِّرْ لِي أَمْرِي ۝ وَاحْلُلْ عُقْدَةً مِّن لِّسَانِي ۝ يَفْقَهُوا قَوْلِي ۝ وَاجْعَل لِّي وَزِيرًا مِّنْ أَهْلِي ۝ هَارُونَ أَخِي ۝ اشْدُدْ بِهِ أَزْرِي ۝ وَأَشْرِكْهُ فِي أَمْرِي ۝ كَيْ نُسَبِّحَكَ كَثِيرًا ۝ وَنَذْكُرَكَ كَثِيرًا ۝ إِنَّكَ كُنتَ بِنَا بَصِيرًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 20,
+        "startVerse": 25,
+        "endVerse": 35
+      }
+    },
+    {
+      "id": 52,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَّبِّ زِدْنِي عِلْمًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 20,
+        "startVerse": 114,
+        "endVerse": 114
+      }
+    },
+    {
+      "id": 53,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "أَنِّي مَسَّنِيَ الضُّرُّ وَأَنتَ أَرْحَمُ الرَّاحِمِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 21,
+        "startVerse": 83,
+        "endVerse": 83
+      }
+    },
+    {
+      "id": 54,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 21,
+        "startVerse": 87,
+        "endVerse": 87
+      }
+    },
+    {
+      "id": 55,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ لَا تَذَرْنِي فَرْدًا وَأَنتَ خَيْرُ الْوَارِثِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 21,
+        "startVerse": 89,
+        "endVerse": 89
+      }
+    },
+    {
+      "id": 56,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ احْكُم بِالْحَقِّ ۗ وَرَبُّنَا الرَّحْمَٰنُ الْمُسْتَعَانُ عَلَىٰ مَا تَصِفُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 21,
+        "startVerse": 112,
+        "endVerse": 112
+      }
+    },
+    {
+      "id": 57,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ انصُرْنِي بِمَا كَذَّبُونِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 23,
+        "startVerse": 26,
+        "endVerse": 26
+      }
+    },
+    {
+      "id": 58,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي نَجَّانَا مِنَ الْقَوْمِ الظَّالِمِينَ ۝ رَّبِّ أَنزِلْنِي مُنزَلًا مُّبَارَكًا وَأَنتَ خَيْرُ الْمُنزِلِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 23,
+        "startVerse": 28,
+        "endVerse": 29
+      }
+    },
+    {
+      "id": 59,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَّبِّ إِمَّا تُرِيَنِّي مَا يُوعَدُونَ ۝ رَبِّ فَلَا تَجْعَلْنِي فِي الْقَوْمِ الظَّالِمِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 23,
+        "startVerse": 93,
+        "endVerse": 94
+      }
+    },
+    {
+      "id": 60,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَّبِّ اغْفِرْ وَارْحَمْ وَأَنتَ خَيْرُ الرَّاحِمِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 23,
+        "startVerse": 118,
+        "endVerse": 118
+      }
+    },
+    {
+      "id": 61,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ هَبْ لِي حُكْمًا وَأَلْحِقْنِي بِالصَّالِحِينَ ۝ وَاجْعَل لِّي لِسَانَ صِدْقٍ فِي الْآخِرِينَ ۝ وَاجْعَلْنِي مِن وَرَثَةِ جَنَّةِ النَّعِيمِ ۝ وَاغْفِرْ لِأَبِي إِنَّهُ كَانَ مِنَ الضَّالِّينَ ۝ وَلَا تُخْزِنِي يَوْمَ يُبْعَثُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 26,
+        "startVerse": 83,
+        "endVerse": 87
+      }
+    },
+    {
+      "id": 62,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ إِنَّ قَوْمِي كَذَّبُونِ ۝ فَافْتَحْ بَيْنِي وَبَيْنَهُمْ فَتْحًا وَنَجِّنِي وَمَن مَّعِيَ مِنَ الْمُؤْمِنِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 26,
+        "startVerse": 117,
+        "endVerse": 118
+      }
+    },
+    {
+      "id": 63,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ نَجِّنِي وَأَهْلِي مِمَّا يَعْمَلُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 26,
+        "startVerse": 169,
+        "endVerse": 169
+      }
+    },
+    {
+      "id": 64,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ وَأَدْخِلْنِي بِرَحْمَتِكَ فِي عِبَادِكَ الصَّالِحِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 27,
+        "startVerse": 19,
+        "endVerse": 19
+      }
+    },
+    {
+      "id": 65,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ إِنِّي ظَلَمْتُ نَفْسِي فَاغْفِرْ لِي",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 28,
+        "startVerse": 16,
+        "endVerse": 16
+      }
+    },
+    {
+      "id": 66,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ نَجِّنِي مِنَ الْقَوْمِ الظَّالِمِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 28,
+        "startVerse": 21,
+        "endVerse": 21
+      }
+    },
+    {
+      "id": 67,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "عَسَىٰ رَبِّي أَن يَهْدِيَنِي سَوَاءَ السَّبِيلِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 28,
+        "startVerse": 22,
+        "endVerse": 22
+      }
+    },
+    {
+      "id": 68,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ إِنِّي لِمَا أَنزَلْتَ إِلَيَّ مِنْ خَيْرٍ فَقِيرٌ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 28,
+        "startVerse": 24,
+        "endVerse": 24
+      }
+    },
+    {
+      "id": 69,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ إِنِّي قَتَلْتُ مِنْهُمْ نَفْسًا فَأَخَافُ أَن يَقْتُلُونِ ۝ وَأَخِي هَارُونُ هُوَ أَفْصَحُ مِنِّي لِسَانًا فَأَرْسِلْهُ مَعِيَ رِدْءًا يُصَدِّقُنِي ۖ إِنِّي أَخَافُ أَن يُكَذِّبُونِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 28,
+        "startVerse": 33,
+        "endVerse": 34
+      }
+    },
+    {
+      "id": 70,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ انصُرْنِي عَلَى الْقَوْمِ الْمُفْسِدِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 29,
+        "startVerse": 30,
+        "endVerse": 30
+      }
+    },
+    {
+      "id": 71,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ هَبْ لِي مِنَ الصَّالِحِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 37,
+        "startVerse": 100,
+        "endVerse": 100
+      }
+    },
+    {
+      "id": 72,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ اغْفِرْ لِي وَهَبْ لِي مُلْكًا لَّا يَنبَغِي لِأَحَدٍ مِّن بَعْدِي ۖ إِنَّكَ أَنتَ الْوَهَّابُ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 38,
+        "startVerse": 35,
+        "endVerse": 35
+      }
+    },
+    {
+      "id": 73,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "أَنِّي مَسَّنِيَ الشَّيْطَانُ بِنُصْبٍ وَعَذَابٍ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 38,
+        "startVerse": 41,
+        "endVerse": 41
+      }
+    },
+    {
+      "id": 74,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ وَأَصْلِحْ لِي فِي ذُرِّيَّتِي ۖ إِنِّي تُبْتُ إِلَيْكَ وَإِنِّي مِنَ الْمُسْلِمِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 46,
+        "startVerse": 15,
+        "endVerse": 15
+      }
+    },
+    {
+      "id": 75,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "أَنِّي مَغْلُوبٌ فَانتَصِرْ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 54,
+        "startVerse": 10,
+        "endVerse": 10
+      }
+    },
+    {
+      "id": 76,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَبِّ ابْنِ لِي عِندَكَ بَيْتًا فِي الْجَنَّةِ وَنَجِّنِي مِن فِرْعَوْنَ وَعَمَلِهِ وَنَجِّنِي مِنَ الْقَوْمِ الظَّالِمِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 66,
+        "startVerse": 11,
+        "endVerse": 11
+      }
+    },
+    {
+      "id": 77,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَّبِّ لَا تَذَرْ عَلَى الْأَرْضِ مِنَ الْكَافِرِينَ دَيَّارًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 71,
+        "startVerse": 26,
+        "endVerse": 26
+      }
+    },
+    {
+      "id": 78,
+      "categoryId": "kuran_peygamberler",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَّبِّ اغْفِرْ لِي وَلِوَالِدَيَّ وَلِمَن دَخَلَ بَيْتِيَ مُؤْمِنًا وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ وَلَا تَزِدِ الظَّالِمِينَ إِلَّا تَبَارًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 71,
+        "startVerse": 28,
+        "endVerse": 28
+      }
+    },
+    {
+      "id": 79,
+      "categoryId": "kuran_istiaze_allahumme",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ مَالِكَ الْمُلْكِ تُؤْتِي الْمُلْكَ مَن تَشَاءُ وَتَنزِعُ الْمُلْكَ مِمَّن تَشَاءُ وَتُعِزُّ مَن تَشَاءُ وَتُذِلُّ مَن تَشَاءُ ۖ بِيَدِكَ الْخَيْرُ ۖ إِنَّكَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ ۝ تُولِجُ اللَّيْلَ فِي النَّهَارِ وَتُولِجُ النَّهَارَ فِي اللَّيْلِ ۖ وَتُخْرِجُ الْحَيَّ مِنَ الْمَيِّتِ وَتُخْرِجُ الْمَيِّتَ مِنَ الْحَيِّ ۖ وَتَرْزُقُ مَن تَشَاءُ بِغَيْرِ حِسَابٍ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 3,
+        "startVerse": 26,
+        "endVerse": 27
+      }
+    },
+    {
+      "id": 80,
+      "categoryId": "kuran_istiaze_allahumme",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ رَبَّنَا أَنزِلْ عَلَيْنَا مَائِدَةً مِّنَ السَّمَاءِ تَكُونُ لَنَا عِيدًا لِّأَوَّلِنَا وَآخِرِنَا وَآيَةً مِّنكَ ۖ وَارْزُقْنَا وَأَنتَ خَيْرُ الرَّازِقِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 5,
+        "startVerse": 114,
+        "endVerse": 114
+      }
+    },
+    {
+      "id": 81,
+      "categoryId": "kuran_istiaze_allahumme",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "سُبْحَانَكَ اللَّهُمَّ ... وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 10,
+        "startVerse": 10,
+        "endVerse": 10
+      }
+    },
+    {
+      "id": 82,
+      "categoryId": "kuran_istiaze_allahumme",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ أَنتَ تَحْكُمُ بَيْنَ عِبَادِكَ فِي مَا كَانُوا فِيهِ يَخْتَلِفُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 39,
+        "startVerse": 46,
+        "endVerse": 46
+      }
+    },
+    {
+      "id": 83,
+      "categoryId": "kuran_istiaze_allahumme",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "إِنِّي أَعُوذُ بِالرَّحْمَٰنِ مِنكَ إِن كُنتَ تَقِيًّا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 19,
+        "startVerse": 18,
+        "endVerse": 18
+      }
+    },
+    {
+      "id": 84,
+      "categoryId": "kuran_istiaze_allahumme",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "رَّبِّ أَعُوذُ بِكَ مِنْ هَمَزَاتِ الشَّيَاطِينِ ۝ وَأَعُوذُ بِكَ رَبِّ أَن يَحْضُرُونِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 23,
+        "startVerse": 97,
+        "endVerse": 98
+      }
+    },
+    {
+      "id": 85,
+      "categoryId": "kuran_istiaze_allahumme",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "قُلْ اَعُوذُ بِرَبِّ الْفَلَقِۙ ﴿1﴾ مِنْ شَرِّ مَا خَلَقَۙ ﴿2﴾ وَمِنْ شَرِّ غَاسِقٍ اِذَا وَقَبَۙ ﴿3﴾ وَمِنْ شَرِّ النَّفَّاثَاتِ فِی الْعُقَدِۙ ﴿4﴾ وَمِنْ شَرِّ حَاسِدٍ اِذَا حَسَدَ ﴿5﴾",
+      "recommendedCount": 4,
+      "quranRef": {
+        "chapterId": 113,
+        "startVerse": 1,
+        "endVerse": 5
+      }
+    },
+    {
+      "id": 86,
+      "categoryId": "kuran_istiaze_allahumme",
+      "sourceType": "quran",
+      "kind": "dua",
+      "arabic": "قُلْ اَعُوذُ بِرَبِّ النَّاسِۙ ﴿1﴾ مَلِكِ النَّاسِۙ ﴿2﴾ اِلٰهِ النَّاسِۙ ﴿3﴾ مِنْ شَرِّ الْوَسْوَاسِ الْخَنَّاسِۙ ﴿4﴾ اَلَّذٖی یُوَسْوِسُ فٖی صُدُورِ النَّاسِۙ ﴿5﴾ مِنَ الْجِنَّةِ وَالنَّاسِ ﴿6﴾",
+      "recommendedCount": 4,
+      "quranRef": {
+        "chapterId": 114,
+        "startVerse": 1,
+        "endVerse": 6
+      }
+    },
+    {
+      "id": 87,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَكَ لَا عِلْمَ لَنَا إِلَّا مَا عَلَّمْتَنَا ۖ إِنَّكَ أَنتَ الْعَلِيمُ الْحَكِيمُ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 2,
+        "startVerse": 32,
+        "endVerse": 32
+      }
+    },
+    {
+      "id": 88,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 2,
+        "startVerse": 156,
+        "endVerse": 156
+      }
+    },
+    {
+      "id": 89,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "وَاِلٰهُكُمْ اِلٰهٌ وَاحِدٌۚ لَٓا اِلٰهَ اِلَّا هُوَ الرَّحْمٰنُ الرَّحٖیمُࣖ ﴿163﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 2,
+        "startVerse": 163,
+        "endVerse": 163
+      }
+    },
+    {
+      "id": 90,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَۚ اَلْحَیُّ الْقَیُّومُۚ لَا تَاْخُذُهُ سِنَةٌ وَلَا نَوْمٌؕ لَهُ مَا فِی السَّمٰوَاتِ وَمَا فِی الْاَرْضِؕ مَنْ ذَا الَّذٖی یَشْفَعُ عِنْدَهُٓ اِلَّا بِاِذْنِهٖؕ یَعْلَمُ مَا بَیْنَ اَیْدٖیهِمْ وَمَا خَلْفَهُمْۚ وَلَا یُحٖیطُونَ بِشَیْءٍ مِنْ عِلْمِهٖٓ اِلَّا بِمَا شَٓاءَۚ وَسِعَ كُرْسِیُّهُ السَّمٰوَاتِ وَالْاَرْضَۚ وَلَا یَؤُ𐻿دُهُ حِفْظُهُمَاۚ وَهُوَ الْعَلِیُّ الْعَظٖیمُ ﴿255﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 2,
+        "startVerse": 255,
+        "endVerse": 255
+      }
+    },
+    {
+      "id": 91,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "اَللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَۙ الْحَیُّ الْقَیُّومُؕ ﴿2﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 3,
+        "startVerse": 2,
+        "endVerse": 2
+      }
+    },
+    {
+      "id": 92,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "شَهِدَ اللّٰهُ اَنَّهُ لَٓا اِلٰهَ اِلَّا هُوَۙ وَالْمَلٰٓئِكَةُ وَاُو𐻾لُوا الْعِلْمِ قَٓائِمًا بِالْقِسْطِؕ لَٓا اِلٰهَ اِلَّا هُوَ الْعَزٖیزُ الْحَكٖیمُؕ ﴿18﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 3,
+        "startVerse": 18,
+        "endVerse": 18
+      }
+    },
+    {
+      "id": 93,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "حَسْبُنَا اللَّهُ وَنِعْمَ الْوَكِيلُ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 3,
+        "startVerse": 173,
+        "endVerse": 173
+      }
+    },
+    {
+      "id": 94,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "اَلْحَمْدُ لِلّٰهِ الَّذٖی خَلَقَ السَّمٰوَاتِ وَالْاَرْضَ وَجَعَلَ الظُّلُمَاتِ وَالنُّورَؕ ثُمَّ الَّذٖینَ كَفَرُوا بِرَبِّهِمْ یَعْدِلُونَ ﴿1﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 6,
+        "startVerse": 1,
+        "endVerse": 1
+      }
+    },
+    {
+      "id": 95,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "وَالْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 6,
+        "startVerse": 45,
+        "endVerse": 45
+      }
+    },
+    {
+      "id": 96,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي هَدَانَا لِهَٰذَا وَمَا كُنَّا لِنَهْتَدِيَ لَوْلَا أَنْ هَدَانَا اللَّهُ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 7,
+        "startVerse": 43,
+        "endVerse": 43
+      }
+    },
+    {
+      "id": 97,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "حَسْبُنَا اللَّهُ سَيُؤْتِينَا اللَّهُ مِن فَضْلِهِ وَرَسُولُهُ إِنَّا إِلَى اللَّهِ رَاغِبُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 9,
+        "startVerse": 59,
+        "endVerse": 59
+      }
+    },
+    {
+      "id": 98,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 9,
+        "startVerse": 129,
+        "endVerse": 129
+      }
+    },
+    {
+      "id": 99,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "بِسْمِ اللَّهِ مَجْرَاهَا وَمُرْسَاهَا ۚ إِنَّ رَبِّي لَغَفُورٌ رَّحِيمٌ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 11,
+        "startVerse": 41,
+        "endVerse": 41
+      }
+    },
+    {
+      "id": 100,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ اللَّهِ وَمَا أَنَا مِنَ الْمُشْرِكِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 12,
+        "startVerse": 108,
+        "endVerse": 108
+      }
+    },
+    {
+      "id": 101,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "وَیُسَبِّحُ الرَّعْدُ بِحَمْدِهٖ وَالْمَلٰٓئِكَةُ مِنْ خٖیفَتِهٖۚ وَیُرْسِلُ الصَّوَاعِقَ فَیُصٖیبُ بِهَا مَنْ یَشَٓاءُ وَهُمْ یُجَادِلُونَ فِی اللّٰهِۚ وَهُوَ شَدٖیدُ الْمِحَالِؕ ﴿13﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 13,
+        "startVerse": 13,
+        "endVerse": 13
+      }
+    },
+    {
+      "id": 102,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "هُوَ رَبِّي لَا إِلَٰهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ مَتَابِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 13,
+        "startVerse": 30,
+        "endVerse": 30
+      }
+    },
+    {
+      "id": 103,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "اَلْحَمْدُ لِلّٰهِ الَّذٖی وَهَبَ لٖی عَلَى الْكِبَرِ اِسْمٰعٖیلَ وَاِسْحٰقَؕ اِنَّ رَبّٖی لَسَمٖیعُ الدُّعَٓاءِ ﴿39﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 14,
+        "startVerse": 39,
+        "endVerse": 39
+      }
+    },
+    {
+      "id": 104,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ الَّذٖٓی اَسْرٰى بِعَبْدِهٖ لَیْلًا مِنَ الْمَسْجِدِ الْحَرَامِ اِلَى الْمَسْجِدِ الْاَقْصَا الَّذٖی بَارَكْنَا حَوْلَهُ لِنُرِیَهُ مِنْ اٰیَاتِنَاؕ اِنَّهُ هُوَ السَّمٖیعُ الْبَصٖیرُ ﴿1﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 17,
+        "startVerse": 1,
+        "endVerse": 1
+      }
+    },
+    {
+      "id": 105,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "سُبْحَانَ رَبِّنَا إِن كَانَ وَعْدُ رَبِّنَا لَمَفْعُولًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 17,
+        "startVerse": 108,
+        "endVerse": 108
+      }
+    },
+    {
+      "id": 106,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي لَمْ يَتَّخِذْ وَلَدًا وَلَمْ يَكُن لَّهُ شَرِيكٌ فِي الْمُلْكِ وَلَمْ يَكُن لَّهُ وَلِيٌّ مِّنَ الذُّلِّ ۖ وَكَبِّرْهُ تَكْبِيرًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 17,
+        "startVerse": 111,
+        "endVerse": 111
+      }
+    },
+    {
+      "id": 107,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "اَلْحَمْدُ لِلّٰهِ الَّذٖٓی اَنْزَلَ عَلٰى عَبْدِهِ الْكِتَابَ وَلَمْ یَجْعَلْ لَهُ عِوَجًا𐻽ؕ ﴿1﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 18,
+        "startVerse": 1,
+        "endVerse": 1
+      }
+    },
+    {
+      "id": 108,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "مَا شَاءَ اللَّهُ لَا قُوَّةَ إِلَّا بِاللَّهِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 18,
+        "startVerse": 39,
+        "endVerse": 39
+      }
+    },
+    {
+      "id": 109,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "فَتَعَالَى اللّٰهُ الْمَلِكُ الْحَقُّۚ لَٓا اِلٰهَ اِلَّا هُوَۚ رَبُّ الْعَرْشِ الْكَرٖیمِ ﴿116﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 23,
+        "startVerse": 116,
+        "endVerse": 116
+      }
+    },
+    {
+      "id": 110,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَكَ هَٰذَا بُهْتَانٌ عَظِيمٌ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 24,
+        "startVerse": 16,
+        "endVerse": 16
+      }
+    },
+    {
+      "id": 111,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "اَللّٰهُ نُورُ السَّمٰوَاتِ وَالْاَرْضِؕ مَثَلُ نُورِهٖ كَمِشْكٰوةٍ فٖیهَا مِصْبَاحٌؕ اَلْمِصْبَاحُ فٖی زُجَاجَةٍؕ اَلزُّجَاجَةُ كَاَنَّهَا كَوْكَبٌ دُرِّیٌّ یُوقَدُ مِنْ شَجَرَةٍ مُبَارَكَةٍ زَیْتُونَةٍ لَا شَرْقِیَّةٍ وَلَا غَرْبِیَّةٍۙ یَكَادُ زَیْتُهَا یُضٖٓیءُ وَلَوْ لَمْ تَمْسَسْهُ نَارٌؕ نُورٌ عَلٰى نُورٍؕ یَهْدِی اللّٰهُ لِنُورِهٖ مَنْ یَشَٓاءُؕ وَیَضْرِبُ اللّٰهُ الْاَمْثَالَ لِلنَّاسِؕ وَاللّٰهُ بِكُلِّ شَیْءٍ عَلٖیمٌۙ ﴿35﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 24,
+        "startVerse": 35,
+        "endVerse": 35
+      }
+    },
+    {
+      "id": 112,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "وَتَوَكَّلْ عَلَى الْحَیِّ الَّذٖی لَا یَمُوتُ وَسَبِّـحْ بِحَمْدِهٖؕ وَكَفٰى بِهٖ بِذُنُوبِ عِبَادِهٖ خَبٖیرًاۚۛ ﴿58﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 25,
+        "startVerse": 58,
+        "endVerse": 58
+      }
+    },
+    {
+      "id": 113,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي فَضَّلَنَا عَلَىٰ كَثِيرٍ مِّنْ عِبَادِهِ الْمُؤْمِنِينَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 27,
+        "startVerse": 15,
+        "endVerse": 15
+      }
+    },
+    {
+      "id": 114,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 27,
+        "startVerse": 30,
+        "endVerse": 30
+      }
+    },
+    {
+      "id": 115,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "الْحَمْدُ لِلَّهِ وَسَلَامٌ عَلَىٰ عِبَادِهِ الَّذِينَ اصْطَفَىٰ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 27,
+        "startVerse": 59,
+        "endVerse": 59
+      }
+    },
+    {
+      "id": 116,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "وَهُوَ اللّٰهُ لَٓا اِلٰهَ اِلَّا هُوَؕ لَهُ الْحَمْدُ فِی الْاُو𐻿لٰى وَالْاٰخِرَةِؗ وَلَهُ الْحُكْمُ وَاِلَیْهِ تُرْجَعُونَ ﴿70﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 28,
+        "startVerse": 70,
+        "endVerse": 70
+      }
+    },
+    {
+      "id": 117,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "فَسُبْحَانَ اللّٰهِ حٖینَ تُمْسُونَ وَحٖینَ تُصْبِحُونَ ﴿17﴾ وَلَهُ الْحَمْدُ فِی السَّمٰوَاتِ وَالْاَرْضِ وَعَشِیًّا وَحٖینَ تُظْهِرُونَ ﴿18﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 30,
+        "startVerse": 17,
+        "endVerse": 18
+      }
+    },
+    {
+      "id": 118,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "اَلْحَمْدُ لِلّٰهِ الَّذٖی لَهُ مَا فِی السَّمٰوَاتِ وَمَا فِی الْاَرْضِ وَلَهُ الْحَمْدُ فِی الْاٰخِرَةِؕ وَهُوَ الْحَكٖیمُ الْخَبٖیرُ ﴿1﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 34,
+        "startVerse": 1,
+        "endVerse": 1
+      }
+    },
+    {
+      "id": 119,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "اَلْحَمْدُ لِلّٰهِ فَاطِرِ السَّمٰوَاتِ وَالْاَرْضِ جَاعِلِ الْمَلٰٓئِكَةِ رُسُلًا اُو𐻾لٖٓی اَجْنِحَةٍ مَثْنٰى وَثُلٰثَ وَرُبَاعَؕ یَزٖیدُ فِی الْخَلْقِ مَا یَشَٓاءُؕ اِنَّ اللّٰهَ عَلٰى كُلِّ شَیْءٍ قَدٖیرٌ ﴿1﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 35,
+        "startVerse": 1,
+        "endVerse": 1
+      }
+    },
+    {
+      "id": 120,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَذْهَبَ عَنَّا الْحَزَنَ ۖ إِنَّ رَبَّنَا لَغَفُورٌ شَكُورٌ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 35,
+        "startVerse": 34,
+        "endVerse": 34
+      }
+    },
+    {
+      "id": 121,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "فَسُبْحَانَ الَّذٖی بِیَدِهٖ مَلَكُوتُ كُلِّ شَیْءٍ وَاِلَیْهِ تُرْجَعُونَ ﴿83﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 36,
+        "startVerse": 83,
+        "endVerse": 83
+      }
+    },
+    {
+      "id": 122,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "سُبْحَانَ رَبِّكَ رَبِّ الْعِزَّةِ عَمَّا یَصِفُونَۚ ﴿180﴾ وَسَلَامٌ عَلَى الْمُرْسَلٖینَۚ ﴿181﴾ وَالْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمٖینَ ﴿182﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 37,
+        "startVerse": 180,
+        "endVerse": 182
+      }
+    },
+    {
+      "id": 123,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "وَقَالُوا الْحَمْدُ لِلّٰهِ الَّذٖی صَدَقَنَا وَعْدَهُ وَاَوْرَثَنَا الْاَرْضَ نَتَبَوَّاُ مِنَ الْجَنَّةِ حَیْثُ نَشَٓاءُۚ فَنِعْمَ اَجْرُ الْعَامِلٖینَ ﴿74﴾ وَتَرَى الْمَلٰٓئِكَةَ حَٓافّٖینَ مِنْ حَوْلِ الْعَرْشِ یُسَبِّحُونَ بِحَمْدِ رَبِّهِمْۚ وَقُضِیَ بَیْنَهُمْ بِالْحَقِّ وَقٖیلَ الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمٖینَ ﴿75﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 39,
+        "startVerse": 74,
+        "endVerse": 75
+      }
+    },
+    {
+      "id": 124,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "هُوَ الْحَیُّ لَٓا اِلٰهَ اِلَّا هُوَ فَادْعُوهُ مُخْلِصٖینَ لَهُ الدّٖینَؕ اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمٖینَ ﴿65﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 40,
+        "startVerse": 65,
+        "endVerse": 65
+      }
+    },
+    {
+      "id": 125,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "ذَٰلِكُمُ اللَّهُ رَبِّي عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 42,
+        "startVerse": 10,
+        "endVerse": 10
+      }
+    },
+    {
+      "id": 126,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَٰذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ ۝ وَإِنَّا إِلَىٰ رَبِّنَا لَمُنقَلِبُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 43,
+        "startVerse": 13,
+        "endVerse": 14
+      }
+    },
+    {
+      "id": 127,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "فَلِلّٰهِ الْحَمْدُ رَبِّ السَّمٰوَاتِ وَرَبِّ الْاَرْضِ رَبِّ الْعَالَمٖینَ ﴿36﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 45,
+        "startVerse": 36,
+        "endVerse": 36
+      }
+    },
+    {
+      "id": 128,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "سَبَّحَ لِلّٰهِ مَا فِی السَّمٰوَاتِ وَالْاَرْضِۚ وَهُوَ الْعَزٖیزُ الْحَكٖیمُ ﴿1﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 57,
+        "startVerse": 1,
+        "endVerse": 1
+      }
+    },
+    {
+      "id": 129,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "سَبَّحَ لِلّٰهِ مَا فِی السَّمٰوَاتِ وَمَا فِی الْاَرْضِۚ وَهُوَ الْعَزٖیزُ الْحَكٖیمُ ﴿1﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 59,
+        "startVerse": 1,
+        "endVerse": 1
+      }
+    },
+    {
+      "id": 130,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "هُوَ اللّٰهُ الَّذٖی لَٓا اِلٰهَ اِلَّا هُوَۚ عَالِمُ الْغَیْبِ وَالشَّهَادَةِۚ هُوَ الرَّحْمٰنُ الرَّحٖیمُ ﴿22﴾ هُوَ اللّٰهُ الَّذٖی لَٓا اِلٰهَ اِلَّا هُوَۚ اَلْمَلِكُ الْقُدُّوسُ السَّلَامُ الْمُؤْمِنُ الْمُهَیْمِنُ الْعَزٖیزُ الْجَبَّارُ الْمُتَكَبِّرُؕ سُبْحَانَ اللّٰهِ عَمَّا یُشْرِكُونَ ﴿23﴾ هُوَ اللّٰهُ الْخَالِقُ الْبَارِئُ الْمُصَوِّرُ لَهُ الْاَسْمَٓاءُ الْحُسْنٰىؕ یُسَبِّحُ لَهُ مَا فِی السَّمٰوَاتِ وَالْاَرْضِۚ وَهُوَ الْعَزٖیزُ الْحَكٖیمُ ﴿24﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 59,
+        "startVerse": 22,
+        "endVerse": 24
+      }
+    },
+    {
+      "id": 131,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "سَبَّحَ لِلّٰهِ مَا فِی السَّمٰوَاتِ وَمَا فِی الْاَرْضِۚ وَهُوَ الْعَزٖیزُ الْحَكٖیمُ ﴿1﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 61,
+        "startVerse": 1,
+        "endVerse": 1
+      }
+    },
+    {
+      "id": 132,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "یُسَبِّحُ لِلّٰهِ مَا فِی السَّمٰوَاتِ وَمَا فِی الْاَرْضِ الْمَلِكِ الْقُدُّوسِ الْعَزٖیزِ الْحَكٖیمِ ﴿1﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 62,
+        "startVerse": 1,
+        "endVerse": 1
+      }
+    },
+    {
+      "id": 133,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "یُسَبِّحُ لِلّٰهِ مَا فِی السَّمٰوَاتِ وَمَا فِی الْاَرْضِۚ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُؗ وَهُوَ عَلٰى كُلِّ شَیْءٍ قَدٖیرٌ ﴿1﴾",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 64,
+        "startVerse": 1,
+        "endVerse": 1
+      }
+    },
+    {
+      "id": 134,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "both",
+      "arabic": "سُبْحَانَ رَبِّنَا إِنَّا كُنَّا ظَالِمِينَ ... عَسَىٰ رَبُّنَا أَن يُبْدِلَنَا خَيْرًا مِّنْهَا إِنَّا إِلَىٰ رَبِّنَا رَاغِبُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 68,
+        "startVerse": 29,
+        "endVerse": 32
+      }
+    },
+    {
+      "id": 135,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "قُلْ یَٓا اَیُّهَا الْكَافِرُونَۙ ﴿1﴾ لَٓا اَعْبُدُ مَا تَعْبُدُونَۙ ﴿2﴾ وَلَٓا اَنْتُمْ عَابِدُونَ مَٓا اَعْبُدُۚ ﴿3﴾ وَلَٓا اَنَا𐻾 عَابِدٌ مَا عَبَدْتُمْۙ ﴿4﴾ وَلَٓا اَنْتُمْ عَابِدُونَ مَٓا اَعْبُدُؕ ﴿5﴾ لَكُمْ دٖینُكُمْ وَلِیَ دٖینِ ﴿6﴾",
+      "recommendedCount": 4,
+      "quranRef": {
+        "chapterId": 109,
+        "startVerse": 1,
+        "endVerse": 6
+      }
+    },
+    {
+      "id": 136,
+      "categoryId": "kuran_zikir_ayetleri",
+      "sourceType": "quran",
+      "kind": "zikir",
+      "arabic": "قُلْ هُوَ اللّٰهُ اَحَدٌۚ ﴿1﴾ اَللّٰهُ الصَّمَدُۚ ﴿2﴾ لَمْ یَلِدْ وَلَمْ یُولَدْۙ ﴿3﴾ وَلَمْ یَكُنْ لَهُ كُفُوًا اَحَدٌ ﴿4﴾",
+      "recommendedCount": 4,
+      "quranRef": {
+        "chapterId": 112,
+        "startVerse": 1,
+        "endVerse": 4
+      }
+    },
+    {
+      "id": 137,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "فَاذْكُرُونٖٓی اَذْكُرْكُمْ وَاشْكُرُوا لٖی وَلَا تَكْفُرُونِࣖ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 2,
+        "startVerse": 152,
+        "endVerse": 152
+      }
+    },
+    {
+      "id": 138,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "وَاِذَا سَاَلَكَ عِبَادٖی عَنّٖی فَاِنّٖی قَرٖیبٌؕ اُجٖیبُ دَعْوَةَ الدَّاعِ اِذَا دَعَانِۙ فَلْیَسْتَجٖیبُوا لٖی وَلْیُؤْمِنُوا بٖی لَعَلَّهُمْ یَرْشُدُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 2,
+        "startVerse": 186,
+        "endVerse": 186
+      }
+    },
+    {
+      "id": 139,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "لَیْسَ عَلَیْكُمْ جُنَاحٌ اَنْ تَبْتَغُوا فَضْلًا مِنْ رَبِّكُمْؕ فَاِذَٓا اَفَضْتُمْ مِنْ عَرَفَاتٍ فَاذْكُرُوا اللّٰهَ عِنْدَ الْمَشْعَرِ الْحَرَامِࣕ وَاذْكُرُوهُ كَمَا هَدٰیكُمْۚ وَاِنْ كُنْتُمْ مِنْ قَبْلِهٖ لَمِنَ الضَّٓالّٖینَ ثُمَّ اَفٖیضُوا مِنْ حَیْثُ اَفَاضَ النَّاسُ وَاسْتَغْفِرُوا اللّٰهَؕ اِنَّ اللّٰهَ غَفُورٌ رَحٖیمٌ فَاِذَا قَضَیْتُمْ مَنَاسِكَكُمْ فَاذْكُرُوا اللّٰهَ كَذِكْرِكُمْ اٰبَٓاءَكُمْ اَوْ اَشَدَّ ذِكْرًاؕ فَمِنَ النَّاسِ مَنْ یَقُولُ رَبَّنَٓا اٰتِنَا فِی الدُّنْیَا وَمَا لَهُ فِی الْاٰخِرَةِ مِنْ خَلَاقٍ وَمِنْهُمْ مَنْ یَقُولُ رَبَّنَٓا اٰتِنَا فِی الدُّنْیَا حَسَنَةً وَفِی الْاٰخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ اُو𐻾لٰٓئِكَ لَهُمْ نَصٖیبٌ مِمَّا كَسَبُواؕ وَاللّٰهُ سَرٖیعُ الْحِسَابِ وَاذْكُرُوا اللّٰهَ فٖٓی اَیَّامٍ مَعْدُودَاتٍؕ فَمَنْ تَعَجَّلَ فٖی یَوْمَیْنِ فَلَٓا اِثْمَ عَلَیْهِۚ وَمَنْ تَاَخَّرَ فَلَٓا اِثْمَ عَلَیْهِۙ لِمَنِ اتَّقٰىؕ وَاتَّقُوا اللّٰهَ وَاعْلَمُٓوا اَنَّكُمْ اِلَیْهِ تُحْشَرُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 2,
+        "startVerse": 198,
+        "endVerse": 203
+      }
+    },
+    {
+      "id": 140,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "فَاِنْ خِفْتُمْ فَرِجَالًا اَوْ رُكْبَانًاۚ فَاِذَٓا اَمِنْتُمْ فَاذْكُرُوا اللّٰهَ كَمَا عَلَّمَكُمْ مَا لَمْ تَكُونُوا تَعْلَمُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 2,
+        "startVerse": 239,
+        "endVerse": 239
+      }
+    },
+    {
+      "id": 141,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "وَالَّذٖینَ اِذَا فَعَلُوا فَاحِشَةً اَوْ ظَلَمُٓوا اَنْفُسَهُمْ ذَكَرُوا اللّٰهَ فَاسْتَغْفَرُوا لِذُنُوبِهِمْࣕ وَمَنْ یَغْفِرُ الذُّنُوبَ اِلَّا اللّٰهُࣕ وَلَمْ یُصِرُّوا عَلٰى مَا فَعَلُوا وَهُمْ یَعْلَمُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 3,
+        "startVerse": 135,
+        "endVerse": 135
+      }
+    },
+    {
+      "id": 142,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "اَلَّذٖینَ یَذْكُرُونَ اللّٰهَ قِیَامًا وَقُعُودًا وَعَلٰى جُنُوبِهِمْ وَیَتَفَكَّرُونَ فٖی خَلْقِ السَّمٰوَاتِ وَالْاَرْضِۚ رَبَّنَا مَا خَلَقْتَ هٰذَا بَاطِلًاۚ سُبْحَانَكَ فَقِنَا عَذَابَ النَّارِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 3,
+        "startVerse": 191,
+        "endVerse": 191
+      }
+    },
+    {
+      "id": 143,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "فَاِذَا قَضَیْتُمُ الصَّلٰوةَ فَاذْكُرُوا اللّٰهَ قِیَامًا وَقُعُودًا وَعَلٰى جُنُوبِكُمْۚ فَاِذَا اطْمَاْنَنْتُمْ فَاَقٖیمُوا الصَّلٰوةَۚ اِنَّ الصَّلٰوةَ كَانَتْ عَلَى الْمُؤْمِنٖینَ كِتَابًا مَوْقُوتًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 4,
+        "startVerse": 103,
+        "endVerse": 103
+      }
+    },
+    {
+      "id": 144,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "وَاسْتَغْفِرِ اللّٰهَؕ اِنَّ اللّٰهَ كَانَ غَفُورًا رَحٖیمًاۚ وَلَا تُجَادِلْ عَنِ الَّذٖینَ یَخْتَانُونَ اَنْفُسَهُمْؕ اِنَّ اللّٰهَ لَا یُحِبُّ مَنْ كَانَ خَوَّانًا اَثٖیمًاۚ یَسْتَخْفُونَ مِنَ النَّاسِ وَلَا یَسْتَخْفُونَ مِنَ اللّٰهِ وَهُوَ مَعَهُمْ اِذْ یُبَیِّتُونَ مَا لَا یَرْضٰى مِنَ الْقَوْلِؕ وَكَانَ اللّٰهُ بِمَا یَعْمَلُونَ مُحٖیطًا هَٓا اَنْتُمْ هٰٓؤُ𐻾لَٓاءِ جَادَلْتُمْ عَنْهُمْ فِی الْحَیٰوةِ الدُّنْیَا فَمَنْ یُجَادِلُ اللّٰهَ عَنْهُمْ یَوْمَ الْقِیٰمَةِ اَمْ مَنْ یَكُونُ عَلَیْهِمْ وَكٖیلًا وَمَنْ یَعْمَلْ سُٓوءًا اَوْ یَظْلِمْ نَفْسَهُ ثُمَّ یَسْتَغْفِرِ اللّٰهَ یَجِدِ اللّٰهَ غَفُورًا رَحٖیمًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 4,
+        "startVerse": 106,
+        "endVerse": 110
+      }
+    },
+    {
+      "id": 145,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "اُدْعُوا رَبَّكُمْ تَضَرُّعًا وَخُفْیَةًؕ اِنَّهُ لَا یُحِبُّ الْمُعْتَدٖینَۚ وَلَا تُفْسِدُوا فِی الْاَرْضِ بَعْدَ اِصْلَاحِهَا وَادْعُوهُ خَوْفًا وَطَمَعًاؕ اِنَّ رَحْمَتَ اللّٰهِ قَرٖیبٌ مِنَ الْمُحْسِنٖینَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 7,
+        "startVerse": 55,
+        "endVerse": 56
+      }
+    },
+    {
+      "id": 146,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "وَاِمَّا یَنْزَغَنَّكَ مِنَ الشَّیْطَانِ نَزْغٌ فَاسْتَعِذْ بِاللّٰهِؕ اِنَّهُ سَمٖیعٌ عَلٖیمٌ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 7,
+        "startVerse": 200,
+        "endVerse": 200
+      }
+    },
+    {
+      "id": 147,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "وَاذْكُرْ رَبَّكَ فٖی نَفْسِكَ تَضَرُّعًا وَخٖیفَةً وَدُونَ الْجَهْرِ مِنَ الْقَوْلِ بِالْغُدُوِّ وَالْاٰصَالِ وَلَا تَكُنْ مِنَ الْغَافِلٖینَ اِنَّ الَّذٖینَ عِنْدَ رَبِّكَ لَا یَسْتَكْبِرُونَ عَنْ عِبَادَتِهٖ وَیُسَبِّحُونَهُ وَلَهُ یَسْجُدُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 7,
+        "startVerse": 205,
+        "endVerse": 206
+      }
+    },
+    {
+      "id": 148,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "یَٓا اَیُّهَا الَّذٖینَ اٰمَنُٓوا اِذَا لَقٖیتُمْ فِئَةً فَاثْبُتُوا وَاذْكُرُوا اللّٰهَ كَثٖیرًا لَعَلَّكُمْ تُفْلِحُونَۚ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 8,
+        "startVerse": 45,
+        "endVerse": 45
+      }
+    },
+    {
+      "id": 149,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "وَاَنِ اسْتَغْفِرُوا رَبَّكُمْ ثُمَّ تُوبُٓوا اِلَیْهِ یُمَتِّعْكُمْ مَتَاعًا حَسَنًا اِلٰٓى اَجَلٍ مُسَمًّى وَیُؤْتِ كُلَّ ذٖی فَضْلٍ فَضْلَهُؕ وَاِنْ تَوَلَّوْا فَاِنّٖٓی اَخَافُ عَلَیْكُمْ عَذَابَ یَوْمٍ كَبٖیرٍ اِلَى اللّٰهِ مَرْجِعُكُمْۚ وَهُوَ عَلٰى كُلِّ شَیْءٍ قَدٖیرٌ اَلَٓا اِنَّهُمْ یَثْنُونَ صُدُورَهُمْ لِیَسْتَخْفُوا مِنْهُؕ اَلَا حٖینَ یَسْتَغْشُونَ ثِیَابَهُمْۙ یَعْلَمُ مَا یُسِرُّونَ وَمَا یُعْلِنُونَۚ اِنَّهُ عَلٖیمٌ بِذَاتِ الصُّدُورِ وَمَا مِنْ دَٓابَّةٍ فِی الْاَرْضِ اِلَّا عَلَى اللّٰهِ رِزْقُهَا وَیَعْلَمُ مُسْتَقَرَّهَا وَمُسْتَوْدَعَهَاؕ كُلٌّ فٖی كِتَابٍ مُبٖینٍ وَهُوَ الَّذٖی خَلَقَ السَّمٰوَاتِ وَالْاَرْضَ فٖی سِتَّةِ اَیَّامٍ وَكَانَ عَرْشُهُ عَلَى الْمَٓاءِ لِیَبْلُوَكُمْ اَیُّكُمْ اَحْسَنُ عَمَلًاؕ وَلَئِنْ قُلْتَ اِنَّكُمْ مَبْعُوثُونَ مِنْ بَعْدِ الْمَوْتِ لَیَقُولَنَّ الَّذٖینَ كَفَرُٓوا اِنْ هٰذَٓا اِلَّا سِحْرٌ مُبٖینٌ وَلَئِنْ اَخَّرْنَا عَنْهُمُ الْعَذَابَ اِلٰٓى اُمَّةٍ مَعْدُودَةٍ لَیَقُولُنَّ مَا یَحْبِسُهُؕ اَلَا یَوْمَ یَاْتٖیهِمْ لَیْسَ مَصْرُوفًا عَنْهُمْ وَحَاقَ بِهِمْ مَا كَانُوا بِهٖ یَسْتَهْزِؤُ𐻿نَࣖ وَلَئِنْ اَذَقْنَا الْاِنْسَانَ مِنَّا رَحْمَةً ثُمَّ نَزَعْنَاهَا مِنْهُۚ اِنَّهُ لَیَؤُ𐻿سٌ كَفُورٌ وَلَئِنْ اَذَقْنَاهُ نَعْمَٓاءَ بَعْدَ ضَرَّٓاءَ مَسَّتْهُ لَیَقُولَنَّ ذَهَبَ السَّیِّـَٔاتُ عَنّٖیؕ اِنَّهُ لَفَرِحٌ فَخُورٌۙ اِلَّا الَّذٖینَ صَبَرُوا وَعَمِلُوا الصَّالِحَاتِؕ اُو𐻾لٰٓئِكَ لَهُمْ مَغْفِرَةٌ وَاَجْرٌ كَبٖیرٌ فَلَعَلَّكَ تَارِكٌ بَعْضَ مَا یُوحٰٓى اِلَیْكَ وَضَٓائِقٌ بِهٖ صَدْرُكَ اَنْ یَقُولُوا لَوْلَٓا اُنْزِلَ عَلَیْهِ كَنْزٌ اَوْ جَٓاءَ مَعَهُ مَلَكٌؕ اِنَّمَٓا اَنْتَ نَذٖیرٌؕ وَاللّٰهُ عَلٰى كُلِّ شَیْءٍ وَكٖیلٌؕ اَمْ یَقُولُونَ افْتَرٰیهُؕ قُلْ فَاْتُوا بِعَشْرِ سُوَرٍ مِثْلِهٖ مُفْتَرَیَاتٍ وَادْعُوا مَنِ اسْتَطَعْتُمْ مِنْ دُونِ اللّٰهِ اِنْ كُنْتُمْ صَادِقٖینَ فَاِلَّمْ یَسْتَجٖیبُوا لَكُمْ فَاعْلَمُٓوا اَنَّمَٓا اُنْزِلَ بِعِلْمِ اللّٰهِ وَاَنْ لَٓا اِلٰهَ اِلَّا هُوَۚ فَهَلْ اَنْتُمْ مُسْلِمُونَ مَنْ كَانَ یُرٖیدُ الْحَیٰوةَ الدُّنْیَا وَزٖینَتَهَا نُوَفِّ اِلَیْهِمْ اَعْمَالَهُمْ فٖیهَا وَهُمْ فٖیهَا لَا یُبْخَسُونَ اُو𐻾لٰٓئِكَ الَّذٖینَ لَیْسَ لَهُمْ فِی الْاٰخِرَةِ اِلَّا النَّارُؗ وَحَبِطَ مَا صَنَعُوا فٖیهَا وَبَاطِلٌ مَا كَانُوا یَعْمَلُونَ اَفَمَنْ كَانَ عَلٰى بَیِّنَةٍ مِنْ رَبِّهٖ وَیَتْلُوهُ شَاهِدٌ مِنْهُ وَمِنْ قَبْلِهٖ كِتَابُ مُوسٰٓى اِمَامًا وَرَحْمَةًؕ اُو𐻾لٰٓئِكَ یُؤْمِنُونَ بِهٖؕ وَمَنْ یَكْفُرْ بِهٖ مِنَ الْاَحْزَابِ فَالنَّارُ مَوْعِدُهُۚ فَلَا تَكُ فٖی مِرْیَةٍ مِنْهُ اِنَّهُ الْحَقُّ مِنْ رَبِّكَ وَلٰكِنَّ اَكْثَرَ النَّاسِ لَا یُؤْمِنُونَ وَمَنْ اَظْلَمُ مِمَّنِ افْتَرٰى عَلَى اللّٰهِ كَذِبًاؕ اُو𐻾لٰٓئِكَ یُعْرَضُونَ عَلٰى رَبِّهِمْ وَیَقُولُ الْاَشْهَادُ هٰٓؤُ𐻾لَٓاءِ الَّذٖینَ كَذَبُوا عَلٰى رَبِّهِمْۚ اَلَا لَعْنَةُ اللّٰهِ عَلَى الظَّالِمٖینَۙ اَلَّذٖینَ یَصُدُّونَ عَنْ سَبٖیلِ اللّٰهِ وَیَبْغُونَهَا عِوَجًاؕ وَهُمْ بِالْاٰخِرَةِ هُمْ كَافِرُونَ اُو𐻾لٰٓئِكَ لَمْ یَكُونُوا مُعْجِزٖینَ فِی الْاَرْضِ وَمَا كَانَ لَهُمْ مِنْ دُونِ اللّٰهِ مِنْ اَوْلِیَٓاءَۘ یُضَاعَفُ لَهُمُ الْعَذَابُؕ مَا كَانُوا یَسْتَطٖیعُونَ السَّمْعَ وَمَا كَانُوا یُبْصِرُونَ اُو𐻾لٰٓئِكَ الَّذٖینَ خَسِرُٓوا اَنْفُسَهُمْ وَضَلَّ عَنْهُمْ مَا كَانُوا یَفْتَرُونَ لَا جَرَمَ اَنَّهُمْ فِی الْاٰخِرَةِ هُمُ الْاَخْسَرُونَ اِنَّ الَّذٖینَ اٰمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَاَخْبَتُٓوا اِلٰى رَبِّهِمْۙ اُو𐻾لٰٓئِكَ اَصْحَابُ الْجَنَّةِۚ هُمْ فٖیهَا خَالِدُونَ مَثَلُ الْفَرٖیقَیْنِ كَالْاَعْمٰى وَالْاَصَمِّ وَالْبَصٖیرِ وَالسَّمٖیعِؕ هَلْ یَسْتَوِیَانِ مَثَلًاؕ اَفَلَا تَذَكَّرُونَࣖ وَلَقَدْ اَرْسَلْنَا نُوحًا اِلٰى قَوْمِهٖؗ اِنّٖی لَكُمْ نَذٖیرٌ مُبٖینٌۙ اَنْ لَا تَعْبُدُٓوا اِلَّا اللّٰهَؕ اِنّٖٓی اَخَافُ عَلَیْكُمْ عَذَابَ یَوْمٍ اَلٖیمٍ فَقَالَ الْمَلَاُ الَّذٖینَ كَفَرُوا مِنْ قَوْمِهٖ مَا نَرٰیكَ اِلَّا بَشَرًا مِثْلَنَا وَمَا نَرٰیكَ اتَّبَعَكَ اِلَّا الَّذٖینَ هُمْ اَرَاذِلُنَا بَادِیَ الرَّاْیِۚ وَمَا نَرٰى لَكُمْ عَلَیْنَا مِنْ فَضْلٍ بَلْ نَظُنُّكُمْ كَاذِبٖینَ قَالَ یَا قَوْمِ اَرَاَیْتُمْ اِنْ كُنْتُ عَلٰى بَیِّنَةٍ مِنْ رَبّٖی وَاٰتٰینٖی رَحْمَةً مِنْ عِنْدِهٖ فَعُمِّیَتْ عَلَیْكُمْؕ اَنُلْزِمُكُمُوهَا وَاَنْتُمْ لَهَا كَارِهُونَ وَیَا قَوْمِ لَٓا اَسْـَٔلُكُمْ عَلَیْهِ مَالًاؕ اِنْ اَجْرِیَ اِلَّا عَلَى اللّٰهِ وَمَٓا اَنَا𐻾 بِطَارِدِ الَّذٖینَ اٰمَنُواؕ اِنَّهُمْ مُلَاقُوا رَبِّهِمْ وَلٰكِنّٖٓی اَرٰیكُمْ قَوْمًا تَجْهَلُونَ وَیَا قَوْمِ مَنْ یَنْصُرُنٖی مِنَ اللّٰهِ اِنْ طَرَدْتُهُمْؕ اَفَلَا تَذَكَّرُونَ وَلَٓا اَقُولُ لَكُمْ عِنْدٖی خَزَٓائِنُ اللّٰهِ وَلَٓا اَعْلَمُ الْغَیْبَ وَلَٓا اَقُولُ اِنّٖی مَلَكٌ وَلَٓا اَقُولُ لِلَّذٖینَ تَزْدَرٖٓی اَعْیُنُكُمْ لَنْ یُؤْتِیَهُمُ اللّٰهُ خَیْرًاؕ اَللّٰهُ اَعْلَمُ بِمَا فٖٓی اَنْفُسِهِمْۚ اِنّٖٓی اِذًا لَمِنَ الظَّالِمٖینَ قَالُوا یَا نُوحُ قَدْ جَادَلْتَنَا فَاَكْثَرْتَ جِدَالَنَا فَاْتِنَا بِمَا تَعِدُنَٓا اِنْ كُنْتَ مِنَ الصَّادِقٖینَ قَالَ اِنَّمَا یَاْتٖیكُمْ بِهِ اللّٰهُ اِنْ شَٓاءَ وَمَٓا اَنْتُمْ بِمُعْجِزٖینَ وَلَا یَنْفَعُكُمْ نُصْحٖٓی اِنْ اَرَدْتُ اَنْ اَنْصَحَ لَكُمْ اِنْ كَانَ اللّٰهُ یُرٖیدُ اَنْ یُغْوِیَكُمْؕ هُوَ رَبُّكُمْ وَاِلَیْهِ تُرْجَعُونَؕ اَمْ یَقُولُونَ افْتَرٰیهُؕ قُلْ اِنِ افْتَرَیْتُهُ فَعَلَیَّ اِجْرَامٖی وَاَنَا𐻾 بَرٖٓیءٌ مِمَّا تُجْرِمُونَࣖ وَاُو𐻿حِیَ اِلٰى نُوحٍ اَنَّهُ لَنْ یُؤْمِنَ مِنْ قَوْمِكَ اِلَّا مَنْ قَدْ اٰمَنَ فَلَا تَبْتَئِسْ بِمَا كَانُوا یَفْعَلُونَۚ وَاصْنَعِ الْفُلْكَ بِاَعْیُنِنَا وَوَحْیِنَا وَلَا تُخَاطِبْنٖی فِی الَّذٖینَ ظَلَمُواۚ اِنَّهُمْ مُغْرَقُونَ وَیَصْنَعُ الْفُلْكَ وَكُلَّمَا مَرَّ عَلَیْهِ مَلَاٌ مِنْ قَوْمِهٖ سَخِرُوا مِنْهُؕ قَالَ اِنْ تَسْخَرُوا مِنَّا فَاِنَّا نَسْخَرُ مِنْكُمْ كَمَا تَسْخَرُونَؕ فَسَوْفَ تَعْلَمُونَۙ مَنْ یَاْتٖیهِ عَذَابٌ یُخْزٖیهِ وَیَحِلُّ عَلَیْهِ عَذَابٌ مُقٖیمٌ حَتّٰٓى اِذَا جَٓاءَ اَمْرُنَا وَفَارَ التَّنُّورُۙ قُلْنَا احْمِلْ فٖیهَا مِنْ كُلٍّ زَوْجَیْنِ اثْنَیْنِ وَاَهْلَكَ اِلَّا مَنْ سَبَقَ عَلَیْهِ الْقَوْلُ وَمَنْ اٰمَنَؕ وَمَٓا اٰمَنَ مَعَهُٓ اِلَّا قَلٖیلٌ وَقَالَ ارْكَبُوا فٖیهَا بِسْمِ اللّٰهِ مَجْرٰ۪یهَا وَمُرْسٰیهَاؕ اِنَّ رَبّٖی لَغَفُورٌ رَحٖیمٌ وَهِیَ تَجْرٖی بِهِمْ فٖی مَوْجٍ كَالْجِبَالِ وَنَادٰى نُوحٌࣙ ابْنَهُ وَكَانَ فٖی مَعْزِلٍ یَا بُنَیَّ ارْكَبْ࣏ مَعَنَا وَلَا تَكُنْ مَعَ الْكَافِرٖینَ قَالَ سَاٰوٖٓی اِلٰى جَبَلٍ یَعْصِمُنٖی مِنَ الْمَٓاءِؕ قَالَ لَا عَاصِمَ الْیَوْمَ مِنْ اَمْرِ اللّٰهِ اِلَّا مَنْ رَحِمَۚ وَحَالَ بَیْنَهُمَا الْمَوْجُ فَكَانَ مِنَ الْمُغْرَقٖینَ وَقٖیلَ یَٓا اَرْضُ ابْلَعٖی مَٓاءَكِ وَیَا سَمَٓاءُ اَقْلِعٖی وَغٖیضَ الْمَٓاءُ وَقُضِیَ الْاَمْرُ وَاسْتَوَتْ عَلَى الْجُودِیِّ وَقٖیلَ بُعْدًا لِلْقَوْمِ الظَّالِمٖینَ وَنَادٰى نُوحٌ رَبَّهُ فَقَالَ رَبِّ اِنَّ ابْنٖی مِنْ اَهْلٖی وَاِنَّ وَعْدَكَ الْحَقُّ وَاَنْتَ اَحْكَمُ الْحَاكِمٖینَ قَالَ یَا نُوحُ اِنَّهُ لَیْسَ مِنْ اَهْلِكَۚ اِنَّهُ عَمَلٌ غَیْرُ صَالِحٍࣗ فَلَا تَسْـَٔلْنِ مَا لَیْسَ لَكَ بِهٖ عِلْمٌؕ اِنّٖٓی اَعِظُكَ اَنْ تَكُونَ مِنَ الْجَاهِلٖینَ قَالَ رَبِّ اِنّٖٓی اَعُوذُ بِكَ اَنْ اَسْـَٔلَكَ مَا لَیْسَ لٖی بِهٖ عِلْمٌؕ وَاِلَّا تَغْفِرْ لٖی وَتَرْحَمْنٖٓی اَكُنْ مِنَ الْخَاسِرٖینَ قٖیلَ یَا نُوحُ اهْبِطْ بِسَلَامٍ مِنَّا وَبَرَكَاتٍ عَلَیْكَ وَعَلٰٓى اُمَمٍ مِمَّنْ مَعَكَؕ وَاُمَمٌ سَنُمَتِّعُهُمْ ثُمَّ یَمَسُّهُمْ مِنَّا عَذَابٌ اَلٖیمٌ تِلْكَ مِنْ اَنْبَٓاءِ الْغَیْبِ نُوحٖیهَٓا اِلَیْكَۚ مَا كُنْتَ تَعْلَمُهَٓا اَنْتَ وَلَا قَوْمُكَ مِنْ قَبْلِ هٰذَاؕۛ فَاصْبِرْؕۛ اِنَّ الْعَاقِبَةَ لِلْمُتَّقٖینَࣖ وَاِلٰى عَادٍ اَخَاهُمْ هُودًاؕ قَالَ یَا قَوْمِ اعْبُدُوا اللّٰهَ مَا لَكُمْ مِنْ اِلٰهٍ غَیْرُهُؕ اِنْ اَنْتُمْ اِلَّا مُفْتَرُونَ یَا قَوْمِ لَٓا اَسْـَٔلُكُمْ عَلَیْهِ اَجْرًاؕ اِنْ اَجْرِیَ اِلَّا عَلَى الَّذٖی فَطَرَنٖیؕ اَفَلَا تَعْقِلُونَ وَیَا قَوْمِ اسْتَغْفِرُوا رَبَّكُمْ ثُمَّ تُوبُٓوا اِلَیْهِ یُرْسِلِ السَّمَٓاءَ عَلَیْكُمْ مِدْرَارًا وَیَزِدْكُمْ قُوَّةً اِلٰى قُوَّتِكُمْ وَلَا تَتَوَلَّوْا مُجْرِمٖینَ قَالُوا یَا هُودُ مَا جِئْتَنَا بِبَیِّنَةٍ وَمَا نَحْنُ بِتَارِكٖٓی اٰلِهَتِنَا عَنْ قَوْلِكَ وَمَا نَحْنُ لَكَ بِمُؤْمِنٖینَ اِنْ نَقُولُ اِلَّا اعْتَرٰیكَ بَعْضُ اٰلِهَتِنَا بِسُٓوءٍؕ قَالَ اِنّٖٓی اُشْهِدُ اللّٰهَ وَاشْهَدُٓوا اَنّٖی بَرٖٓیءٌ مِمَّا تُشْرِكُونَۙ مِنْ دُونِهٖ فَكٖیدُونٖی جَمٖیعًا ثُمَّ لَا تُنْظِرُونِ اِنّٖی تَوَكَّلْتُ عَلَى اللّٰهِ رَبّٖی وَرَبِّكُمْؕ مَا مِنْ دَٓابَّةٍ اِلَّا هُوَ اٰخِذٌ بِنَاصِیَتِهَاؕ اِنَّ رَبّٖی عَلٰى صِرَاطٍ مُسْتَقٖیمٍ فَاِنْ تَوَلَّوْا فَقَدْ اَبْلَغْتُكُمْ مَٓا اُرْسِلْتُ بِهٖٓ اِلَیْكُمْؕ وَیَسْتَخْلِفُ رَبّٖی قَوْمًا غَیْرَكُمْۚ وَلَا تَضُرُّونَهُ شَیْـًٔاؕ اِنَّ رَبّٖی عَلٰى كُلِّ شَیْءٍ حَفٖیظٌ وَلَمَّا جَٓاءَ اَمْرُنَا نَجَّیْنَا هُودًا وَالَّذٖینَ اٰمَنُوا مَعَهُ بِرَحْمَةٍ مِنَّاۚ وَنَجَّیْنَاهُمْ مِنْ عَذَابٍ غَلٖیظٍ وَتِلْكَ عَادٌ جَحَدُوا بِاٰیَاتِ رَبِّهِمْ وَعَصَوْا رُسُلَهُ وَاتَّبَعُٓوا اَمْرَ كُلِّ جَبَّارٍ عَنٖیدٍ وَاُتْبِعُوا فٖی هٰذِهِ الدُّنْیَا لَعْنَةً وَیَوْمَ الْقِیٰمَةِؕ اَلَٓا اِنَّ عَادًا كَفَرُوا رَبَّهُمْؕ اَلَا بُعْدًا لِعَادٍ قَوْمِ هُودٍࣖ وَاِلٰى ثَمُودَ اَخَاهُمْ صَالِحًاۘ قَالَ یَا قَوْمِ اعْبُدُوا اللّٰهَ مَا لَكُمْ مِنْ اِلٰهٍ غَیْرُهُؕ هُوَ اَنْشَاَكُمْ مِنَ الْاَرْضِ وَاسْتَعْمَرَكُمْ فٖیهَا فَاسْتَغْفِرُوهُ ثُمَّ تُوبُٓوا اِلَیْهِؕ اِنَّ رَبّٖی قَرٖیبٌ مُجٖیبٌ قَالُوا یَا صَالِحُ قَدْ كُنْتَ فٖینَا مَرْجُوًّا قَبْلَ هٰذَٓا اَتَنْهٰینَٓا اَنْ نَعْبُدَ مَا یَعْبُدُ اٰبَٓاؤُ𐻾نَا وَاِنَّنَا لَفٖی شَكٍّ مِمَّا تَدْعُونَٓا اِلَیْهِ مُرٖیبٍ قَالَ یَا قَوْمِ اَرَاَیْتُمْ اِنْ كُنْتُ عَلٰى بَیِّنَةٍ مِنْ رَبّٖی وَاٰتٰینٖی مِنْهُ رَحْمَةً فَمَنْ یَنْصُرُنٖی مِنَ اللّٰهِ اِنْ عَصَیْتُهُ فَمَا تَزٖیدُونَنٖی غَیْرَ تَخْسٖیرٍ وَیَا قَوْمِ هٰذِهٖ نَاقَةُ اللّٰهِ لَكُمْ اٰیَةً فَذَرُوهَا تَاْكُلْ فٖٓی اَرْضِ اللّٰهِ وَلَا تَمَسُّوهَا بِسُٓوءٍ فَیَاْخُذَكُمْ عَذَابٌ قَرٖیبٌ فَعَقَرُوهَا فَقَالَ تَمَتَّعُوا فٖی دَارِكُمْ ثَلٰثَةَ اَیَّامٍؕ ذٰلِكَ وَعْدٌ غَیْرُ مَكْذُوبٍ فَلَمَّا جَٓاءَ اَمْرُنَا نَجَّیْنَا صَالِحًا وَالَّذٖینَ اٰمَنُوا مَعَهُ بِرَحْمَةٍ مِنَّا وَمِنْ خِزْیِ یَوْمِئِذٍؕ اِنَّ رَبَّكَ هُوَ الْقَوِیُّ الْعَزٖیزُ وَاَخَذَ الَّذٖینَ ظَلَمُوا الصَّیْحَةُ فَاَصْبَحُوا فٖی دِیَارِهِمْ جَاثِمٖینَۙ كَاَنْ لَمْ یَغْنَوْا فٖیهَاؕ اَلَٓا اِنَّ ثَمُودَا𐻾 كَفَرُوا رَبَّهُمْؕ اَلَا بُعْدًا لِثَمُودَࣖ وَلَقَدْ جَٓاءَتْ رُسُلُنَٓا اِبْرٰهٖیمَ بِالْبُشْرٰى قَالُوا سَلَامًاؕ قَالَ سَلَامٌۚ فَمَا لَبِثَ اَنْ جَٓاءَ بِعِجْلٍ حَنٖیذٍ فَلَمَّا رَآٰ اَیْدِیَهُمْ لَا تَصِلُ اِلَیْهِ نَكِرَهُمْ وَاَوْجَسَ مِنْهُمْ خٖیفَةًؕ قَالُوا لَا تَخَفْ اِنَّٓا اُرْسِلْنَٓا اِلٰى قَوْمِ لُوطٍؕ وَامْرَاَتُهُ قَٓائِمَةٌ فَضَحِكَتْ فَبَشَّرْنَاهَا بِاِسْحٰقَۙ وَمِنْ وَرَٓاءِ اِسْحٰقَ یَعْقُوبَ قَالَتْ یَا وَیْلَتٰٓى ءَاَلِدُ وَاَنَا𐻾 عَجُوزٌ وَهٰذَا بَعْلٖی شَیْخًاؕ اِنَّ هٰذَا لَشَیْءٌ عَجٖیبٌ قَالُٓوا اَتَعْجَبٖینَ مِنْ اَمْرِ اللّٰهِ رَحْمَتُ اللّٰهِ وَبَرَكَاتُهُ عَلَیْكُمْ اَهْلَ الْبَیْتِؕ اِنَّهُ حَمٖیدٌ مَجٖیدٌ فَلَمَّا ذَهَبَ عَنْ اِبْرٰهٖیمَ الرَّوْعُ وَجَٓاءَتْهُ الْبُشْرٰى یُجَادِلُنَا فٖی قَوْمِ لُوطٍؕ اِنَّ اِبْرٰهٖیمَ لَحَلٖیمٌ اَوَّاهٌ مُنٖیبٌ یَٓا اِبْرٰهٖیمُ اَعْرِضْ عَنْ هٰذَاۚ اِنَّهُ قَدْ جَٓاءَ اَمْرُ رَبِّكَۚ وَاِنَّهُمْ اٰتٖیهِمْ عَذَابٌ غَیْرُ مَرْدُودٍ وَلَمَّا جَٓاءَتْ رُسُلُنَا لُوطًا سٖٓیءَ بِهِمْ وَضَاقَ بِهِمْ ذَرْعًا وَقَالَ هٰذَا یَوْمٌ عَصٖیبٌ وَجَٓاءَهُ قَوْمُهُ یُهْرَعُونَ اِلَیْهِ وَمِنْ قَبْلُ كَانُوا یَعْمَلُونَ السَّیِّــَٔاتِؕ قَالَ یَا قَوْمِ هٰٓؤُ𐻾لَٓاءِ بَنَاتٖی هُنَّ اَطْهَرُ لَكُمْ فَاتَّقُوا اللّٰهَ وَلَا تُخْزُونِ فٖی ضَیْفٖیؕ اَلَیْسَ مِنْكُمْ رَجُلٌ رَشٖیدٌ قَالُوا لَقَدْ عَلِمْتَ مَا لَنَا فٖی بَنَاتِكَ مِنْ حَقٍّۚ وَاِنَّكَ لَتَعْلَمُ مَا نُرٖیدُ قَالَ لَوْ اَنَّ لٖی بِكُمْ قُوَّةً اَوْ اٰوٖٓی اِلٰى رُكْنٍ شَدٖیدٍ قَالُوا یَا لُوطُ اِنَّا رُسُلُ رَبِّكَ لَنْ یَصِلُٓوا اِلَیْكَ فَاَسْرِ بِاَهْلِكَ بِقِطْعٍ مِنَ الَّیْلِ وَلَا یَلْتَفِتْ مِنْكُمْ اَحَدٌ اِلَّا امْرَاَتَكَؕ اِنَّهُ مُصٖیبُهَا مَٓا اَصَابَهُمْؕ اِنَّ مَوْعِدَهُمُ الصُّبْحُؕ اَلَیْسَ الصُّبْحُ بِقَرٖیبٍ فَلَمَّا جَٓاءَ اَمْرُنَا جَعَلْنَا عَالِیَهَا سَافِلَهَا وَاَمْطَرْنَا عَلَیْهَا حِجَارَةً مِنْ سِجّٖیلٍۙ مَنْضُودٍۙ مُسَوَّمَةً عِنْدَ رَبِّكَؕ وَمَا هِیَ مِنَ الظَّالِمٖینَ بِبَعٖیدٍࣖ وَاِلٰى مَدْیَنَ اَخَاهُمْ شُعَیْبًاؕ قَالَ یَا قَوْمِ اعْبُدُوا اللّٰهَ مَا لَكُمْ مِنْ اِلٰهٍ غَیْرُهُؕ وَلَا تَنْقُصُوا الْمِكْیَالَ وَالْمٖیزَانَ اِنّٖٓی اَرٰیكُمْ بِخَیْرٍ وَاِنّٖٓی اَخَافُ عَلَیْكُمْ عَذَابَ یَوْمٍ مُحٖیطٍ وَیَا قَوْمِ اَوْفُوا الْمِكْیَالَ وَالْمٖیزَانَ بِالْقِسْطِ وَلَا تَبْخَسُوا النَّاسَ اَشْیَٓاءَهُمْ وَلَا تَعْثَوْا فِی الْاَرْضِ مُفْسِدٖینَ بَقِیَّتُ اللّٰهِ خَیْرٌ لَكُمْ اِنْ كُنْتُمْ مُؤْمِنٖینَۚ وَمَٓا اَنَا𐻾 عَلَیْكُمْ بِحَفٖیظٍ قَالُوا یَا شُعَیْبُ اَصَلٰوتُكَ تَاْمُرُكَ اَنْ نَتْرُكَ مَا یَعْبُدُ اٰبَٓاؤُ𐻾نَٓا اَوْ اَنْ نَفْعَلَ فٖٓی اَمْوَالِنَا مَا نَشٰٓؤُ𐻾اؕ اِنَّكَ لَاَنْتَ الْحَلٖیمُ الرَّشٖیدُ قَالَ یَا قَوْمِ اَرَاَیْتُمْ اِنْ كُنْتُ عَلٰى بَیِّنَةٍ مِنْ رَبّٖی وَرَزَقَنٖی مِنْهُ رِزْقًا حَسَنًاؕ وَمَٓا اُرٖیدُ اَنْ اُخَالِفَكُمْ اِلٰى مَٓا اَنْهٰیكُمْ عَنْهُؕ اِنْ اُرٖیدُ اِلَّا الْاِصْلَاحَ مَا اسْتَطَعْتُؕ وَمَا تَوْفٖیقٖٓی اِلَّا بِاللّٰهِؕ عَلَیْهِ تَوَكَّلْتُ وَاِلَیْهِ اُنٖیبُ وَیَا قَوْمِ لَا یَجْرِمَنَّكُمْ شِقَاقٖٓی اَنْ یُصٖیبَكُمْ مِثْلُ مَٓا اَصَابَ قَوْمَ نُوحٍ اَوْ قَوْمَ هُودٍ اَوْ قَوْمَ صَالِحٍؕ وَمَا قَوْمُ لُوطٍ مِنْكُمْ بِبَعٖیدٍ وَاسْتَغْفِرُوا رَبَّكُمْ ثُمَّ تُوبُٓوا اِلَیْهِؕ اِنَّ رَبّٖی رَحٖیمٌ وَدُودٌ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 11,
+        "startVerse": 3,
+        "endVerse": 90
+      }
+    },
+    {
+      "id": 150,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "اَلَّذٖینَ اٰمَنُوا وَتَطْمَئِنُّ قُلُوبُهُمْ بِذِكْرِ اللّٰهِؕ اَلَا بِذِكْرِ اللّٰهِ تَطْمَئِنُّ الْقُلُوبُؕ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 13,
+        "startVerse": 28,
+        "endVerse": 28
+      }
+    },
+    {
+      "id": 151,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "فَسَبِّـحْ بِحَمْدِ رَبِّكَ وَكُنْ مِنَ السَّاجِدٖینَۙ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 15,
+        "startVerse": 98,
+        "endVerse": 98
+      }
+    },
+    {
+      "id": 152,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "فَاِذَا قَرَاْتَ الْقُرْاٰنَ فَاسْتَعِذْ بِاللّٰهِ مِنَ الشَّیْطَانِ الرَّجٖیمِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 16,
+        "startVerse": 98,
+        "endVerse": 98
+      }
+    },
+    {
+      "id": 153,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "تُسَبِّحُ لَهُ السَّمٰوَاتُ السَّبْعُ وَالْاَرْضُ وَمَنْ فٖیهِنَّؕ وَاِنْ مِنْ شَیْءٍ اِلَّا یُسَبِّحُ بِحَمْدِهٖ وَلٰكِنْ لَا تَفْقَهُونَ تَسْبٖیحَهُمْؕ اِنَّهُ كَانَ حَلٖیمًا غَفُورًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 17,
+        "startVerse": 44,
+        "endVerse": 44
+      }
+    },
+    {
+      "id": 154,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "قُلِ ادْعُوا اللّٰهَ اَوِ ادْعُوا الرَّحْمٰنَؕ اَیًّا مَا تَدْعُوا فَلَهُ الْاَسْمَٓاءُ الْحُسْنٰىۚ وَلَا تَجْهَرْ بِصَلَاتِكَ وَلَا تُخَافِتْ بِهَا وَابْتَغِ بَیْنَ ذٰلِكَ سَبٖیلًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 17,
+        "startVerse": 110,
+        "endVerse": 110
+      }
+    },
+    {
+      "id": 155,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "اِلَّٓا اَنْ یَشَٓاءَ اللّٰهُؗ وَاذْكُرْ رَبَّكَ اِذَا نَسٖیتَ وَقُلْ عَسٰٓى اَنْ یَهْدِیَنِ رَبّٖی لِاَقْرَبَ مِنْ هٰذَا رَشَدًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 18,
+        "startVerse": 24,
+        "endVerse": 24
+      }
+    },
+    {
+      "id": 156,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "اِنَّنٖٓی اَنَا اللّٰهُ لَٓا اِلٰهَ اِلَّٓا اَنَا𐻾 فَاعْبُدْنٖیۙ وَاَقِمِ الصَّلٰوةَ لِذِكْرٖی",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 20,
+        "startVerse": 14,
+        "endVerse": 14
+      }
+    },
+    {
+      "id": 157,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "فَاصْبِرْ عَلٰى مَا یَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ الشَّمْسِ وَقَبْلَ غُرُوبِهَاۚ وَمِنْ اٰنَٓائِ الَّیْلِ فَسَبِّـحْ وَاَطْرَافَ النَّهَارِ لَعَلَّكَ تَرْضٰى",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 20,
+        "startVerse": 130,
+        "endVerse": 130
+      }
+    },
+    {
+      "id": 158,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "فٖی بُیُوتٍ اَذِنَ اللّٰهُ اَنْ تُرْفَعَ وَیُذْكَرَ فٖیهَا اسْمُهُۙ یُسَبِّحُ لَهُ فٖیهَا بِالْغُدُوِّ وَالْاٰصَالِۙ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 24,
+        "startVerse": 36,
+        "endVerse": 36
+      }
+    },
+    {
+      "id": 159,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "اَلَمْ تَرَ اَنَّ اللّٰهَ یُسَبِّـحُ لَهُ مَنْ فِی السَّمٰوَاتِ وَالْاَرْضِ وَالطَّیْرُ صَٓافَّاتٍؕ كُلٌّ قَدْ عَلِمَ صَلَاتَهُ وَتَسْبٖیحَهُؕ وَاللّٰهُ عَلٖیمٌ بِمَا یَفْعَلُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 24,
+        "startVerse": 41,
+        "endVerse": 41
+      }
+    },
+    {
+      "id": 160,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "اُتْلُ مَٓا اُو𐻿حِیَ اِلَیْكَ مِنَ الْكِتَابِ وَاَقِمِ الصَّلٰوةَؕ اِنَّ الصَّلٰوةَ تَنْهٰى عَنِ الْفَحْشَٓاءِ وَالْمُنْكَرِؕ وَلَذِكْرُ اللّٰهِ اَكْبَرُؕ وَاللّٰهُ یَعْلَمُ مَا تَصْنَعُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 29,
+        "startVerse": 45,
+        "endVerse": 45
+      }
+    },
+    {
+      "id": 161,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "اِنَّمَا یُؤْمِنُ بِاٰیَاتِنَا الَّذٖینَ اِذَا ذُكِّرُوا بِهَا خَرُّوا سُجَّدًا وَسَبَّحُوا بِحَمْدِ رَبِّهِمْ وَهُمْ لَا یَسْتَكْبِرُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 32,
+        "startVerse": 15,
+        "endVerse": 15
+      }
+    },
+    {
+      "id": 162,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "یَٓا اَیُّهَا الَّذٖینَ اٰمَنُوا اذْكُرُوا اللّٰهَ ذِكْرًا كَثٖیرًاۙ وَسَبِّحُوهُ بُكْرَةً وَاَصٖیلًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 33,
+        "startVerse": 41,
+        "endVerse": 42
+      }
+    },
+    {
+      "id": 163,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "اِنَّ اللّٰهَ وَمَلٰٓئِكَتَهُ یُصَلُّونَ عَلَى النَّبِیِّؕ یَٓا اَیُّهَا الَّذٖینَ اٰمَنُوا صَلُّوا عَلَیْهِ وَسَلِّمُوا تَسْلٖیمًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 33,
+        "startVerse": 56,
+        "endVerse": 56
+      }
+    },
+    {
+      "id": 164,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "فَاصْبِرْ اِنَّ وَعْدَ اللّٰهِ حَقٌّ وَاسْتَغْفِرْ لِذَنْبِكَ وَسَبِّـحْ بِحَمْدِ رَبِّكَ بِالْعَشِیِّ وَالْاِبْكَارِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 40,
+        "startVerse": 55,
+        "endVerse": 55
+      }
+    },
+    {
+      "id": 165,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "وَقَالَ رَبُّكُمُ ادْعُونٖٓی اَسْتَجِبْ لَكُمْؕ اِنَّ الَّذٖینَ یَسْتَكْبِرُونَ عَنْ عِبَادَتٖی سَیَدْخُلُونَ جَهَنَّمَ دَاخِرٖینَࣖ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 40,
+        "startVerse": 60,
+        "endVerse": 60
+      }
+    },
+    {
+      "id": 166,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "وَاِمَّا یَنْزَغَنَّكَ مِنَ الشَّیْطَانِ نَزْغٌ فَاسْتَعِذْ بِاللّٰهِؕ اِنَّهُ هُوَ السَّمٖیعُ الْعَلٖیمُ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 41,
+        "startVerse": 36,
+        "endVerse": 36
+      }
+    },
+    {
+      "id": 167,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "فَاعْلَمْ اَنَّهُ لَٓا اِلٰهَ اِلَّا اللّٰهُ وَاسْتَغْفِرْ لِذَنْبِكَ وَلِلْمُؤْمِنٖینَ وَالْمُؤْمِنَاتِؕ وَاللّٰهُ یَعْلَمُ مُتَقَلَّبَكُمْ وَمَثْوٰیكُمْࣖ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 47,
+        "startVerse": 19,
+        "endVerse": 19
+      }
+    },
+    {
+      "id": 168,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "لِتُؤْمِنُوا بِاللّٰهِ وَرَسُولِهٖ وَتُعَزِّرُوهُ وَتُوَقِّرُوهُؕ وَتُسَبِّحُوهُ بُكْرَةً وَاَصٖیلًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 48,
+        "startVerse": 9,
+        "endVerse": 9
+      }
+    },
+    {
+      "id": 169,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "فَاصْبِرْ عَلٰى مَا یَقُولُونَ وَسَبِّـحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ الشَّمْسِ وَقَبْلَ الْغُرُوبِۚ وَمِنَ الَّیْلِ فَسَبِّحْهُ وَاَدْبَارَ السُّجُودِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 50,
+        "startVerse": 39,
+        "endVerse": 40
+      }
+    },
+    {
+      "id": 170,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "وَبِالْاَسْحَارِ هُمْ یَسْتَغْفِرُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 51,
+        "startVerse": 18,
+        "endVerse": 18
+      }
+    },
+    {
+      "id": 171,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "وَاصْبِرْ لِحُكْمِ رَبِّكَ فَاِنَّكَ بِاَعْیُنِنَا وَسَبِّـحْ بِحَمْدِ رَبِّكَ حٖینَ تَقُومُۙ وَمِنَ الَّیْلِ فَسَبِّحْهُ وَاِدْبَارَ النُّجُومِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 52,
+        "startVerse": 48,
+        "endVerse": 49
+      }
+    },
+    {
+      "id": 172,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظٖیمِࣖ فَلَٓا اُقْسِمُ بِمَوَاقِـعِ النُّجُومِۙ وَاِنَّهُ لَقَسَمٌ لَوْ تَعْلَمُونَ عَظٖیمٌۙ اِنَّهُ لَقُرْاٰنٌ كَرٖیمٌۙ فٖی كِتَابٍ مَكْنُونٍۙ لَا یَمَسُّهُٓ اِلَّا الْمُطَهَّرُونَؕ تَنْزٖیلٌ مِنْ رَبِّ الْعَالَمٖینَ اَفَبِهٰذَا الْحَدٖیثِ اَنْتُمْ مُدْهِنُونَۙ وَتَجْعَلُونَ رِزْقَكُمْ اَنَّكُمْ تُكَذِّبُونَ فَلَوْلَٓا اِذَا بَلَغَتِ الْحُلْقُومَۙ وَاَنْتُمْ حٖینَئِذٍ تَنْظُرُونَۙ وَنَحْنُ اَقْرَبُ اِلَیْهِ مِنْكُمْ وَلٰكِنْ لَا تُبْصِرُونَ فَلَوْلَٓا اِنْ كُنْتُمْ غَیْرَ مَدٖینٖینَۙ تَرْجِعُونَهَٓا اِنْ كُنْتُمْ صَادِقٖینَ فَاَمَّٓا اِنْ كَانَ مِنَ الْمُقَرَّبٖینَۙ فَرَوْحٌ وَرَیْحَانٌ وَجَنَّتُ نَعٖیمٍ وَاَمَّٓا اِنْ كَانَ مِنْ اَصْحَابِ الْیَمٖینِۙ فَسَلَامٌ لَكَ مِنْ اَصْحَابِ الْیَمٖینِ وَاَمَّٓا اِنْ كَانَ مِنَ الْمُكَذِّبٖینَ الضَّٓالّٖینَۙ فَنُزُلٌ مِنْ حَمٖیمٍۙ وَتَصْلِیَةُ جَحٖیمٍۙ اِنَّ هٰذَا لَهُوَ حَقُّ الْیَقٖینِۚ فَسَبِّـحْ بِاسْمِ رَبِّكَ الْعَظٖیمِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 56,
+        "startVerse": 74,
+        "endVerse": 96
+      }
+    },
+    {
+      "id": 173,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "فَاِذَا قُضِیَتِ الصَّلٰوةُ فَانْتَشِرُوا فِی الْاَرْضِ وَابْتَغُوا مِنْ فَضْلِ اللّٰهِ وَاذْكُرُوا اللّٰهَ كَثٖیرًا لَعَلَّكُمْ تُفْلِحُونَ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 62,
+        "startVerse": 10,
+        "endVerse": 10
+      }
+    },
+    {
+      "id": 174,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "فَسَبِّحْ بِاسْمِ رَبِّكَ الْعَظٖیمِ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 69,
+        "startVerse": 52,
+        "endVerse": 52
+      }
+    },
+    {
+      "id": 175,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "فَقُلْتُ اسْتَغْفِرُوا رَبَّكُمْ اِنَّهُ كَانَ غَفَّارًاۙ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 71,
+        "startVerse": 10,
+        "endVerse": 10
+      }
+    },
+    {
+      "id": 176,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "وَاذْكُرِ اسْمَ رَبِّكَ وَتَبَتَّلْ اِلَیْهِ تَبْتٖیلًاؕ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 73,
+        "startVerse": 8,
+        "endVerse": 8
+      }
+    },
+    {
+      "id": 177,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "وَاذْكُرِ اسْمَ رَبِّكَ بُكْرَةً وَاَصٖیلًاۚ وَمِنَ الَّیْلِ فَاسْجُدْ لَهُ وَسَبِّحْهُ لَیْلًا طَوٖیلًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 76,
+        "startVerse": 25,
+        "endVerse": 26
+      }
+    },
+    {
+      "id": 178,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "سَبِّحِ اسْمَ رَبِّكَ الْاَعْلٰىۙ",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 87,
+        "startVerse": 1,
+        "endVerse": 1
+      }
+    },
+    {
+      "id": 179,
+      "categoryId": "fazilet_adap",
+      "sourceType": "quran",
+      "kind": "principle",
+      "arabic": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُؕ اِنَّهُ كَانَ تَوَّابًا",
+      "recommendedCount": 1,
+      "quranRef": {
+        "chapterId": 110,
+        "startVerse": 3,
+        "endVerse": 3
+      }
+    },
+    {
+      "id": 180,
+      "categoryId": "sabah_aksam",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي وَشَرِّ الشَّيْطَانِ وَشِرْكِهِ وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءًا أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ",
+      "recommendedCount": 1,
+      "hadithId": 3006
+    },
+    {
+      "id": 181,
+      "categoryId": "sabah_aksam",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ، وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ، وَعَذَابٍ فِي الْقَبْرِ (Sabah: أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ...)",
+      "recommendedCount": 1,
+      "hadithId": 3008
+    },
+    {
+      "id": 182,
+      "categoryId": "sabah_aksam",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ (Akşam: اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ)",
+      "recommendedCount": 1,
+      "hadithId": 5490
+    },
+    {
+      "id": 183,
+      "categoryId": "sabah_aksam",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ لَكَ بِذَنْبِي فَاغْفِرْ لِي، فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+      "recommendedCount": 1,
+      "hadithId": 5503
+    },
+    {
+      "id": 184,
+      "categoryId": "sabah_aksam",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ (3 kez)",
+      "recommendedCount": 3,
+      "hadithId": 5508
+    },
+    {
+      "id": 185,
+      "categoryId": "sabah_aksam",
+      "sourceType": "hadith",
+      "kind": "both",
+      "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ — قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ — قُلْ أَعُوذُ بِرَبِّ النَّاسِ (Sabah-Akşam 3'er kez)",
+      "recommendedCount": 3,
+      "hadithId": 6082
+    },
+    {
+      "id": 186,
+      "categoryId": "sabah_aksam",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ (Sabah-Akşam 3'er kez)",
+      "recommendedCount": 3,
+      "hadithId": 6093
+    },
+    {
+      "id": 187,
+      "categoryId": "sabah_aksam",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ، وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ (Günde 100 kez)",
+      "recommendedCount": 100,
+      "hadithId": 65905
+    },
+    {
+      "id": 188,
+      "categoryId": "sabah_aksam",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "اَللّٰهُمَّ عَافِنِي فِي بَدَنِي، اَللّٰهُمَّ عَافِنِي فِي سَمْعِي، اَللّٰهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلٰهَ إِلَّا أَنْتَ. اَللّٰهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ، وَأَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلٰهَ إِلَّا أَنْتَ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 189,
+      "categoryId": "sabah_aksam",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "اَللّٰهُمَّ مَا أَصْبَحَ بِي مِنْ نِعْمَةٍ أَوْ بِأَحَدٍ مِنْ خَلْقِكَ فَمِنْكَ وَحْدَكَ لَا شَرِيكَ لَكَ، فَلَكَ الْحَمْدُ وَلَكَ الشُّكْرُ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 190,
+      "categoryId": "sabah_aksam",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَصْبَحْتُ أُشْهِدُكَ وَأُشْهِدُ حَمَلَةَ عَرْشِكَ وَمَلَائِكَتَكَ وَجَمِيعَ خَلْقِكَ، أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ وَحْدَكَ لَا شَرِيكَ لَكَ، وَأَنَّ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 191,
+      "categoryId": "sabah_aksam",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "يَا حَيُّ يَا قَيُّومُ، بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ، وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 192,
+      "categoryId": "sabah_aksam",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "اَللّٰهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
+      "recommendedCount": 1
+    },
+    {
+      "id": 193,
+      "categoryId": "sabah_aksam",
+      "sourceType": "hisn",
+      "kind": "both",
+      "arabic": "حَسْبِيَ اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ ۖ عَلَيْهِ تَوَكَّلْتُ ۖ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيمِ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 194,
+      "categoryId": "uyku_uyanma",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "يَعْقِدُ الشَّيْطَانُ عَلَى قَافِيَةِ رَأْسِ أَحَدِكُمْ إِذَا هُوَ نَامَ ثَلاَثَ عُقَدٍ يَضْرِبُ كُلَّ عُقْدَةٍ عَلَيْكَ لَيْلٌ طَوِيلٌ، فَارْقُدْ، فَإِنِ اسْتَيْقَظَ فَذَكَرَ اللَّهَ، انْحَلَّتْ عُقْدَةٌ، فَإِنْ تَوَضَّأَ انْحَلَّتْ عُقْدَةٌ، فَإِنْ صَلَّى انْحَلَّتْ عُقْدَةٌ، فَأَصْبَحَ نَشِيطًا طَيِّبَ النَّفْسِ، وَإِلَّا أَصْبَحَ خَبِيثَ النَّفْسِ كَسْلاَنَ",
+      "recommendedCount": 1,
+      "hadithId": 3731
+    },
+    {
+      "id": 195,
+      "categoryId": "uyku_uyanma",
+      "sourceType": "hadith",
+      "kind": "both",
+      "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ — قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ — قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
+      "recommendedCount": 3,
+      "hadithId": 5879
+    },
+    {
+      "id": 196,
+      "categoryId": "uyku_uyanma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "الحمد لله الذي أطعمنا وسقانا، وكفانا وآوانَا، فَكَمْ مِمَّنْ لا كَافِيَ له وَلاَ مُؤْوِيَ",
+      "recommendedCount": 1,
+      "hadithId": 5882
+    },
+    {
+      "id": 197,
+      "categoryId": "uyku_uyanma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "بِاسْمِكَ رَبِّي وَضَعْتُ جَنْبِي، وَبِكَ أَرْفَعُهُ، فَإِنْ أَمْسَكْتَ نَفْسِي فَارْحَمْهَا، وَإِنْ أَرْسَلْتَهَا فَاحْفَظْهَا بِمَا تَحْفَظُ بِهِ عِبَادَكَ الصَّالِحِينَ",
+      "recommendedCount": 1,
+      "hadithId": 6034
+    },
+    {
+      "id": 198,
+      "categoryId": "uyku_uyanma",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ اللَّهِ (33×) — الْحَمْدُ لِلَّهِ (33×) — اللَّهُ أَكْبَرُ (34×)",
+      "recommendedCount": 34,
+      "hadithId": 6076
+    },
+    {
+      "id": 199,
+      "categoryId": "uyku_uyanma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ قِنِي عَذَابَكَ يَوْمَ تَجْمَعُ أَوْ تَبْعَثُ عِبَادَكَ",
+      "recommendedCount": 1,
+      "hadithId": 6167
+    },
+    {
+      "id": 200,
+      "categoryId": "uyku_uyanma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ... (Bakara Suresi, 285–286. Ayetler)",
+      "recommendedCount": 1,
+      "hadithId": 6274
+    },
+    {
+      "id": 201,
+      "categoryId": "uyku_uyanma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ رَبَّ السَّمَاوَاتِ وَرَبَّ الْأَرْضِ وَرَبَّ الْعَرْشِ الْعَظِيمِ، رَبَّنَا وَرَبَّ كُلِّ شَيْءٍ، فَالِقَ الْحَبِّ وَالنَّوَى، وَمُنْزِلَ التَّوْرَاةِ وَالْإِنْجِيلِ وَالْفُرْقَانِ، أَعُوذُ بِكَ مِنْ شَرِّ كُلِّ شَيْءٍ أَنْتَ آخِذٌ بِنَاصِيَتِهِ، اللَّهُمَّ أَنْتَ الْأَوَّلُ فَلَيْسَ قَبْلَكَ شَيْءٌ، وَأَنْتَ الْآخِرُ فَلَيْسَ بَعْدَكَ شَيْءٌ، وَأَنْتَ الظَّاهِرُ فَلَيْسَ فَوْقَكَ شَيْءٌ، وَأَنْتَ الْبَاطِنُ فَلَيْسَ دُونَكَ شَيْءٌ، اقْضِ عَنَّا الدَّيْنَ، وَأَغْنِنَا مِنَ الْفَقْرِ",
+      "recommendedCount": 1,
+      "hadithId": 6335
+    },
+    {
+      "id": 202,
+      "categoryId": "uyku_uyanma",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا",
+      "recommendedCount": 1
+    },
+    {
+      "id": 203,
+      "categoryId": "uyku_uyanma",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ أَسْلَمْتُ نَفْسِي إِلَيْكَ، وَفَوَّضْتُ أَمْرِي إِلَيْكَ، وَوَجَّهْتُ وَجْهِي إِلَيْكَ، وَأَلْجَأْتُ ظَهْرِي إِلَيْكَ، رَغْبَةً وَرَهْبَةً إِلَيْكَ، لَا مَلْجَأَ وَلَا مَنْجَا مِنْكَ إِلَّا إِلَيْكَ، آمَنْتُ بِكِتَابِكَ الَّذِي أَنْزَلْتَ، وَبِنَبِيِّكَ الَّذِي أَرْسَلْتَ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 204,
+      "categoryId": "uyku_uyanma",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَحْيَانَا بَعْدَ مَا أَمَاتَنَا وَإِلَيْهِ النُّشُورُ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 205,
+      "categoryId": "abdest_ev_mescid",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "إِذَا دَخَلَ الرَّجُلُ بَيْتَهُ، فَذَكَرَ اللهَ عِنْدَ دُخُولِهِ وَعِنْدَ طَعَامِهِ، قَالَ الشَّيْطَانُ: لَا مَبِيتَ لَكُمْ، وَلَا عَشَاءَ، وَإِذَا دَخَلَ، فَلَمْ يَذْكُرِ اللهَ عِنْدَ دُخُولِهِ، قَالَ الشَّيْطَانُ: أَدْرَكْتُمُ الْمَبِيتَ، وَإِذَا لَمْ يَذْكُرِ اللهَ عِنْدَ طَعَامِهِ، قَالَ: أَدْرَكْتُمُ الْمَبِيتَ وَالْعَشَاءَ",
+      "recommendedCount": 1,
+      "hadithId": 3037
+    },
+    {
+      "id": 206,
+      "categoryId": "abdest_ev_mescid",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الخُبُثِ وَالخَبَائِثِ",
+      "recommendedCount": 1,
+      "hadithId": 3150
+    },
+    {
+      "id": 207,
+      "categoryId": "abdest_ev_mescid",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "بِسْمِ اللَّهِ تَوَكَّلْتُ عَلَى اللَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+      "recommendedCount": 1,
+      "hadithId": 3504
+    },
+    {
+      "id": 208,
+      "categoryId": "abdest_ev_mescid",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "أعوذ بالله العظيم، وبوجهه الكريم، وسلطانه القديم، من الشيطان الرَّجِيم",
+      "recommendedCount": 1,
+      "hadithId": 8294
+    },
+    {
+      "id": 209,
+      "categoryId": "abdest_ev_mescid",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "بِسْمِ اللَّهِ (Abdeste başlarken)",
+      "recommendedCount": 1,
+      "hadithId": 8384
+    },
+    {
+      "id": 210,
+      "categoryId": "abdest_ev_mescid",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "غُفْرَانَكَ",
+      "recommendedCount": 1,
+      "hadithId": 10046
+    },
+    {
+      "id": 211,
+      "categoryId": "abdest_ev_mescid",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "أَعُوذُ بِاللَّهِ مِنَ الْخُبُثِ وَالْخَبَائِثِ",
+      "recommendedCount": 1,
+      "hadithId": 10571
+    },
+    {
+      "id": 212,
+      "categoryId": "abdest_ev_mescid",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ (Girerken) — اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ فَضْلِكَ (Çıkarken)",
+      "recommendedCount": 1,
+      "hadithId": 65092
+    },
+    {
+      "id": 213,
+      "categoryId": "abdest_ev_mescid",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "الصَّلَاةُ وَالسَّلَامُ عَلَى النَّبِيِّ + اللَّهُمَّ افْتَحْ لِي أَبْوَابَ رَحْمَتِكَ (Girerken) — اللَّهُمَّ اعْصِمْنِي (أَجِرْنِي) مِنَ الشَّيْطَانِ الرَّجِيمِ (Çıkarken)",
+      "recommendedCount": 1,
+      "hadithId": 65418
+    },
+    {
+      "id": 214,
+      "categoryId": "abdest_ev_mescid",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، اللَّهُمَّ اجْعَلْنِي مِنَ التَّوَّابِينَ، وَاجْعَلْنِي مِنَ الْمُتَطَهِّرِينَ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 215,
+      "categoryId": "abdest_ev_mescid",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ أَنْ أَضِلَّ أَوْ أُضَلَّ، أَوْ أَزِلَّ أَوْ أُزَلَّ، أَوْ أَظْلِمَ أَوْ أُظْلَمَ، أَوْ أَجْهَلَ أَوْ يُجْهَلَ عَلَيَّ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 216,
+      "categoryId": "abdest_ev_mescid",
+      "sourceType": "hisn",
+      "kind": "zikir",
+      "arabic": "بِسْمِ اللهِ وَلَجْنَا، وَبِسْمِ اللهِ خَرَجْنَا، وَعَلَى رَبِّنَا تَوَكَّلْنَا",
+      "recommendedCount": 1
+    },
+    {
+      "id": 217,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ، رَبَّنَا وَلَكَ الْحَمْدُ",
+      "recommendedCount": 1,
+      "hadithId": 3095
+    },
+    {
+      "id": 218,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "التَّحِيَّاتُ لِلَّهِ، وَالصَّلَوَاتُ وَالطَّيِّبَاتُ، السَّلَامُ عَلَيْكَ أَيُّهَا النَّبِيُّ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ، السَّلَامُ عَلَيْنَا وَعَلَى عِبَادِ اللَّهِ الصَّالِحِينَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+      "recommendedCount": 1,
+      "hadithId": 3096
+    },
+    {
+      "id": 219,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، وَمِنْ عَذَابِ النَّارِ، وَمِنْ فِتْنَةِ الْمَحْيَا وَالْمَمَاتِ، وَمِنْ شَرِّ الْمَسِيحِ الدَّجَّالِ",
+      "recommendedCount": 1,
+      "hadithId": 3103
+    },
+    {
+      "id": 220,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ بَاعِدْ بَيْنِي وَبَيْنَ خَطَايَايَ كَمَا بَاعَدْتَ بَيْنَ الْمَشْرِقِ وَالْمَغْرِبِ، اللَّهُمَّ نَقِّنِي مِنَ الْخَطَايَا كَمَا يُنَقَّى الثَّوْبُ الْأَبْيَضُ مِنَ الدَّنَسِ، اللَّهُمَّ اغْسِلْ خَطَايَايَ بِالْمَاءِ وَالثَّلْجِ وَالْبَرَدِ",
+      "recommendedCount": 1,
+      "hadithId": 3104
+    },
+    {
+      "id": 221,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ — رَبَّنَا وَلَكَ الْحَمْدُ — اللَّهُ أَكْبَرُ",
+      "recommendedCount": 1,
+      "hadithId": 3105
+    },
+    {
+      "id": 222,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+      "recommendedCount": 1,
+      "hadithId": 3327
+    },
+    {
+      "id": 223,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ أَعِنِّي عَلَى ذِكْرِكَ، وَشُكْرِكَ، وَحُسْنِ عِبَادَتِكَ",
+      "recommendedCount": 1,
+      "hadithId": 3518
+    },
+    {
+      "id": 224,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهُمَّ أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ، وَأَعُوذُ بِكَ مِنْكَ لَا أُحْصِي ثَنَاءً عَلَيْكَ أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ",
+      "recommendedCount": 1,
+      "hadithId": 3566
+    },
+    {
+      "id": 225,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ رَبِّيَ الْعَظِيمِ — سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ، رَبَّنَا لَكَ الْحَمْدُ — سُبْحَانَ رَبِّيَ الْأَعْلَى",
+      "recommendedCount": 1,
+      "hadithId": 3727
+    },
+    {
+      "id": 226,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "both",
+      "arabic": "سُبْحَانَكَ رَبَّنَا وَبِحَمْدِكَ، اللَّهُمَّ اغْفِرْ لِي",
+      "recommendedCount": 1,
+      "hadithId": 5212
+    },
+    {
+      "id": 227,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ (İhlâs Suresi)",
+      "recommendedCount": 1,
+      "hadithId": 5213
+    },
+    {
+      "id": 228,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُ أَكْبَرُ — الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+      "recommendedCount": 1,
+      "hadithId": 5216
+    },
+    {
+      "id": 229,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا صَلَّيْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ، اللَّهُمَّ بَارِكْ عَلَى مُحَمَّدٍ وَعَلَى آلِ مُحَمَّدٍ، كَمَا بَارَكْتَ عَلَى إِبْرَاهِيمَ وَعَلَى آلِ إِبْرَاهِيمَ، إِنَّكَ حَمِيدٌ مَجِيدٌ",
+      "recommendedCount": 1,
+      "hadithId": 5377
+    },
+    {
+      "id": 230,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهُمَّ اغْفِرْ لِي ذَنْبِي كُلَّهُ دِقَّهُ، وَجِلَّهُ، وَأَوَّلَهُ وَآخِرَهُ وَعَلَانِيَتَهُ وَسِرَّهُ",
+      "recommendedCount": 1,
+      "hadithId": 5470
+    },
+    {
+      "id": 231,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهم اغفر لي ما قَدَّمتُ وما أخَّرْتُ، وما أسررتُ وما أعلنتُ، وما أسْرَفتُ، وما أنت أعلم به مني، أنت المُقَدِّم، وأنت المؤخر، لا إله إلا أنت",
+      "recommendedCount": 1,
+      "hadithId": 5471
+    },
+    {
+      "id": 232,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "سبُّوحٌ قُدُّوسٌ رَبُّ المَلاَئِكَةِ وَالرُّوحِ",
+      "recommendedCount": 1,
+      "hadithId": 6015
+    },
+    {
+      "id": 233,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ — رَبَّنَا لَكَ الْحَمْدُ",
+      "recommendedCount": 1,
+      "hadithId": 6029
+    },
+    {
+      "id": 234,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+      "recommendedCount": 1,
+      "hadithId": 6097
+    },
+    {
+      "id": 235,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ، لَا إِلَهَ إِلَّا اللَّهُ، وَلَا نَعْبُدُ إِلَّا إِيَّاهُ، لَهُ النِّعْمَةُ وَلَهُ الْفَضْلُ وَلَهُ الثَّنَاءُ الْحَسَنُ، لَا إِلَهَ إِلَّا اللَّهُ مُخْلِصِينَ لَهُ الدِّينَ وَلَوْ كَرِهَ الْكَافِرُونَ",
+      "recommendedCount": 1,
+      "hadithId": 6203
+    },
+    {
+      "id": 236,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ اللَّهِ (33×) — الْحَمْدُ لِلَّهِ (33×) — اللَّهُ أَكْبَرُ (34×)",
+      "recommendedCount": 34,
+      "hadithId": 6259
+    },
+    {
+      "id": 237,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "both",
+      "arabic": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، رَضِيتُ بِاللَّهِ رَبًّا، وَبِمُحَمَّدٍ رَسُولًا، وَبِالْإِسْلَامِ دِينًا",
+      "recommendedCount": 1,
+      "hadithId": 6272
+    },
+    {
+      "id": 238,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "وَجَّهْتُ وَجْهِيَ لِلَّذِي فَطَرَ السَّمَاوَاتِ وَالْأَرْضَ حَنِيفًا وَمَا أَنَا مِنَ الْمُشْرِكِينَ... اللَّهُمَّ لَكَ رَكَعْتُ... اللَّهُمَّ رَبَّنَا لَكَ الْحَمْدُ مِلْءَ السَّمَاوَاتِ... اللَّهُمَّ لَكَ سَجَدْتُ... اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ وَمَا أَسْرَفْتُ وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، أَنْتَ الْمُقَدِّمُ وَأَنْتَ الْمُؤَخِّرُ لَا إِلَهَ إِلَّا أَنْتَ",
+      "recommendedCount": 1,
+      "hadithId": 8280
+    },
+    {
+      "id": 239,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ ذِي الْجَبَرُوتِ وَالْمَلَكُوتِ وَالْكِبْرِيَاءِ وَالْعَظَمَةِ",
+      "recommendedCount": 1,
+      "hadithId": 8281
+    },
+    {
+      "id": 240,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهم ربَّنا لك الحمدُ، أنت قَيِّمُ السموات والأرض، ولك الحمدُ أنت ربُّ السموات والأرض ومَن فيهنَّ، ولك الحمدُ أنت نورُ السموات والأرض ومن فيهنَّ، أنت الحقُّ، وقولُك الحقُّ، ووعدُك الحقُّ، ولقاؤك الحقُّ، والجنةُ حقٌّ، والنارُ حقٌّ، والساعةُ حقٌّ، اللهم لك أسلمتُ، وبك آمنتُ، وعليك توكَّلتُ، وإليك خاصمتُ، وبك حاكمتُ، فاغفر لي ما قدَّمتُ وما أخَّرتُ، وأسررتُ وأعلنتُ، وما أنت أعلم به مني، لا إلهَ إلا أنت",
+      "recommendedCount": 1,
+      "hadithId": 8285
+    },
+    {
+      "id": 241,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ أَنْجِ عَيَّاشَ بْنَ أَبِي رَبِيعَةَ، اللَّهُمَّ أَنْجِ سَلَمَةَ بْنَ هِشَامٍ، اللَّهُمَّ أَنْجِ الْوَلِيدَ بْنَ الْوَلِيدِ، اللَّهُمَّ أَنْجِ الْمُسْتَضْعَفِينَ مِنَ الْمُؤْمِنِينَ...",
+      "recommendedCount": 1,
+      "hadithId": 8297
+    },
+    {
+      "id": 242,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهمَّ ربَّ جِبرائيل، ومِيكائيل، وإسرافيل، فاطرَ السماوات والأرض، عالمَ الغيب والشهادة، أنت تحكم بين عبادك فيما كانوا فيه يختلفون، اهدني لما اختُلِف فيه من الحق بإذنك، إنَّك تهدي مَن تشاء إلى صراطٍ مستقيمٍ",
+      "recommendedCount": 1,
+      "hadithId": 8311
+    },
+    {
+      "id": 243,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ رَبَّ هَذِهِ الدَّعْوَةِ التَّامَّةِ، وَالصَّلَاةِ الْقَائِمَةِ، آتِ مُحَمَّدًا الْوَسِيلَةَ وَالْفَضِيلَةَ، وَابْعَثْهُ مَقَامًا مَحْمُودًا الَّذِي وَعَدْتَهُ",
+      "recommendedCount": 1,
+      "hadithId": 10635
+    },
+    {
+      "id": 244,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "التَّسْبِيحُ وَالتَّكْبِيرُ وَقِرَاءَةُ الْقُرْآنِ",
+      "recommendedCount": 1,
+      "hadithId": 10650
+    },
+    {
+      "id": 245,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُ أَكْبَرُ — الْحَمْدُ لِلَّهِ — لَا إِلَهَ إِلَّا اللَّهُ",
+      "recommendedCount": 1,
+      "hadithId": 10901
+    },
+    {
+      "id": 246,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "اللَّهُ أَكْبَرُ — سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+      "recommendedCount": 1,
+      "hadithId": 10902
+    },
+    {
+      "id": 247,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "both",
+      "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ وَتَبَارَكَ اسْمُكَ، وَتَعَالَى جَدُّكَ، وَلَا إِلَهَ غَيْرُكَ — لَا إِلَهَ إِلَّا اللَّهُ (3×) — اللَّهُ أَكْبَرُ كَبِيرًا (3×) — أَعُوذُ بِاللَّهِ السَّمِيعِ الْعَلِيمِ مِنَ الشَّيْطَانِ الرَّجِيمِ مِنْ هَمْزِهِ وَنَفْخِهِ وَنَفْثِهِ",
+      "recommendedCount": 3,
+      "hadithId": 10905
+    },
+    {
+      "id": 248,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُ أَكْبَرُ — الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ — التَّحِيَّةُ — السَّلَامُ عَلَيْكُمْ",
+      "recommendedCount": 1,
+      "hadithId": 10906
+    },
+    {
+      "id": 249,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "اللَّهُ أَكْبَرُ — سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ",
+      "recommendedCount": 1,
+      "hadithId": 10908
+    },
+    {
+      "id": 250,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ (بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ gizli)",
+      "recommendedCount": 1,
+      "hadithId": 10911
+    },
+    {
+      "id": 251,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+      "recommendedCount": 1,
+      "hadithId": 10913
+    },
+    {
+      "id": 252,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "both",
+      "arabic": "سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَلِيِّ الْعَظِيمِ — اللَّهُمَّ ارْحَمْنِي وَارْزُقْنِي وَعَافِنِي وَاهْدِنِي",
+      "recommendedCount": 1,
+      "hadithId": 10915
+    },
+    {
+      "id": 253,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ رَبَّنَا لَكَ الْحَمْدُ، مِلْءَ السَّمَاوَاتِ وَمِلْءَ الْأَرْضِ، وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ، أَهْلَ الثَّنَاءِ وَالْمَجْدِ، لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+      "recommendedCount": 1,
+      "hadithId": 10924
+    },
+    {
+      "id": 254,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهمَّ اغْفِرْ لي، وارْحَمْنِي، وعافِني، واهْدِني، وارزقْنِي",
+      "recommendedCount": 1,
+      "hadithId": 10930
+    },
+    {
+      "id": 255,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "فما رأيته وجد على أحد ما وجد عليهم",
+      "recommendedCount": 1,
+      "hadithId": 10932
+    },
+    {
+      "id": 256,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "التحيَّات المباركات، الصَّلَوَاتُ الطَّيِّبَاتُ لله، السلام عليك أيها النبي ورحمة الله وَبَرَكَاتُهُ، السلام علينا وعلى عباد الله الصالحين، أشهد أَنْ لَا إِلَهَ إِلَّا اللهُ، وأشهد أنَّ محمَّدا رسول الله",
+      "recommendedCount": 1,
+      "hadithId": 10943
+    },
+    {
+      "id": 257,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "both",
+      "arabic": "أَسْتَغْفِرُ اللَّهَ (3×) — اللَّهُمَّ أَنْتَ السَّلَامُ، وَمِنْكَ السَّلَامُ، تَبَارَكْتَ ذَا الْجَلَالِ وَالْإِكْرَامِ",
+      "recommendedCount": 3,
+      "hadithId": 10947
+    },
+    {
+      "id": 258,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ اللَّهِ (33×) — الْحَمْدُ لِلَّهِ (33×) — اللَّهُ أَكْبَرُ (33×) — لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "recommendedCount": 100,
+      "hadithId": 10948
+    },
+    {
+      "id": 259,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "آيَةُ الْكُرْسِيِّ (Bakara 255)",
+      "recommendedCount": 1,
+      "hadithId": 10950
+    },
+    {
+      "id": 260,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ — رَبَّنَا وَلَكَ الْحَمْدُ",
+      "recommendedCount": 1,
+      "hadithId": 11290
+    },
+    {
+      "id": 261,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُ أَكْبَرُ اللَّهُ أَكْبَرُ / أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ / أَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ / لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ / لَا إِلَهَ إِلَّا اللَّهُ",
+      "recommendedCount": 1,
+      "hadithId": 65086
+    },
+    {
+      "id": 262,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "مِثْلُ مَا يَقُولُ الْمُؤَذِّنُ + الصَّلَاةُ عَلَى النَّبِيِّ + سُؤَالُ الْوَسِيلَةِ",
+      "recommendedCount": 1,
+      "hadithId": 65087
+    },
+    {
+      "id": 263,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ — اللَّهُمَّ رَبَّنَا وَلَكَ الْحَمْدُ — التَّحِيَّاتُ الطَّيِّبَاتُ الصَّلَوَاتُ لِلَّهِ...",
+      "recommendedCount": 1,
+      "hadithId": 65097
+    },
+    {
+      "id": 264,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "اللَّهُ أَكْبَرُ — سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ، رَبَّنَا وَلَكَ الْحَمْدُ",
+      "recommendedCount": 1,
+      "hadithId": 65098
+    },
+    {
+      "id": 265,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "سُورَةُ الْفَاتِحَةِ (الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ...)",
+      "recommendedCount": 1,
+      "hadithId": 65099
+    },
+    {
+      "id": 266,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سَمِعَ اللَّهُ لِمَنْ حَمِدَهُ، اللَّهُمَّ رَبَّنَا لَكَ الْحَمْدُ، مِلْءَ السَّمَاوَاتِ وَمِلْءَ الْأَرْضِ، وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ",
+      "recommendedCount": 1,
+      "hadithId": 65101
+    },
+    {
+      "id": 267,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، اللَّهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ، وَلَا مُعْطِيَ لِمَا مَنَعْتَ، وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+      "recommendedCount": 1,
+      "hadithId": 65102
+    },
+    {
+      "id": 268,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "رَبِّ اغْفِرْ لِي، رَبِّ اغْفِرْ لِي",
+      "recommendedCount": 1,
+      "hadithId": 65104
+    },
+    {
+      "id": 269,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "اَللَّهُمَّ إِنَّا نَسْتَعِينُكَ وَنَسْتَغْفِرُكَ وَنَسْتَهْدِيكَ، وَنُؤْمِنُ بِكَ وَنَتُوبُ إِلَيْكَ، وَنَتَوَكَّلُ عَلَيْكَ، وَنُثْنِي عَلَيْكَ الْخَيْرَ كُلَّهُ، نَشْكُرُكَ وَلَا نَكْفُرُكَ، وَنَخْلَعُ وَنَتْرُكُ مَنْ يَفْجُرُكَ ۝ اَللَّهُمَّ إِيَّاكَ نَعْبُدُ، وَلَكَ نُصَلِّي وَنَسْجُدُ، وَإِلَيْكَ نَسْعَى وَنَحْفِدُ، نَرْجُو رَحْمَتَكَ وَنَخْشَى عَذَابَكَ، إِنَّ عَذَابَكَ بِالْكُفَّارِ مُلْحِقٌ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 270,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، إِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، وَلَا يَعِزُّ مَنْ عَادَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 271,
+      "categoryId": "ezan_namaz",
+      "sourceType": "hisn",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ الْمَلِكِ الْقُدُّوسِ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 272,
+      "categoryId": "gunluk_hayat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "الْحَمْدُ لِلَّهِ — يَرْحَمُكَ اللَّهُ — يَهْدِيكُمُ اللَّهُ وَيُصْلِحُ بَالَكُمْ",
+      "recommendedCount": 1,
+      "hadithId": 3433
+    },
+    {
+      "id": 273,
+      "categoryId": "gunluk_hayat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "الحَمْدُ للهِ حَمْدًا كَثِيرًا طَيِّبًا مُبَارَكًا فِيهِ، غَيْرَ مَكْفِيٍّ، وَلَا مُوَدَّعٍ، وَلَا مُسْتَغْنًى عَنْهُ رَبَّنَا",
+      "recommendedCount": 1,
+      "hadithId": 4828
+    },
+    {
+      "id": 274,
+      "categoryId": "gunluk_hayat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي أَطْعَمَنِي هَذَا وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+      "recommendedCount": 1,
+      "hadithId": 5431
+    },
+    {
+      "id": 275,
+      "categoryId": "gunluk_hayat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "أفْطَرَ عِنْدَكُمُ الصَّائِمُونَ؛ وَأكَلَ طَعَامَكُمُ الأَبرَارُ، وَصَلَّتْ عَلَيْكُمُ المَلاَئِكَةُ",
+      "recommendedCount": 1,
+      "hadithId": 10110
+    },
+    {
+      "id": 276,
+      "categoryId": "gunluk_hayat",
+      "sourceType": "hisn",
+      "kind": "zikir",
+      "arabic": "بِسْمِ اللَّهِ — (Unutulursa:) بِسْمِ اللَّهِ فِي أَوَّلِهِ وَآخِرِهِ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 277,
+      "categoryId": "gunluk_hayat",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "ذَهَبَ الظَّمَأُ، وَابْتَلَّتِ الْعُرُوقُ، وَثَبَتَ الْأَجْرُ إِنْ شَاءَ اللَّهُ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 278,
+      "categoryId": "gunluk_hayat",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي كَسَانِي هَذَا (الثَّوْبَ) وَرَزَقَنِيهِ مِنْ غَيْرِ حَوْلٍ مِنِّي وَلَا قُوَّةٍ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 279,
+      "categoryId": "gunluk_hayat",
+      "sourceType": "hisn",
+      "kind": "both",
+      "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ، أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا أَنْتَ، أَسْتَغْفِرُكَ وَأَتُوبُ إِلَيْكَ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 280,
+      "categoryId": "gunluk_hayat",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "بَارَكَ اللَّهُ لَكَ وَبَارَكَ عَلَيْكَ وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 281,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "أَسْتَودِعُ الله دِينَكُم، وَأَمَانَتَكُم، وخَوَاتِيمَ أَعْمَالِكُم",
+      "recommendedCount": 1,
+      "hadithId": 3058
+    },
+    {
+      "id": 282,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "عن أبي موسى الأشعري رضي الله عنه قال: خَسَفَت الشمس على زمان رسول الله صلى الله عليه وسلم . فقام فَزِعًا، ويخشى أن تكون الساعة، حتى أتى المسجد، فقام، فصلى بأطول قيام وسجود، ما رأيته يفعله في صلاته قطُّ، ثم قال: إن هذه الآيات التي يُرْسِلُهَا الله عز وجل : لا تكون لموت أحد ولا لحياته، ولكن الله يُرْسِلُهَا يُخَوِّفُ بها عباده، فإذا رأيتم منها شيئا فَافْزَعُوا إلى ذكر الله و دُعَائِهِ وَاسْتِغْفَارِهِ.",
+      "recommendedCount": 1,
+      "hadithId": 3102
+    },
+    {
+      "id": 283,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ أَغِثْنَا (3 kez) — اللَّهُمَّ حَوَالَيْنَا وَلَا عَلَيْنَا، اللَّهُمَّ عَلَى الْآكَامِ وَالظِّرَابِ، وَبُطُونِ الْأَوْدِيَةِ، وَمَنَابِتِ الشَّجَرِ",
+      "recommendedCount": 3,
+      "hadithId": 3174
+    },
+    {
+      "id": 284,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "زَوَّدَكَ اللَّهُ التَّقْوَى، وَغَفَرَ ذَنْبَكَ، وَيَسَّرَ لَكَ الْخَيْرَ حَيْثُمَا كُنْتَ",
+      "recommendedCount": 1,
+      "hadithId": 3492
+    },
+    {
+      "id": 285,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "لَبَّيْكَ اللهُمَّ، لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ لَا شَرِيكَ لَكَ",
+      "recommendedCount": 1,
+      "hadithId": 4535
+    },
+    {
+      "id": 286,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "both",
+      "arabic": "بِسْمِ اللَّهِ — الْحَمْدُ لِلَّهِ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ — الْحَمْدُ لِلَّهِ (3×) — اللَّهُ أَكْبَرُ (3×) — سُبْحَانَكَ إِنِّي ظَلَمْتُ نَفْسِي فَاغْفِرْ لِي إِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+      "recommendedCount": 3,
+      "hadithId": 5271
+    },
+    {
+      "id": 287,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "إلى الْمُصَلَّى",
+      "recommendedCount": 1,
+      "hadithId": 5274
+    },
+    {
+      "id": 288,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "أَعُوذُ بِكَلِمَاتِ اللَّهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+      "recommendedCount": 1,
+      "hadithId": 5932
+    },
+    {
+      "id": 289,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ الْمُنْقَلَبِ، وَالْحَوْرِ بَعْدَ الْكَوْنِ، وَدَعْوَةِ الْمَظْلُومِ، وَسُوءِ الْمَنْظَرِ فِي الْأَهْلِ وَالْمَالِ",
+      "recommendedCount": 1,
+      "hadithId": 5937
+    },
+    {
+      "id": 290,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنَّا نَسْأَلُكَ مِنْ خَيْرِ هَذِهِ الرِّيحِ وَخَيْرِ مَا فِيهَا وَخَيْرِ مَا أُمِرَتْ بِهِ، وَنَعُوذُ بِكَ مِنْ شَرِّ هَذِهِ الرِّيحِ وَشَرِّ مَا فِيهَا وَشَرِّ مَا أُمِرَتْ بِهِ",
+      "recommendedCount": 1,
+      "hadithId": 5976
+    },
+    {
+      "id": 291,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "both",
+      "arabic": "اللَّهُ أَكْبَرُ (3×) — سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ، اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى، وَمِنَ الْعَمَلِ مَا تَرْضَى، اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ، اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ، وَالْخَلِيفَةُ فِي الْأَهْلِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ، وَكَآبَةِ الْمَنْظَرِ، وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالْأَهْلِ وَالْوَلَدِ (Dönüşte ek: آيِبُونَ تَائِبُونَ عَابِدُونَ لِرَبِّنَا حَامِدُونَ)",
+      "recommendedCount": 3,
+      "hadithId": 6003
+    },
+    {
+      "id": 292,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُ أَكْبَرُ (Her yüksekliğe çıkarken) — اللَّهُمَّ اطْوِ لَهُ الْبُعْدَ، وَهَوِّنْ عَلَيْهِ السَّفَرَ",
+      "recommendedCount": 1,
+      "hadithId": 6102
+    },
+    {
+      "id": 293,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللّهمَّ أهِلَّهُ عليْنا بالأمْن والإيمان، وَالسَّلامَةِ وَالإسلامِ، ربِّي وربُّكَ اللهُ، هِلالُ رُشْدٍ وخيرٍ",
+      "recommendedCount": 1,
+      "hadithId": 6177
+    },
+    {
+      "id": 294,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "اللَّهُ أَكْبَرُ (Yokuş çıkarken) — سُبْحَانَ اللَّهِ (İnerken)",
+      "recommendedCount": 1,
+      "hadithId": 6206
+    },
+    {
+      "id": 295,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ ارْحَمِ الْمُحَلِّقِينَ (3×) — وَالْمُقَصِّرِينَ",
+      "recommendedCount": 3,
+      "hadithId": 7185
+    },
+    {
+      "id": 296,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ خَيْرَهَا وَخَيْرَ مَا فِيهَا وَخَيْرَ مَا أُرْسِلَتْ بِهِ، وَأَعُوذُ بِكَ مِنْ شَرِّهَا وَشَرِّ مَا فِيهَا وَشَرِّ مَا أُرْسِلَتْ بِهِ",
+      "recommendedCount": 1,
+      "hadithId": 8956
+    },
+    {
+      "id": 297,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنَّا نَسْأَلُكَ خَيْرَهَا وَنَعُوذُ بِكَ مِنْ شَرِّهَا",
+      "recommendedCount": 1,
+      "hadithId": 8957
+    },
+    {
+      "id": 298,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لَا شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ لَا شَرِيكَ لَكَ — لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ، لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ، أَنْجَزَ وَعْدَهُ، وَنَصَرَ عَبْدَهُ، وَهَزَمَ الْأَحْزَابَ وَحْدَهُ — اللَّهُمَّ اشْهَدْ",
+      "recommendedCount": 1,
+      "hadithId": 10622
+    },
+    {
+      "id": 299,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ حَجَّةً لَا رِيَاءَ فِيهَا وَلَا سُمْعَةَ",
+      "recommendedCount": 1,
+      "hadithId": 10969
+    },
+    {
+      "id": 300,
+      "categoryId": "yolculuk_hac_tabiat",
+      "sourceType": "hisn",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ الَّذِي يُسَبِّحُ الرَّعْدُ بِحَمْدِهِ، وَالْمَلَائِكَةُ مِنْ خِيفَتِهِ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 301,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ مُنْزِلَ الْكِتَابِ، وَمُجْرِيَ السَّحَابِ، وَهَازِمَ الْأَحْزَابِ: اهْزِمْهُمْ، وَانْصُرْنَا عَلَيْهِمْ",
+      "recommendedCount": 1,
+      "hadithId": 2953
+    },
+    {
+      "id": 302,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَسْتَخِيرُكَ بِعِلْمِكَ وَأَسْتَقْدِرُكَ بِقُدْرَتِكَ، وَأَسْأَلُكَ مِنْ فَضْلِكَ الْعَظِيمِ، فَإِنَّكَ تَقْدِرُ وَلَا أَقْدِرُ، وَتَعْلَمُ وَلَا أَعْلَمُ، وَأَنْتَ عَلَّامُ الْغُيُوبِ، اللَّهُمَّ إِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ خَيْرٌ لِي فِي دِينِي، وَمَعَاشِي، وَعَاقِبَةِ أَمْرِي (عَاجِلِ أَمْرِي وَآجِلِهِ) فَاقْدُرْهُ لِي وَيَسِّرْهُ لِي ثُمَّ بَارِكْ لِي فِيهِ، وَإِنْ كُنْتَ تَعْلَمُ أَنَّ هَذَا الْأَمْرَ شَرٌّ لِي فِي دِينِي وَمَعَاشِي وَعَاقِبَةِ أَمْرِي (فِي عَاجِلِ أَمْرِي وَآجِلِهِ) فَاصْرِفْهُ عَنِّي وَاصْرِفْنِي عَنْهُ، وَاقْدُرْ لِيَ الْخَيْرَ حَيْثُ كَانَ، ثُمَّ أَرْضِنِي",
+      "recommendedCount": 1,
+      "hadithId": 3293
+    },
+    {
+      "id": 303,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ لَا خَيْرَ إِلَّا خَيْرُكَ، وَلَا طَيْرَ إِلَّا طَيْرُكَ، وَلَا إِلَهَ غَيْرُكَ",
+      "recommendedCount": 1,
+      "hadithId": 3416
+    },
+    {
+      "id": 304,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+      "recommendedCount": 1,
+      "hadithId": 3578
+    },
+    {
+      "id": 305,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهم أنت عَضُدِي ونَصِيرِي، بِكَ أَحُول، وبِكَ أَصُول، وبك أقاتل",
+      "recommendedCount": 1,
+      "hadithId": 5024
+    },
+    {
+      "id": 306,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "لَا إِلَهَ إِلَّا اللهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللهُ رَبُّ الْعَرْشِ الْعَظِيمِ، لَا إِلَهَ إِلَّا اللهُ رَبُّ السَّمَاوَاتِ وَرَبُّ الْأَرْضِ وَرَبُّ الْعَرْشِ الْكَرِيمِ",
+      "recommendedCount": 1,
+      "hadithId": 5141
+    },
+    {
+      "id": 307,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إنَّا نَجْعَلُكَ في نُحُورِهِمْ، وَنَعُوذُ بِكَ مِنْ شُرُورِهِمْ",
+      "recommendedCount": 1,
+      "hadithId": 5473
+    },
+    {
+      "id": 308,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ زَوَالِ نِعْمَتِكَ، وَتَحَوُّلِ عَافِيَتِكَ، وَفُجَاءَةِ نِقْمَتِكَ، وَجَمِيعِ سَخَطِكَ",
+      "recommendedCount": 1,
+      "hadithId": 5488
+    },
+    {
+      "id": 309,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ غَلَبَةِ الدَّيْنِ، وَغَلَبَةِ الْعَدُوِّ، وَشَمَاتَةِ الْأَعْدَاءِ",
+      "recommendedCount": 1,
+      "hadithId": 5489
+    },
+    {
+      "id": 310,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْعَجْزِ وَالْكَسَلِ وَالْجُبْنِ وَالْبُخْلِ وَالْهَرَمِ وَعَذَابِ الْقَبْرِ، اللهُمَّ آتِ نَفْسِي تَقْوَاهَا، وَزَكِّهَا أَنْتَ خَيْرُ مَنْ زَكَّاهَا، أَنْتَ وَلِيُّهَا وَمَوْلَاهَا، اللهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لَا يَنْفَعُ، وَمِنْ قَلْبٍ لَا يَخْشَعُ، وَمِنْ نَفْسٍ لَا تَشْبَعُ، وَمِنْ دَعْوَةٍ لَا يُسْتَجَابُ لَهَا",
+      "recommendedCount": 1,
+      "hadithId": 5878
+    },
+    {
+      "id": 311,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهم إني أعوذ بك من الجوع، فإنه بِئْسَ الضَّجِيعُ،وأعوذُ بِكَ منَ الخِيَانَةِ، فَإنَّهَا بِئْسَتِ البِطَانَةُ",
+      "recommendedCount": 1,
+      "hadithId": 5883
+    },
+    {
+      "id": 312,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "قُلْ: اللَّهُمَّ اكْفِنِي بِحَلاَلِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ",
+      "recommendedCount": 1,
+      "hadithId": 5884
+    },
+    {
+      "id": 313,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "وَضَلَعِ الدَّيْنِ، وَغَلَبَةِ الرِّجَالِ",
+      "recommendedCount": 1,
+      "hadithId": 5914
+    },
+    {
+      "id": 314,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ جَهْدِ الْبَلَاءِ، وَدَرَكِ الشَّقَاءِ، وَسُوءِ الْقَضَاءِ، وَشَمَاتَةِ الْأَعْدَاءِ",
+      "recommendedCount": 1,
+      "hadithId": 6040
+    },
+    {
+      "id": 315,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهم إني أعوذ بك من البَرَصِ، والجُنُونِ، والجُذَامِ، وَسَيِّئِ الأسْقَامِ",
+      "recommendedCount": 1,
+      "hadithId": 6047
+    },
+    {
+      "id": 316,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهم إني أعوذ بك من فتنة النار، وعذاب النار، ومن شر الغنى والفقر",
+      "recommendedCount": 1,
+      "hadithId": 6072
+    },
+    {
+      "id": 317,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "عن شكل بن حميد رضي الله عنه قال: قلت: يا رسول الله، عَلِّمْنِي دعاء، قال: (قل: اللهم إني أعوذ بك من شر سمعي، ومن شر بصري، ومن شر لساني، ومن شر قلبي، ومن شر مَنِيِّي).",
+      "recommendedCount": 1,
+      "hadithId": 6163
+    },
+    {
+      "id": 318,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ أَنْجِزْ لِي مَا وَعَدْتَنِي، اللَّهُمَّ آتِ مَا وَعَدْتَنِي، اللَّهُمَّ إِنْ تَهْلِكْ هَذِهِ الْعِصَابَةُ مِنْ أَهْلِ الْإِسْلَامِ لَا تُعْبَدْ فِي الْأَرْضِ",
+      "recommendedCount": 1,
+      "hadithId": 10555
+    },
+    {
+      "id": 319,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُ أَكْبَرُ، اللَّهُ أَكْبَرُ، الْحَمْدُ لِلَّهِ الَّذِي رَدَّ كَيْدَهُ إِلَى الْوَسْوَسَةِ",
+      "recommendedCount": 1,
+      "hadithId": 65012
+    },
+    {
+      "id": 320,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "أَعُوذُ بِاللَّهِ — آمَنْتُ بِاللَّهِ وَرُسُلِهِ",
+      "recommendedCount": 1,
+      "hadithId": 65013
+    },
+    {
+      "id": 321,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "أَعُوذُ بِاللَّهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+      "recommendedCount": 3,
+      "hadithId": 65105
+    },
+    {
+      "id": 322,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ، وَالْعَجْزِ وَالْكَسَلِ، وَالْبُخْلِ وَالْجُبْنِ، وَضَلَعِ الدَّيْنِ وَغَلَبَةِ الرِّجَالِ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 323,
+      "categoryId": "sikinti_borc_korunma",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنَّكَ عَفُوٌّ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+      "recommendedCount": 1
+    },
+    {
+      "id": 324,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهُمَّ لَا تَجْعَلْ قَبْرِي وَثَنًا، لَعَنَ اللهُ قَوْمًا اتَّخَذُوا قُبُورَ أَنْبِيَائِهِمْ مَسَاجِدَ",
+      "recommendedCount": 1,
+      "hadithId": 3336
+    },
+    {
+      "id": 325,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "طِبْتَ وَطَابَ مَمْشَاكَ، وَتَبَوَّأْتَ مِنَ الْجَنَّةِ مَنْزِلًا",
+      "recommendedCount": 1,
+      "hadithId": 3442
+    },
+    {
+      "id": 326,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهم اغفر لِحَيِّنَا ومَيِّتِنَا، وصغيرنا وكبيرنا، وذَكرنا وأُنثانا، وشَاهِدِنَا وغَائِبِنَا، اللهم مَنْ أَحْيَيْتَهُ مِنَّا فَأَحْيِهِ على الإسلامِ، ومَنْ تَوَفَّيْتَهُ مِنَّا فَتَوَفِّهِ على الإيمانِ، اللهم لا تَحْرِمْنَا أَجْرَهُ، ولا تَفْتِنَّا بَعْدَهُ",
+      "recommendedCount": 1,
+      "hadithId": 5021
+    },
+    {
+      "id": 327,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "صلى بنا رسول الله صلى الله عليه وسلم على رجل من المسلمين، فسمعته يقول: «اللهم إن فلان ابن فلان في ذمتك وحبل جِوَارِكَ، فَقِهِ فِتْنَةَ القبر، وعذاب النار، وأنت أهل الوفاء والحمد؛ اللهم فاغفر له وارحمه، إنك أنت الغفور الرحيم",
+      "recommendedCount": 1,
+      "hadithId": 5022
+    },
+    {
+      "id": 328,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "إن العين تدمع والقلب يحزن، ولا نقول إلا ما يرضي ربنا، وإنا لفراقك يا إبراهيم لمحزونون",
+      "recommendedCount": 1,
+      "hadithId": 5026
+    },
+    {
+      "id": 329,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ اشْفِ سَعْداً، اللَّهُمَّ اشْفِ سَعْداً، اللَّهُمَّ اشْفِ سَعْداً",
+      "recommendedCount": 1,
+      "hadithId": 5469
+    },
+    {
+      "id": 330,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ اغْفِرْ لِي وارْحَمْنِي، وأَلْحِقْنِي بالرَّفِيقِ الأَعْلَى",
+      "recommendedCount": 1,
+      "hadithId": 5472
+    },
+    {
+      "id": 331,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ رَبَّ النَّاسِ، مُذْهِبَ البَأسِ، اشْفِ أنْتَ الشَّافِي، لاَ شَافِيَ إِلاَّ أنْتَ، شِفَاءً لاَ يُغَادِرُ سَقماً",
+      "recommendedCount": 1,
+      "hadithId": 5541
+    },
+    {
+      "id": 332,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "أَذْهِبِ الْبَاسَ، رَبَّ النَّاسِ، وَاشْفِ أَنْتَ الشَّافِي، لَا شِفَاءَ إِلَّا شِفَاؤُكَ، شِفَاءً لَا يُغَادِرُ سَقَمًا",
+      "recommendedCount": 1,
+      "hadithId": 5542
+    },
+    {
+      "id": 333,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "لا بأس؛ طَهُور إن شاء الله",
+      "recommendedCount": 1,
+      "hadithId": 6009
+    },
+    {
+      "id": 334,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hadith",
+      "kind": "both",
+      "arabic": "بِسْمِ اللَّهِ (3×) — أَعُوذُ بِاللَّهِ وَقُدْرَتِهِ مِنْ شَرِّ مَا أَجِدُ وَأُحَاذِرُ (7×)",
+      "recommendedCount": 7,
+      "hadithId": 6018
+    },
+    {
+      "id": 335,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "بِسمِ اللهِ، تُرْبَةُ أرْضِنَا، بِرِيقَةِ بَعْضِنَا، يُشْفَى بِهِ سَقِيمُنَا، بإذْنِ رَبِّنَا",
+      "recommendedCount": 1,
+      "hadithId": 6113
+    },
+    {
+      "id": 336,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ — لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ — لَا إِلَهَ إِلَّا اللَّهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ — لَا إِلَهَ إِلَّا اللَّهُ وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+      "recommendedCount": 1,
+      "hadithId": 6273
+    },
+    {
+      "id": 337,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ الرَّفِيقَ الْأَعْلَى",
+      "recommendedCount": 1,
+      "hadithId": 10988
+    },
+    {
+      "id": 338,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ",
+      "recommendedCount": 1,
+      "hadithId": 65546
+    },
+    {
+      "id": 339,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ، اللَّهُمَّ أْجُرْنِي فِي مُصِيبَتِي، وَأَخْلِفْ لِي خَيْرًا مِنْهَا",
+      "recommendedCount": 1,
+      "hadithId": 65772
+    },
+    {
+      "id": 340,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "أَسْأَلُ اللَّهَ الْعَظِيمَ رَبَّ الْعَرْشِ الْعَظِيمِ أَنْ يَشْفِيَكَ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 341,
+      "categoryId": "hasta_cenaze_kabir",
+      "sourceType": "hisn",
+      "kind": "dua",
+      "arabic": "السَّلَامُ عَلَيْكُمْ أَهْلَ الدِّيَارِ، مِنَ الْمُؤْمِنِينَ وَالْمُسْلِمِينَ، وَإِنَّا إِنْ شَاءَ اللَّهُ بِكُمْ لَاحِقُونَ، أَسْأَلُ اللَّهَ لَنَا وَلَكُمُ الْعَافِيَةَ",
+      "recommendedCount": 1
+    },
+    {
+      "id": 342,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ",
+      "recommendedCount": 1,
+      "hadithId": 2932
+    },
+    {
+      "id": 343,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "both",
+      "arabic": "اللهُمَّ لَكَ أَسْلَمْتُ، وَبِكَ آمَنْتُ، وَعَلَيْكَ تَوَكَّلْتُ، وَإِلَيْكَ أَنَبْتُ، وَبِكَ خَاصَمْتُ، اللهُمَّ إِنِّي أَعُوذُ بِعِزَّتِكَ، لَا إِلَهَ إِلَّا أَنْتَ أَنْ تُضِلَّنِي، أَنْتَ الْحَيُّ الَّذِي لَا يَمُوتُ، وَالْجِنُّ وَالْإِنْسُ يَمُوتُونَ",
+      "recommendedCount": 1,
+      "hadithId": 3056
+    },
+    {
+      "id": 344,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "يَا مُقَلِّبَ الْقُلُوبِ ثَبِّتْ قَلْبِي عَلَى دِينِكَ",
+      "recommendedCount": 1,
+      "hadithId": 3142
+    },
+    {
+      "id": 345,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+      "recommendedCount": 1,
+      "hadithId": 3167
+    },
+    {
+      "id": 346,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ أَعْطِ مُنْفِقًا خَلَفًا — اللَّهُمَّ أَعْطِ مُمْسِكًا تَلَفًا",
+      "recommendedCount": 1,
+      "hadithId": 3379
+    },
+    {
+      "id": 347,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهم اغفر لِقَوْمِي؛ فإنهم لا يعلمون",
+      "recommendedCount": 1,
+      "hadithId": 3594
+    },
+    {
+      "id": 348,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهُمَّ إِنِّي أَسْأَلُكَ الْهُدَى وَالتُّقَى، وَالْعَفَافَ وَالْغِنَى",
+      "recommendedCount": 1,
+      "hadithId": 3596
+    },
+    {
+      "id": 349,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ لك أَسْلَمْتُ، وبِكَ آمَنتُ، وعَلَيكَ تَوَكَّلْت، وإِلَيكَ أَنَبْتُ، وبك خَاصَمْتُ، اللهم أعُوذ بِعزَّتك؛ لا إله إلا أنت أن تُضلَّني، أنت الحَيُّ الذي لا تموت، والجِنُّ والإنْسُ يَمُوتُونَ",
+      "recommendedCount": 1,
+      "hadithId": 3598
+    },
+    {
+      "id": 350,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهُمَّ لَا عَيْشَ إِلَّا عَيْشُ الْآخِرَهْ، فَاغْفِرْ لِلْأَنْصَارِ وَالْمُهَاجِرَهْ",
+      "recommendedCount": 1,
+      "hadithId": 3773
+    },
+    {
+      "id": 351,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهم من وَلِيَ من أمر أمتي شيئًا فَشَقَّ عليهم، فَاشْقُقْ عليه، ومن وَلِيَ من أمر أمتي شيئًا فَرَفَقَ بهم، فَارْفُقْ به",
+      "recommendedCount": 1,
+      "hadithId": 4938
+    },
+    {
+      "id": 352,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ مُنْكَرَاتِ الأَخْلاَقِ وَالأَعْمَالِ وَالأَهْوَاءِ",
+      "recommendedCount": 1,
+      "hadithId": 5329
+    },
+    {
+      "id": 353,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ مَنْ وَلِيَ مِنْ أَمْرِ أُمَّتِي شَيْئًا فَشَقَّ عَلَيْهِمْ فَاشْقُقْ عَلَيْهِ، وَمَنْ وَلِيَ مِنْ أَمْرِ أُمَّتِي شَيْئًا فَرَفَقَ بِهِمْ فَارْفُقْ بِهِ",
+      "recommendedCount": 1,
+      "hadithId": 5330
+    },
+    {
+      "id": 354,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهُمَّ أَصْلِحْ لِي دِينِي الَّذِي هُوَ عِصْمَةُ أَمْرِي، وَأَصْلِحْ لِي دُنْيَايَ الَّتِي فِيهَا مَعَاشِي، وَأَصْلِحْ لِي آخِرَتِي الَّتِي فِيهَا مَعَادِي، وَاجْعَلِ الْحَيَاةَ زِيَادَةً لِي فِي كُلِّ خَيْرٍ، وَاجْعَلِ الْمَوْتَ رَاحَةً لِي مِنْ كُلِّ شَرٍّ",
+      "recommendedCount": 1,
+      "hadithId": 5482
+    },
+    {
+      "id": 355,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "رَبِّ اغْفِرْ لِي خَطِيئَتِي وَجَهْلِي، وَإِسْرَافِي فِي أَمْرِي كُلِّهِ، وَمَا أَنْتَ أَعْلَمُ بِهِ مِنِّي، اللَّهُمَّ اغْفِرْ لِي خَطَايَايَ، وَعَمْدِي وَجَهْلِي وَهَزْلِي، وَكُلُّ ذَلِكَ عِنْدِي، اللَّهُمَّ اغْفِرْ لِي مَا قَدَّمْتُ وَمَا أَخَّرْتُ، وَمَا أَسْرَرْتُ وَمَا أَعْلَنْتُ، أَنْتَ المُقَدِّمُ وَأَنْتَ المُؤَخِّرُ، وَأَنْتَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+      "recommendedCount": 1,
+      "hadithId": 5483
+    },
+    {
+      "id": 356,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَتِي -أَو: عَوْرَاتِي- وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
+      "recommendedCount": 1,
+      "hadithId": 5485
+    },
+    {
+      "id": 357,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ بِأَنِّي أَشْهَدُ أَنَّكَ أَنْتَ اللَّهُ لَا إِلَهَ إِلَّا أَنْتَ الْأَحَدُ الصَّمَدُ، الَّذِي لَمْ يَلِدْ وَلَمْ يُولَدْ، وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ",
+      "recommendedCount": 1,
+      "hadithId": 5486
+    },
+    {
+      "id": 358,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ الْخَيْرِ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ، وَأَعُوذُ بِكَ مِنْ الشَّرِّ كُلِّهِ، عَاجِلِهِ وَآجِلِهِ، مَا عَلِمْتُ مِنْهُ وَمَا لَمْ أَعْلَمْ، اللَّهُمَّ إِنِّي أَسْأَلُكَ مِنْ خَيْرِ مَا سَأَلَكَ عَبْدُكَ وَنَبِيُّكَ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا عَاذَ بِهِ عَبْدُكَ وَنَبِيُّكَ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ، وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ، وَأَعُوذُ بِكَ مِنْ النَّارِ، وَمَا قَرَّبَ إِلَيْهَا مِنْ قَوْلٍ أَوْ عَمَلٍ، وَأَسْأَلُكَ أَنْ تَجْعَلَ كُلَّ قَضَاءٍ قَضَيْتَهُ لِي خَيْرًا",
+      "recommendedCount": 1,
+      "hadithId": 5487
+    },
+    {
+      "id": 359,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهم كما حَسَّنْت خَلْقِي فَحَسِّنْ خُلُقِي",
+      "recommendedCount": 1,
+      "hadithId": 5491
+    },
+    {
+      "id": 360,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً، وَفِي الآخِرَةِ حَسَنَةً، وَقِنَا عَذَابَ النَّارِ",
+      "recommendedCount": 1,
+      "hadithId": 5502
+    },
+    {
+      "id": 361,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ أَمْضِ لِأَصْحَابِي هِجْرَتَهُمْ، وَلَا تَرُدَّهُمْ عَلَى أَعْقَابِهِمْ",
+      "recommendedCount": 1,
+      "hadithId": 5885
+    },
+    {
+      "id": 362,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "قُلِ اللهُمَّ اهْدِنِي وَسَدِّدْنِي، وَاذْكُرْ بِالْهُدَى هِدَايَتَكَ الطَّرِيقَ، وَالسَّدَادِ سَدَادَ السَّهْمِ",
+      "recommendedCount": 1,
+      "hadithId": 5915
+    },
+    {
+      "id": 363,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهم بارك لأمتي في بُكُورها",
+      "recommendedCount": 1,
+      "hadithId": 5941
+    },
+    {
+      "id": 364,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "both",
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، اللَّهُ أَكْبَرُ كَبِيرًا، وَالْحَمْدُ لِلَّهِ كَثِيرًا، سُبْحَانَ اللَّهِ رَبِّ الْعَالَمِينَ، لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ الْعَزِيزِ الْحَكِيمِ — اللَّهُمَّ اغْفِرْ لِي وَارْحَمْنِي وَاهْدِنِي وَارْزُقْنِي",
+      "recommendedCount": 1,
+      "hadithId": 6112
+    },
+    {
+      "id": 365,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ مُصَرِّفَ الْقُلُوبِ صَرِّفْ قُلُوبَنَا عَلَى طَاعَتِكَ",
+      "recommendedCount": 1,
+      "hadithId": 6331
+    },
+    {
+      "id": 366,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ فِعْلَ الْخَيْرَاتِ، وَتَرْكَ الْمُنْكَرَاتِ، وَحُبَّ الْمَسَاكِينِ، وَأَنْ تَغْفِرَ لِي وَتَرْحَمَنِي، وَإِذَا أَرَدْتَ فِتْنَةً فِي قَوْمٍ فَتَوَفَّنِي غَيْرَ مَفْتُونٍ، وَأَسْأَلُكَ حُبَّكَ وَحُبَّ مَنْ يُحِبُّكَ، وَحُبَّ عَمَلٍ يُقَرِّبُ إِلَى حُبِّكَ",
+      "recommendedCount": 1,
+      "hadithId": 6332
+    },
+    {
+      "id": 367,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "الْحَمْدُ لِلَّهِ الَّذِي وَسِعَ سَمْعُهُ الْأَصْوَاتَ",
+      "recommendedCount": 1,
+      "hadithId": 8295
+    },
+    {
+      "id": 368,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "رَبَّنَا إِنِّي أَسْكَنْتُ مِنْ ذُرِّيَّتِي بِوَادٍ غَيْرِ ذِي زَرْعٍ... — اللَّهُمَّ بَارِكْ لَهُمْ فِي اللَّحْمِ وَالْمَاءِ (فِي طَعَامِهِمْ وَشَرَابِهِمْ) — رَبَّنَا تَقَبَّلْ مِنَّا إِنَّكَ أَنْتَ السَّمِيعُ الْعَلِيمُ",
+      "recommendedCount": 1,
+      "hadithId": 8346
+    },
+    {
+      "id": 369,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "ربِّ أَعِنِّي ولا تُعِن عليَّ، وانصرني ولا تنصر عليَّ، وامكر لي ولا تمكر عليَّ، واهدني ويسِّر هُدايَ إليَّ، وانصرني على مَن بغى عليَّ، اللهم اجعلني لك شاكرًا، لك ذاكرًا، لك راهبًا، لك مِطواعًا، إليك مُخْبِتًا، أو مُنِيبا، رب تقبَّل توبتي، واغسل حَوْبتي، وأجب دعوتي، وثبِّت حُجَّتي، واهدِ قلبي، وسدِّد لساني، واسْلُلْ سَخِيمةَ قلبي",
+      "recommendedCount": 1,
+      "hadithId": 10410
+    },
+    {
+      "id": 370,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ اغْفِرْ لِلْأَنْصَارِ، وَلِأَبْنَاءِ الْأَنْصَارِ، وَأَبْنَاءِ أَبْنَاءِ الْأَنْصَارِ",
+      "recommendedCount": 1,
+      "hadithId": 11152
+    },
+    {
+      "id": 371,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهم إني أُحبه فأَحبَّه، وأَحبَّ من يحبه",
+      "recommendedCount": 1,
+      "hadithId": 11171
+    },
+    {
+      "id": 372,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهم اجعله هاديًا مَهْديًّا واهدِ به",
+      "recommendedCount": 1,
+      "hadithId": 11197
+    },
+    {
+      "id": 373,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهم اجعل في قلبي نورا، وفي بَصري نورا، وفي سمعي نورا، وعن يميني نورا، وعن يساري نورا، وفَوْقِي نورا، وتحتي نورا، وأمامي نورا، وخلفي نورا، واجعل لي نورا",
+      "recommendedCount": 1,
+      "hadithId": 11300
+    },
+    {
+      "id": 374,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "رَبِّ اغْفِرْ لِي خَطِيئَتِي يَوْمَ الدِّينِ",
+      "recommendedCount": 1,
+      "hadithId": 65009
+    },
+    {
+      "id": 375,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْفِرْدَوْسَ",
+      "recommendedCount": 1,
+      "hadithId": 65188
+    },
+    {
+      "id": 376,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ",
+      "recommendedCount": 1,
+      "hadithId": 65285
+    },
+    {
+      "id": 377,
+      "categoryId": "cevaami_dualar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللهُمَّ إِنَّمَا أَنَا بَشَرٌ، فَأَيُّمَا رَجُلٍ مِنَ المُسْلِمِينَ سَبَبْتُهُ أَوْ لَعَنْتُهُ أَوْ جَلَدْتُهُ فَاجْعَلْهَا لَهُ زَكَاةً وَرَحْمَةً",
+      "recommendedCount": 1,
+      "hadithId": 65812
+    },
+    {
+      "id": 378,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ",
+      "recommendedCount": 1,
+      "hadithId": 3414
+    },
+    {
+      "id": 379,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "أَفْضَلُ الذِّكْرِ: لَا إِلَهَ إِلَّا اللهُ، وَأَفْضَلُ الدُّعَاءِ: الْحَمْدُ لِلهِ",
+      "recommendedCount": 1,
+      "hadithId": 3567
+    },
+    {
+      "id": 380,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "ذِكْرُ اللهِ تَعَالَى",
+      "recommendedCount": 1,
+      "hadithId": 3575
+    },
+    {
+      "id": 381,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "يَقُولُ اللهُ عَزَّ وَجَلَّ: أَنَا عِنْدَ ظَنِّ عَبْدِي، وَأَنَا مَعَهُ حِينَ يَذْكُرُنِي، فَإِنْ ذَكَرَنِي فِي نَفْسِهِ ذَكَرْتُهُ فِي نَفْسِي، وَإِنْ ذَكَرَنِي فِي مَلَإٍ ذَكَرْتُهُ فِي مَلَإٍ خَيْرٍ مِنْهُ، وَإِنِ اقْتَرَبَ إِلَيَّ شِبْرًا، تَقَرَّبْتُ إِلَيْهِ ذِرَاعًا، وَإِنِ اقْتَرَبَ إِلَيَّ ذِرَاعًا، اقْتَرَبْتُ إِلَيْهِ بَاعًا، وَإِنْ أَتَانِي يَمْشِي أَتَيْتُهُ هَرْوَلَةً",
+      "recommendedCount": 1,
+      "hadithId": 3636
+    },
+    {
+      "id": 382,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "الذَّاكِرُونَ اللهَ كَثِيرًا وَالذَّاكِرَاتُ",
+      "recommendedCount": 1,
+      "hadithId": 3719
+    },
+    {
+      "id": 383,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ اللَّهِ (100 kez)",
+      "recommendedCount": 100,
+      "hadithId": 3762
+    },
+    {
+      "id": 384,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "أَلاَ إِنَّ الدُّنْيَا مَلْعُونَةٌ، مَلْعُونٌ مَا فِيهَا، إِلاَّ ذِكْرُ اللهِ وَمَا وَالاَهُ وَعَالِمٌ أَوْ مُتَعَلِّمٌ",
+      "recommendedCount": 1,
+      "hadithId": 3788
+    },
+    {
+      "id": 385,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ وَلَا إِلَهَ إِلَّا اللَّهُ وَاللَّهُ أَكْبَرُ",
+      "recommendedCount": 1,
+      "hadithId": 3791
+    },
+    {
+      "id": 386,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "مَا مِنْ قَوْمٍ يَقُومُونَ مِنْ مَجْلِسٍ لَا يَذْكُرُونَ اللَّهَ فِيهِ إِلَّا قَامُوا عَنْ مِثْلِ جِيفَةِ حِمَارٍ، وَكَانَ لَهُمْ حَسْرَةً",
+      "recommendedCount": 1,
+      "hadithId": 3910
+    },
+    {
+      "id": 387,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "مَثَلُ الْبَيْتِ الَّذِي يُذْكَرُ اللهُ فِيهِ، وَالْبَيْتِ الَّذِي لَا يُذْكَرُ اللهُ فِيهِ، مَثَلُ الْحَيِّ وَالْمَيِّتِ",
+      "recommendedCount": 1,
+      "hadithId": 4177
+    },
+    {
+      "id": 388,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ اللَّهِ الْعَظِيمِ وَبِحَمْدِهِ",
+      "recommendedCount": 1,
+      "hadithId": 4201
+    },
+    {
+      "id": 389,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "لَلَّهُ أَشَدُّ فَرَحًا بِتَوْبَةِ عَبْدِهِ حِينَ يَتُوبُ إِلَيْهِ، مِنْ أَحَدِكُمْ كَانَ عَلَى رَاحِلَتِهِ بِأَرْضِ فَلَاةٍ، فَانْفَلَتَتْ مِنْهُ وَعَلَيْهَا طَعَامُهُ وَشَرَابُهُ، فَأَيِسَ مِنْهَا، فَأَتَى شَجَرَةً، فَاضْطَجَعَ فِي ظِلِّهَا، وقَدْ أَيِسَ مِنْ رَاحِلَتِهِ، فَبَيْنَا هُوَ كَذَلِكَ إِذَا هُوَ بِهَا، قَائِمَةً عِنْدَهُ، فَأَخَذَ بِخِطَامِهَا، ثُمَّ قَالَ مِنْ شِدَّةِ الْفَرَحِ: اللهُمَّ أَنْتَ عَبْدِي وَأَنَا رَبُّكَ! أَخْطَأَ مِنْ شِدَّةِ الْفَرَح",
+      "recommendedCount": 1,
+      "hadithId": 4313
+    },
+    {
+      "id": 390,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ اللَّهِ — اللَّهُ أَكْبَرُ — الْحَمْدُ لِلَّهِ — لَا إِلَهَ إِلَّا اللَّهُ",
+      "recommendedCount": 1,
+      "hadithId": 4558
+    },
+    {
+      "id": 391,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "لاَ يَزَالُ لِسَانُكَ رَطْبًا مِنْ ذِكْرِ اللَّهِ",
+      "recommendedCount": 1,
+      "hadithId": 4716
+    },
+    {
+      "id": 392,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "وَاللهِ إني لأَسْتَغْفِرُ اللهَ وأَتُوبُ إليهِ في اليومِ أَكْثَرَ من سَبْعِينَ مَرَّةً",
+      "recommendedCount": 1,
+      "hadithId": 4808
+    },
+    {
+      "id": 393,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "يَا أَيُّهَا النَّاسُ تُوبُوا إِلَى اللهِ، فَإِنِّي أَتُوبُ فِي الْيَوْمِ إِلَيْهِ مِائَةَ مَرَّةٍ",
+      "recommendedCount": 1,
+      "hadithId": 4809
+    },
+    {
+      "id": 394,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "اللَّهُمَّ اغْفِرْ لِي ذَنْبِي — رَبِّ اغْفِرْ لِي ذَنْبِي",
+      "recommendedCount": 1,
+      "hadithId": 4817
+    },
+    {
+      "id": 395,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+      "recommendedCount": 1,
+      "hadithId": 5402
+    },
+    {
+      "id": 396,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "الْبَخِيلُ مَنْ ذُكِرْتُ عِنْدَهُ فَلَمْ يُصَلِّ عَلَيَّ",
+      "recommendedCount": 1,
+      "hadithId": 5403
+    },
+    {
+      "id": 397,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ",
+      "recommendedCount": 1,
+      "hadithId": 5475
+    },
+    {
+      "id": 398,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ، وَسُبْحَانَ اللَّهِ، وَاللَّهُ أَكْبَرُ، وَالْحَمْدُ لِلَّهِ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+      "recommendedCount": 1,
+      "hadithId": 5477
+    },
+    {
+      "id": 399,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ اللَّهِ الْعَظِيمِ، سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+      "recommendedCount": 1,
+      "hadithId": 5507
+    },
+    {
+      "id": 400,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "مَا عَمِلَ ابْنُ آدَمَ عَمَلًا أَنْجَى لَهُ مِنْ عَذَابِ اللَّهِ مِنْ ذِكْرِ اللَّهِ",
+      "recommendedCount": 1,
+      "hadithId": 5510
+    },
+    {
+      "id": 401,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "مَا جَلَسَ قَوْمٌ مَجْلِسًا لَمْ يَذْكُرُوا اللَّهَ فِيهِ وَلَمْ يُصَلُّوا عَلَى نَبِيِّهِمْ إِلاَّ كَانَ عَلَيْهِمْ تِرَةً، فَإِنْ شَاءَ عَذَّبَهُمْ وَإِنْ شَاءَ غَفَرَ لَهُمْ",
+      "recommendedCount": 1,
+      "hadithId": 5511
+    },
+    {
+      "id": 402,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ (100 kez)",
+      "recommendedCount": 100,
+      "hadithId": 5516
+    },
+    {
+      "id": 403,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ (10 kez)",
+      "recommendedCount": 10,
+      "hadithId": 5517
+    },
+    {
+      "id": 404,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "يقول الله تعالى: أَنَا مَعَ عَبْدِي مَا ذَكَرَنِي وَتَحَرَّكَتْ بِي شَفَتَاهُ",
+      "recommendedCount": 1,
+      "hadithId": 5522
+    },
+    {
+      "id": 405,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "والذي نفسي بيده، لو تدومون على ما تكونون عندي، وفي الذِّكْر، لصافحتكم الملائكة على فرشكم وفي طُرُقِكُمْ، لكن يا حنظلة ساعة وساعة",
+      "recommendedCount": 1,
+      "hadithId": 5846
+    },
+    {
+      "id": 406,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "رَغِمَ أَنْفُ رَجُلٍ ذُكِرْتُ عِنْدَهُ فَلَمْ يُصَلِّ عَلَيَّ، وَرَغِمَ أَنْفُ رَجُلٍ دَخَلَ عَلَيْهِ رَمَضَانُ ثُمَّ انْسَلَخَ قَبْلَ أَنْ يُغْفَرَ لَهُ، وَرَغِمَ أَنْفُ رَجُلٍ أَدْرَكَ عِنْدَهُ أَبَوَاهُ الكِبَرَ فَلَمْ يُدْخِلاَهُ الجَنَّةَ",
+      "recommendedCount": 1,
+      "hadithId": 6014
+    },
+    {
+      "id": 407,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "عن أبي بن كعب رضي الله عنه : كان رسولُ اللهِ صلى الله عليه وسلم إذا ذَهَبَ ثُلثُ الليلِ قامَ، فقال: \"يا أيها الناسُ، اذكروا اللهَ، جاءت الرَّاجِفَةُ، تَتْبَعُها الرَّادِفَةُ، جاءَ الموتُ بما فيه، جاءَ الموتُ بما فيه\"، قلتُ: يا رسول الله، إني أُكْثِرُ الصلاةَ عليكَ، فكم أجعلُ لكَ من صلاتِي؟ فقالَ: \"ما شِئتَ\"، قلتُ: الرُّبُعَ؟، قالَ: \"ما شئتَ، فإنْ زِدتَ فهو خيرٌ لكَ\"، قلتُ: فالنّصفَ؟، قالَ: \"ما شئتَ، فإن زِدتَ فهو خيرٌ لكَ\"، قلتُ: فالثلثين؟ قالَ: \"ما شئتَ، فإن زدتَ فهو خيرٌ لكَ\"، قلتُ: أجعلُ لكَ صلاتِي كُلَّها؟ قالَ: \"إذاً تُكْفى هَمَّكَ، ويُغْفَرَ لكَ ذَنبُكَ\".",
+      "recommendedCount": 1,
+      "hadithId": 6181
+    },
+    {
+      "id": 408,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ",
+      "recommendedCount": 1,
+      "hadithId": 6211
+    },
+    {
+      "id": 409,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "إن لله ملائكة سَيَّارة فُضُلاً يَتَتَبَّعُون مجالِسَ الذكر، فإذا وجدوا مَجْلِساً فيه ذِكْرٌ، قَعَدُوا معهم، وحَفَّ بعضُهم بعضاً بأجنحتهم حتى يمْلَؤُوا ما بينهم وبين السماء الدنيا، فإذا تَفرقوا عرجوا وصعدوا إلى السماء، فيسألهم الله عز وجل وهو أعلم -: من أين جئتم؟ فيقولون: جئنا من عند عباد لك في الأرض: يسبحونك، ويكبرونك، ويهللونك، ويحمدونك، ويسألونك. قال: وماذا يسألوني؟ قالوا: يسألونك جنتك. قال: وهل رأوا جنتي؟ قالوا: لا، أي رب. قال: فكيف لو رأوا جنتي؟! قالوا: ويستجِيرُونَك. قال: ومم يَسْتجيروني؟ قالوا: من نارك يا ربّ. قال: وهل رأوا ناري؟ قالوا: لا، قال: فكيف لو رأوا ناري؟! قالوا: ويستغفرونك؟ فيقول: قد غفرت لهم، وأعطيتهم ما سألوا، وأجرتهم مما استجاروا. قال: فيقولون: رب فيهم فلان عبد خَطَّاء إنما مرَّ، فجلس معهم. فيقول: وله غفرت، هم القوم لا يشقى بهم جليسُهُم",
+      "recommendedCount": 1,
+      "hadithId": 8272
+    },
+    {
+      "id": 410,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "فَخَلِّهِمْ",
+      "recommendedCount": 1,
+      "hadithId": 10094
+    },
+    {
+      "id": 411,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ... (Fâtiha Suresi)",
+      "recommendedCount": 1,
+      "hadithId": 10112
+    },
+    {
+      "id": 412,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "dua",
+      "arabic": "قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ — قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
+      "recommendedCount": 1,
+      "hadithId": 10114
+    },
+    {
+      "id": 413,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "both",
+      "arabic": "أَسْتَغْفِرُ اللَّهَ الَّذِي لَا إِلَهَ إِلَّا هُوَ الْحَيَّ الْقَيُّومَ وَأَتُوبُ إِلَيْهِ",
+      "recommendedCount": 1,
+      "hadithId": 10576
+    },
+    {
+      "id": 414,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "الْحَمْدُ لِلَّهِ — سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ",
+      "recommendedCount": 1,
+      "hadithId": 65004
+    },
+    {
+      "id": 415,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "both",
+      "arabic": "قُلْ هُوَ اللَّهُ أَحَدٌ — قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ — قُلْ أَعُوذُ بِرَبِّ النَّاسِ",
+      "recommendedCount": 3,
+      "hadithId": 65060
+    },
+    {
+      "id": 416,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "both",
+      "arabic": "رَضِيتُ بِاللَّهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ رَسُولًا",
+      "recommendedCount": 1,
+      "hadithId": 65906
+    },
+    {
+      "id": 417,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "zikir",
+      "arabic": "الْحَمْدُ لِلَّهِ — سُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ",
+      "recommendedCount": 1,
+      "hadithId": 66526
+    },
+    {
+      "id": 418,
+      "categoryId": "zikir_tesbih_istigfar",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "أَنْ تَمُوتَ وَلِسَانُكَ رَطْبٌ مِنْ ذِكْرِ اللَّهِ عَزَّ وَجَلَّ",
+      "recommendedCount": 1,
+      "hadithId": 66541
+    },
+    {
+      "id": 419,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "دَعْوَةُ الْمَرْءِ الْمُسْلِمِ لِأَخِيهِ بِظَهْرِ الْغَيْبِ مُسْتَجَابَةٌ، عِنْدَ رَأْسِهِ مَلَكٌ مُوَكَّلٌ كُلَّمَا دَعَا لِأَخِيهِ بِخَيْرٍ، قَالَ الْمَلَكُ الْمُوَكَّلُ بِهِ: آمِينَ وَلَكَ بِمِثْلٍ",
+      "recommendedCount": 1,
+      "hadithId": 3219
+    },
+    {
+      "id": 420,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "لا تدعوا على أنفسكم؛ ولا تدعوا على أولادكم، ولا تدعوا على أموالكم، لا توافقوا من الله ساعة يُسأل فيها عطاءٌ فيستجيب لكم",
+      "recommendedCount": 1,
+      "hadithId": 3231
+    },
+    {
+      "id": 421,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "يقول: قد دعوت، وقد دعوت، فلم أر يستجب لي، فَيَسْتَحْسِرُ عند ذلك ويَدَعُ الدعاء",
+      "recommendedCount": 1,
+      "hadithId": 3232
+    },
+    {
+      "id": 422,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "أَقْرَبُ مَا يَكُونُ الرَّبُّ مِنَ العَبْدِ فِي جَوْفِ اللَّيْلِ الآخِرِ، فَإِنْ اسْتَطَعْتَ أَنْ تَكُونَ مِمَّنْ يَذْكُرُ اللَّهَ فِي تِلْكَ السَّاعَةِ فَكُنْ",
+      "recommendedCount": 1,
+      "hadithId": 3236
+    },
+    {
+      "id": 423,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "إن في الليل لساعة، لا يُوَافِقُهَا رجُلٌ مُسلم يَسأل الله تعالى خيرًا من أمْرِ الدنيا والآخرة، إلا أعْطَاه إِياه، وذلك كُلَّ ليلة",
+      "recommendedCount": 1,
+      "hadithId": 3625
+    },
+    {
+      "id": 424,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "ثنتان لا تُرَدَّانِ، أو قلما تردان: الدعاء عند النداء وعند البأس حِينَ يُلْحِمُ بَعْضُهُ بَعْضًا",
+      "recommendedCount": 1,
+      "hadithId": 5035
+    },
+    {
+      "id": 425,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "اللهُ أَكْثَرُ",
+      "recommendedCount": 1,
+      "hadithId": 5100
+    },
+    {
+      "id": 426,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "أَقْرَبُ مَا يَكُونُ الْعَبْدُ مِنْ رَبِّهِ وَهُوَ سَاجِدٌ، فَأَكْثِرُوا الدُّعَاءَ",
+      "recommendedCount": 1,
+      "hadithId": 5382
+    },
+    {
+      "id": 427,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "الدُّعَاءُ لاَ يُرَدُّ بَيْنَ الأَذَانِ وَالإِقَامَةِ",
+      "recommendedCount": 1,
+      "hadithId": 5479
+    },
+    {
+      "id": 428,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "{وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ إِنَّ الَّذِينَ يَسْتَكْبِرُونَ عَنْ عِبَادَتِي سَيَدْخُلُونَ جَهَنَّمَ دَاخِرِينَ} [غافر: 60]",
+      "recommendedCount": 1,
+      "hadithId": 5496
+    },
+    {
+      "id": 429,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "إِنَّ رَبَّكُمْ حَيِيٌّ كَرِيمٌ، يَسْتَحْيِي مِنْ عَبْدِهِ إِذَا رَفَعَ يَدَيْهِ إِلَيْهِ أَنْ يَرُدَّهُمَا صِفْرًا",
+      "recommendedCount": 1,
+      "hadithId": 5499
+    },
+    {
+      "id": 430,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "لَيْسَ شَيْءٌ أَكْرَمَ عَلَى اللهِ تَعَالَى مِنَ الدُّعَاءِ",
+      "recommendedCount": 1,
+      "hadithId": 5509
+    },
+    {
+      "id": 431,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "عَنْ عَائِشَةَ رضي الله عنها قَالَتْ: كَانَ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَسْتَحِبُّ الْجَوَامِعَ مِنَ الدُّعَاءِ، وَيَدَعُ مَا سِوَى ذَلِكَ.",
+      "recommendedCount": 1,
+      "hadithId": 5886
+    },
+    {
+      "id": 432,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "ثلاثُ دَعواتٍ مُستجابات لا شك فِيهن: دعوةُ المظلومِ، ودعوةُ المسافرِ، ودعوةُ الوالدِ على وَلدِه",
+      "recommendedCount": 1,
+      "hadithId": 5909
+    },
+    {
+      "id": 433,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "سَمِعَ الله لمن حَمِدَه رَبَّنا ولك الحَمْدُ",
+      "recommendedCount": 1,
+      "hadithId": 5940
+    },
+    {
+      "id": 434,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "وَلَكِنْ لِيَعْزِمِ الْمَسْأَلَةَ وَلْيُعَظِّمِ الرَّغْبَةَ، فَإِنَّ اللهَ لَا يَتَعَاظَمُهُ شَيْءٌ أَعْطَاهُ",
+      "recommendedCount": 1,
+      "hadithId": 5978
+    },
+    {
+      "id": 435,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "اتَّقُوا دَعَوَاتِ المظلومِ؛ فإنَّها تصعد إلى السماء كأنَّها شَرارٌ",
+      "recommendedCount": 1,
+      "hadithId": 8309
+    },
+    {
+      "id": 436,
+      "categoryId": "fazilet_adap",
+      "sourceType": "hadith",
+      "kind": "principle",
+      "arabic": "يَنْزِلُ رَبُّنَا تَبَارَكَ وَتَعَالَى كُلَّ لَيْلَةٍ إِلَى السَّمَاءِ الدُّنْيَا حِينَ يَبْقَى ثُلُثُ اللَّيْلِ الْآخِرُ، يَقُولُ: «مَنْ يَدْعُونِي فَأَسْتَجِيبَ لَهُ؟ مَنْ يَسْأَلُنِي فَأُعْطِيَهُ؟ مَنْ يَسْتَغْفِرُنِي فَأَغْفِرَ لَهُ؟",
+      "recommendedCount": 1,
+      "hadithId": 10412
+    }
+  ]
+}

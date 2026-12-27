@@ -1,0 +1,31 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-12-27T21:59:00.296Z",
+  "contentHash": "c0a0c1e0355bc1835f2946fa9ab765d7f3ffa7efb466538c36b41c238735594f",
+  "translations": [
+    {
+      "id": "tr",
+      "language": "tr",
+      "title": "Türkçe (Dua ve Zikirler)",
+      "description": "Kur'an, Sahih Hadisler ve Hısnü'l-Müslim'den 436 dua ve zikir.",
+      "direction": "ltr",
+      "isDefaultForLanguage": true,
+      "duaCount": 436,
+      "version": "1.0.0",
+      "contentHash": "78bfc75a41cbab347b2d30a77474a2f7b3e703a2d8667279510ddc0ee2124c2b",
+      "file": "translations/tr.json"
+    },
+    {
+      "id": "en",
+      "language": "en",
+      "title": "English (Duas & Adhkar)",
+      "description": "436 Duas & Adhkar from the Quran, Sahih Hadith, and Hisn al-Muslim.",
+      "direction": "ltr",
+      "isDefaultForLanguage": true,
+      "duaCount": 436,
+      "version": "1.0.0",
+      "contentHash": "72a1980e83288fc81dcb3273e128de77dbd9e7fcedd1610b56684acffa1bce90",
+      "file": "translations/en.json"
+    }
+  ]
+}
