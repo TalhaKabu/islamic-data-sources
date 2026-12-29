@@ -2,9 +2,9 @@
   "id": "tr",
   "language": "tr",
   "title": "Türkçe (Dua ve Zikirler)",
-  "version": "1.0.0",
-  "updatedAt": "2026-12-27T21:59:00.296Z",
-  "contentHash": "78bfc75a41cbab347b2d30a77474a2f7b3e703a2d8667279510ddc0ee2124c2b",
+  "version": "1.0.1",
+  "updatedAt": "2026-12-28T22:37:45.899627Z",
+  "contentHash": "cb2d6433abe0a8de287a6c837ba937b93508bd4a5a575055512a05695c0d84c3",
   "duaCount": 436,
   "categories": [
     {
@@ -682,7 +682,7 @@
     {
       "id": 86,
       "title": "Nâs Suresi — Vesvese veren şeytanın şerrinden insanların Rabbine sığınma",
-      "meaning": "De ki: “Cinlerden olsun insanlardan olsun, insanların kalplerine vesvese sokan sinsi şeytanın şerrinden insanların rabbine, insanların mâlik ve hâkimine, insanların mâbuduna sığınırım!” De ki: “Cinlerden olsun insanlardan olsun, insanların kalplerine vesvese sokan sinsi şeytanın şerrinden insanların rabbine, insanların mâlik ve hâkimine, insanların mâbuduna sığınırım!” De ki: “Cinlerden olsun insanlardan olsun, insanların kalplerine vesvese sokan sinsi şeytanın şerrinden insanların rabbine, insanların mâlik ve hâkimine, insanların mâbuduna sığınırım!” De ki: “Cinlerden olsun insanlardan olsun, insanların kalplerine vesvese sokan sinsi şeytanın şerrinden insanların rabbine, insanların mâlik ve hâkimine, insanların mâbuduna sığınırım!” De ki: “Cinlerden olsun insanlardan olsun, insanların kalplerine vesvese sokan sinsi şeytanın şerrinden insanların rabbine, insanların mâlik ve hâkimine, insanların mâbuduna sığınırım!” De ki: “Cinlerden olsun insanlardan olsun, insanların kalplerine vesvese sokan sinsi şeytanın şerrinden insanların rabbine, insanların mâlik ve hâkimine, insanların mâbuduna sığınırım!”",
+      "meaning": "De ki: “Cinlerden olsun insanlardan olsun, insanların kalplerine vesvese sokan sinsi şeytanın şerrinden insanların rabbine, insanların mâlik ve hâkimine, insanların mâbuduna sığınırım!”",
       "sourceLabel": "Nâs Suresi, 1–6. Ayetler (114:1-6)",
       "note": "Nâs Suresi — Vesvese veren şeytanın şerrinden insanların Rabbine sığınma"
     },
@@ -765,10 +765,11 @@
     },
     {
       "id": 98,
-      "title": "Hasbiyallâh zikri (Sabah-akşam 7 kez okunması tavsiye edilen tevekkül ayeti)",
+      "title": "Hasbiyallâh zikri (Tevekkül ayeti)",
       "meaning": "Allah bana yeter, O’ndan başka ilah yoktur, ben yalnız O’na güvenip dayanırım; O, büyük arşın sahibidir.",
       "sourceLabel": "Tevbe Suresi, 129. Ayet (9:129)",
-      "note": "Hasbiyallâh zikri (Sabah-akşam 7 kez okunması tavsiye edilen tevekkül ayeti)"
+      "note": "Hasbiyallâh zikri (Sabah-akşam 7 kez okunması tavsiye edilen tevekkül ayeti)",
+      "repeatLabel": "Sabah ve akşam 7 kez"
     },
     {
       "id": 99,
@@ -1364,32 +1365,37 @@
     {
       "id": 184,
       "title": "Senden ayrıldıktan sonra dört cümle söyledim; bunları üç defa tekrarladım. Eğer bunlar, senin bugün sabahtan beri söylediklerinle tartılsaydı, onlara ağır basardı",
-      "meaning": "Allah’ı yarattıkları sayısınca, kendisinin hoşnutluğu, Arş’ının ağırlığı ve kelimelerinin mürekkebi miktarınca hamd ile tenzih ederim. (3 kez)",
-      "sourceLabel": "Müslim rivayet etmiştir • Sahih Hadis"
+      "meaning": "Allah’ı yarattıkları sayısınca, kendisinin hoşnutluğu, Arş’ının ağırlığı ve kelimelerinin mürekkebi miktarınca hamd ile tenzih ederim.",
+      "sourceLabel": "Müslim rivayet etmiştir • Sahih Hadis",
+      "repeatLabel": "3 kez"
     },
     {
       "id": 185,
       "title": "{Kul huvallahu ehad} (ihlas suresi) ile Muavvizeteyn (Felak ve Nâs surelerini) üç defa oku! Her türlü şerre karşı sana yeter» diye buyurdu",
-      "meaning": "İhlâs, Felak ve Nâs surelerini sabah ve akşam 3’er kez okumak",
-      "sourceLabel": "Ebû Dâvûd, Tirmizî ve Nesâî rivayet etmiştir • Sahih Hadis"
+      "meaning": "İhlâs, Felak ve Nâs surelerini okumak.",
+      "sourceLabel": "Ebû Dâvûd, Tirmizî ve Nesâî rivayet etmiştir • Sahih Hadis",
+      "repeatLabel": "Sabah ve akşam 3'er kez"
     },
     {
       "id": 186,
       "title": "Kim, Bismillâhillezi lâ yedurru ma’asmihi şey’ün fil'-Ardi ve'lâ fi's-Semâi ve Huve's-Semî’u'l-Alîm \"Yerde de gökte de O’nun ismiyle birlikte hiçbir şeyin zarar veremeyeceği Allah’ın adıyla. O, her şeyi işiten ve bilendir.\" duasını akşamleyin üç defa okursa, sabaha kadar ona ani bir musibet isabet etmez",
-      "meaning": "Yerde ve gökte ismiyle birlikte hiçbir şeyin zarar veremeyeceği Allah’ın adıyla. O, hakkıyla işiten ve bilendir. (Sabah-akşam 3’er kez)",
-      "sourceLabel": "Ebû Dâvûd, Tirmizî, Nesâî (Sünen-i) el-Kübrâ'da, İbn Mâce ve Ahmed rivayet etmiştir • Sahih Hadis"
+      "meaning": "Yerde ve gökte ismiyle birlikte hiçbir şeyin zarar veremeyeceği Allah’ın adıyla. O, hakkıyla işiten ve bilendir.",
+      "sourceLabel": "Ebû Dâvûd, Tirmizî, Nesâî (Sünen-i) el-Kübrâ'da, İbn Mâce ve Ahmed rivayet etmiştir • Sahih Hadis",
+      "repeatLabel": "Sabah ve akşam 3'er kez"
     },
     {
       "id": 187,
       "title": "Kim, \"Lâ ilâhe illallâhu vahdehû lâ şerîke leh, lehül-mülkü ve lehül-hamdü ve hüve alâ külli şey'in kadîr\" (Allah'tan başka hak ilâh yoktur. O, tektir ve hiçbir ortağı yoktur. Mülk O'nundur ve hamt O'nadır. O'nun her şeye gücü yeter.) sözünü günde yüz defa söylerse,",
-      "meaning": "Allah’tan başka hak ilah yoktur; O tektir, ortağı yoktur. Mülk O’nundur, hamd O’nadır ve O her şeye kadirdir. (Günde 100 kez)",
-      "sourceLabel": "Muttefekun aleyh • Sahih Hadis"
+      "meaning": "Allah’tan başka hak ilah yoktur; O tektir, ortağı yoktur. Mülk O’nundur, hamd O’nadır ve O her şeye kadirdir.",
+      "sourceLabel": "Muttefekun aleyh • Sahih Hadis",
+      "repeatLabel": "Günde 100 kez"
     },
     {
       "id": 188,
-      "title": "Beden, Kulak, Göz Afiyeti ve Küfür/Fakirlikten Sığınma Duası (Sabah-Akşam 3 kez)",
+      "title": "Beden, Kulak, Göz Afiyeti ve Küfür/Fakirlikten Sığınma Duası",
       "meaning": "Allah’ım! Bedenime afiyet ver. Allah’ım! Kulağıma afiyet ver. Allah’ım! Gözüme afiyet ver. Senden başka ilah yoktur. Allah’ım! Küfürden ve fakirlikten Sana sığınırım. Kabir azabından Sana sığınırım. Senden başka ilah yoktur.",
-      "sourceLabel": "Hısnü'l-Müslim | Ebû Dâvûd, Edeb 110; Ahmed"
+      "sourceLabel": "Hısnü'l-Müslim | Ebû Dâvûd, Edeb 110; Ahmed",
+      "repeatLabel": "Sabah ve akşam 3 kez"
     },
     {
       "id": 189,
@@ -1399,9 +1405,10 @@
     },
     {
       "id": 190,
-      "title": "Tevhid ve Şahitlik Zikri (Sabah-Akşam 4 kez)",
+      "title": "Tevhid ve Şahitlik Zikri",
       "meaning": "Allah’ım! Seni, Arş’ını taşıyanları, meleklerini ve bütün yaratıklarını şahit tutarak sabaha (akşama) erdim ki; şüphesiz Sen kendisinden başka ilah olmayan Allah’sın, teksin, ortağın yoktur ve Muhammed Senin kulun ve elçindir.",
-      "sourceLabel": "Hısnü'l-Müslim | Ebû Dâvûd, Edeb 110; Tirmizî"
+      "sourceLabel": "Hısnü'l-Müslim | Ebû Dâvûd, Edeb 110; Tirmizî",
+      "repeatLabel": "Sabah ve akşam 4 kez"
     },
     {
       "id": 191,
@@ -1417,9 +1424,10 @@
     },
     {
       "id": 193,
-      "title": "Hasbiyallâhu Zikri (Sabah-Akşam 7 kez)",
+      "title": "Hasbiyallâhu Zikri",
       "meaning": "Bana Allah yeter! O’ndan başka ilah yoktur. Ben yalnızca O’na tevekkül ettim; O, yüce Arş’ın Rabbidir.",
-      "sourceLabel": "Hısnü'l-Müslim | Ebû Dâvûd, Edeb 110 (Tevbe 129)"
+      "sourceLabel": "Hısnü'l-Müslim | Ebû Dâvûd, Edeb 110 (Tevbe 129)",
+      "repeatLabel": "Sabah ve akşam 7 kez"
     },
     {
       "id": 194,
@@ -1431,8 +1439,9 @@
     {
       "id": 195,
       "title": "\"Nebi (s.a.v) yatağına yatacağı zaman,ellerine üfler,Muavvizât’ı (Kul eûzu bi Rabbi’l-felak ve Kul eûzu bi Rabbi’n-nâs’ı) okuyarak iki elini vücuduna sürerdi.\"",
-      "meaning": "İhlâs, Felak ve Nâs sureleri (Yatarken avuçlara okunup üflenerek vücudun meshedilmesi, 3 kez)",
-      "sourceLabel": "Buhârî rivayet etmiştir • Sahih Hadis"
+      "meaning": "İhlâs, Felak ve Nâs sureleri (Yatarken avuçlara okunup üflenerek vücudun meshedilmesi)",
+      "sourceLabel": "Buhârî rivayet etmiştir • Sahih Hadis",
+      "repeatLabel": "Yatarken 3 kez"
     },
     {
       "id": 196,
@@ -1450,7 +1459,8 @@
       "id": 198,
       "title": "Size hizmetçiden daha hayırlı olan bir şeyden haber vereyim mi? Yatağınıza girdiğiniz zaman -veya istirahate çekildiğiniz zaman- otuz üç defa \"Subhânallah\", otuz üç defa \"Elhamdülillah\" ve otuz dört defa \"Allahu Ekber\" deyin. Bu sizin için bir hizmetçiden daha hayırlıdır",
       "meaning": "Uyku öncesi 33 Subhânallâh, 33 Elhamdülillâh, 34 Allâhu Ekber (Hz. Fâtıma Tesbihi)",
-      "sourceLabel": "Muttefekun aleyh • Sahih Hadis"
+      "sourceLabel": "Muttefekun aleyh • Sahih Hadis",
+      "repeatLabel": "33 Subhânallâh, 33 Elhamdülillâh, 34 Allâhu Ekber"
     },
     {
       "id": 199,
@@ -1679,7 +1689,8 @@
       "id": 236,
       "title": "Peş peşe söylenen bazı kelimeler vardır ki onları her farz namazın ardında söyleyen -ya da yapan- asla zarar etmez. Bunlar da, otuz üç defa tesbih (Subhânallah), otuz üç defa tahmîd (Elhamdülillah), otuz dört defa tekbir (Allahu Ekber) zikirlerini söylemektir",
       "meaning": "Her farz namazın ardından 33 tesbih (Subhânallâh), 33 tahmid (Elhamdülillâh), 34 tekbir (Allâhu Ekber)",
-      "sourceLabel": "Müslim rivayet etmiştir • Sahih Hadis"
+      "sourceLabel": "Müslim rivayet etmiştir • Sahih Hadis",
+      "repeatLabel": "Her farz namazdan sonra 33 Subhânallâh, 33 Elhamdülillâh, 34 Allâhu Ekber"
     },
     {
       "id": 237,
@@ -1745,7 +1756,8 @@
       "id": 247,
       "title": "Rasûlullah (s.a.v) gece namaz kılmak için kalktığında tekbir alır ve (tekbir alır almaz) şöyle (dua e)derdi: «Subhâneke, Allahumme ve bi hamdike ve tebâreke's muke ve teâlâ cedduke ve lâ ilâhe ğayruke» (Allah’ım! Seni tesbîh ve sana hamd ederim. İsmin mübârek, şânın yücedir. Senden başka ibâdete lâyık hiçbir ilah yoktur)",
       "meaning": "Sübhâneke duası, 3× Lâ ilâhe illallâh, 3× Allâhu Ekber kebîrâ ve şeytanın vesvesesinden Allah’a sığınma (Eûzü)",
-      "sourceLabel": "İbn Mâce rivayet etmiştir - Nesâî rivayet etmiştir - Ebû Dâvûd rivayet etmiştir - Ahmed rivayet etmiştir • Sahih Hadis"
+      "sourceLabel": "İbn Mâce rivayet etmiştir - Nesâî rivayet etmiştir - Ebû Dâvûd rivayet etmiştir - Ahmed rivayet etmiştir • Sahih Hadis",
+      "repeatLabel": "3 kez Lâ ilâhe illallâh, 3 kez Allâhu Ekber kebîrâ"
     },
     {
       "id": 248,
@@ -1806,13 +1818,15 @@
       "id": 257,
       "title": "Allah'ım! Sen Selam'sın. Selamet de sendendir. Ey celâl ve ikram sahibi! Sen münezzehsin, sen yücesin",
       "meaning": "Estağfirullah (3×) — Allah’ım! Sen Selâm’sın, selâmet de Sendendir. Ey celâl ve ikram sahibi, Sen ne yücesin!",
-      "sourceLabel": "Müslim rivayet etmiştir • Sahih Hadis"
+      "sourceLabel": "Müslim rivayet etmiştir • Sahih Hadis",
+      "repeatLabel": "3 kez Estağfirullâh"
     },
     {
       "id": 258,
       "title": "Kim, her namazın ardından otuz üç defa Allah’ı tesbih eder,  eder, otuz üç defa Allah’a hamt eder, otuz üç defa Allah’ı tekbir ederse, bu toplamda doksan dokuz olur. Yüze tamamlamak için de, Lâ ilâhe illallahu vahdehû lâ şerîke leh, lehu’l-mulku ve lehu’l-hamdu ve huve alâ kulli şey’in kadîr. (Allah'tan başka hak ilâh yoktur. O tektir ve hiçbir ortağı yoktur. Mülk O'nundur ve hamt O'nadır. O'nun her şeye gücü yeter) derse, günahları denizlerin köpüğü kadar çok olsa bile bağışlanır",
       "meaning": "Her namazdan sonra 33 Subhânallâh, 33 Elhamdülillâh, 33 Allâhu Ekber ve 100’ü tamamlamak için Tevhid zikri",
-      "sourceLabel": "Müslim rivayet etmiştir • Sahih Hadis"
+      "sourceLabel": "Müslim rivayet etmiştir • Sahih Hadis",
+      "repeatLabel": "Her namazdan sonra 33 Subhânallâh, 33 Elhamdülillâh, 33 Allâhu Ekber + Tevhid (100)"
     },
     {
       "id": 259,
@@ -1888,9 +1902,10 @@
     },
     {
       "id": 271,
-      "title": "Vitir Namazından Sonra Okunan Zikir (3 kez)",
+      "title": "Vitir Namazından Sonra Okunan Zikir",
       "meaning": "Mülkün tek sahibi ve her türlü noksandan münezzeh olan Kuddûs Allah’ı tesbih ederim.",
-      "sourceLabel": "Hısnü'l-Müslim | Ebû Dâvûd, Vitir 5; Nesâî"
+      "sourceLabel": "Hısnü'l-Müslim | Ebû Dâvûd, Vitir 5; Nesâî",
+      "repeatLabel": "3 kez"
     },
     {
       "id": 272,
@@ -1963,7 +1978,8 @@
       "id": 283,
       "title": "Yâ Rasûlallah, mallar helak oldu, yollar kesildi. Allah'a dua et de bizlere yağmur ihsan etsin",
       "meaning": "Allah’ım bize yağmur ver! (3 kez) — Allah’ım etrafımıza yağdır, üzerimize değil. Allah’ım tepelere, bayırlara, vadi içlerine ve ağaçların bittiği yerlere yağdır!",
-      "sourceLabel": "Muttefekun aleyh • Sahih Hadis"
+      "sourceLabel": "Muttefekun aleyh • Sahih Hadis",
+      "repeatLabel": "3 kez"
     },
     {
       "id": 284,
@@ -1981,7 +1997,8 @@
       "id": 286,
       "title": "Ali b. Ebû Tâlib’e, binsin diye hayvanını getirdikleri zaman ayağını üzengiye koyunca ‘Bismillah’ dedi.",
       "meaning": "Bismillâh — Bunu hizmetimize verene hamd olsun; yoksa güç yetiremezdik, şüphesiz Rabbimize döneceğiz — Elhamdülillah (3×) — Allâhu Ekber (3×) — Seni tenzih ederim, ben nefsime zulmettim, beni bağışla; Senden başka günahları bağışlayacak yoktur!",
-      "sourceLabel": "Tirmizî rivayet etmiştir - Ebû Dâvûd rivayet etmiştir - Ahmed rivayet etmiştir • Sahih Hadis"
+      "sourceLabel": "Tirmizî rivayet etmiştir - Ebû Dâvûd rivayet etmiştir - Ahmed rivayet etmiştir • Sahih Hadis",
+      "repeatLabel": "3 kez Elhamdülillâh, 3 kez Allâhu Ekber"
     },
     {
       "id": 287,
@@ -2011,7 +2028,8 @@
       "id": 291,
       "title": "Rasûlullah (s.a.v) yolculuğa çıkarken hayvanı üzerine binip iyice yerleşince üç kere tekbir getirir sonra da şöyle dua ederdi: \"Bunu bizim hizmetimize vereni tesbih ve takdis ederiz; yoksa biz buna güç yetiremezdik. Biz şüphesiz Rabbimize döneceğiz...\"",
       "meaning": "Allâhu Ekber (3×) — Bunu hizmetimize vereni tesbih ederiz; yoksa güç yetiremezdik ve Rabbimize döneceğiz. Allah’ım! Bu yolculuğumuzda senden iyilik, takva ve razı olacağın amel dileriz. Yolculuğumuzu kolaylaştır ve mesafesini kısalt. Seferde yardımcı, ailemizde vekil Sensin. Yolculuğun zorluğundan, kötü manzaradan ve dönüşte mal, aile ve çocukta kötülük görmekten Sana sığınırım. (Dönüşte: \"Dönen, tövbe eden, kulluk eden ve Rabbimize hamd edenleriz\" eklenir.)",
-      "sourceLabel": "Müslim rivayet etmiştir • Sahih Hadis"
+      "sourceLabel": "Müslim rivayet etmiştir • Sahih Hadis",
+      "repeatLabel": "3 kez Allâhu Ekber"
     },
     {
       "id": 292,
@@ -2035,7 +2053,8 @@
       "id": 295,
       "title": "''Allah'ım saçını (kazıtarak) tıraş edenlere rahmet et diye dua etti.Sahabiler: Ey Allah'ın Rasulü! Kısaltanlara da (Allah'ın rahmetini dile) dediler. Allah'ım saçını tıraş edenlere rahmet et diye dua etti.Sahabiler: Ey Allah'ın Rasulü! Kısaltanlara da (Allah'ın rahmetini dile) dediler. Allah'ım saçını tıraş edenlere rahmet et diye dua etti.Sahabiler: Ey Allah'ın Rasulü! Kısaltanlara da (Allah'ın rahmetini dile) dediler. (Bunun üzerine Rasulullah (s.a.v):) Saçlarını kısaltanlara da Allah rahmet eylesin buyurdu.''",
       "meaning": "Allah’ım! (Hac/umrede) başını kazıtanlara merhamet et! (3×) — Kısaltanlara da!",
-      "sourceLabel": "Muttefekun Aleyh • Sahih Hadis"
+      "sourceLabel": "Muttefekun Aleyh • Sahih Hadis",
+      "repeatLabel": "3 kez"
     },
     {
       "id": 296,
@@ -2191,7 +2210,8 @@
       "id": 321,
       "title": "Bu Hinzib denilen Şey­tan'dır. Onu hissettiğin an ondan Allah’a sığın ve sol tarafına üç defa tükür",
       "meaning": "Namazda vesvese (Hinzib) hissedildiğinde Allah’a sığınmak ve sol tarafa hafifçe üç kez üflemek",
-      "sourceLabel": "Müslim rivayet etmiştir • Sahih Hadis"
+      "sourceLabel": "Müslim rivayet etmiştir • Sahih Hadis",
+      "repeatLabel": "3 kez"
     },
     {
       "id": 322,
@@ -2269,7 +2289,8 @@
       "id": 334,
       "title": "Elini, vücudunda ağrıyan yerin üzerine koy ve yedi kere şöyle dua et: Bismillah. Bedenimde çekmekte olduğum ve çekindiğim şu hastalığın şerrinden Allah'ın izzet ve kudretine sığınıyorum",
       "meaning": "Bismillâh (3×) — Bedenimde hissettiğim ve sakındığım hastalığın şerrinden Allah’a ve kudretine sığınırım (7×).",
-      "sourceLabel": "Müslim rivayet etmiştir • Sahih Hadis"
+      "sourceLabel": "Müslim rivayet etmiştir • Sahih Hadis",
+      "repeatLabel": "3 kez Bismillâh, 7 kez dua"
     },
     {
       "id": 335,
@@ -2303,9 +2324,10 @@
     },
     {
       "id": 340,
-      "title": "Hastaya Şifa Duası (7 kez)",
+      "title": "Hastaya Şifa Duası",
       "meaning": "Yüce Arş’ın Rabbi olan Azîm Allah’tan sana şifa vermesini dilerim.",
-      "sourceLabel": "Hısnü'l-Müslim | Ebû Dâvûd, Cenâiz 8; Tirmizî, Tıb 32"
+      "sourceLabel": "Hısnü'l-Müslim | Ebû Dâvûd, Cenâiz 8; Tirmizî, Tıb 32",
+      "repeatLabel": "7 kez"
     },
     {
       "id": 341,
@@ -2564,8 +2586,9 @@
     {
       "id": 383,
       "title": "‘Sizden biri, her gün bin sevap kazanmaktan aciz mi kalır?’",
-      "meaning": "Subhânallâh (Günde 100 kez tesbih)",
-      "sourceLabel": "Müslim rivayet etmiştir • Sahih Hadis"
+      "meaning": "Subhânallâh",
+      "sourceLabel": "Müslim rivayet etmiştir • Sahih Hadis",
+      "repeatLabel": "Günde 100 kez"
     },
     {
       "id": 384,
@@ -2688,14 +2711,16 @@
     {
       "id": 402,
       "title": "Kim, bir günde yüz defa: Subhânallâhi ve bi-hamdihî (Allah'a hamt ederek O'nu tüm noksanlıklardan tenzih ederim) derse, günahları deniz köpüğü kadar bile olsa bağışlanır",
-      "meaning": "Subhânallâhi ve bi-hamdihî (Günde 100 kez)",
-      "sourceLabel": "Muttefekun aleyh • Sahih Hadis"
+      "meaning": "Subhânallâhi ve bi-hamdihî",
+      "sourceLabel": "Muttefekun aleyh • Sahih Hadis",
+      "repeatLabel": "Günde 100 kez"
     },
     {
       "id": 403,
       "title": "Her kim on kere",
-      "meaning": "Allah’tan başka hak ilah yoktur; O tektir, ortağı yoktur. Mülk O’nundur, hamd O’nadır ve O her şeye kadirdir. (10 kez)",
-      "sourceLabel": "Muttefekun aleyh • Sahih Hadis"
+      "meaning": "Allah’tan başka hak ilah yoktur; O tektir, ortağı yoktur. Mülk O’nundur, hamd O’nadır ve O her şeye kadirdir.",
+      "sourceLabel": "Muttefekun aleyh • Sahih Hadis",
+      "repeatLabel": "10 kez"
     },
     {
       "id": 404,
@@ -2771,8 +2796,9 @@
     {
       "id": 415,
       "title": "Rasûlullah (s.a.v) her gece yatağına yatacağı zaman, avuçlarını birleştirir üfler, sonra ellerine \"Kul huvallâhu ahad\", \"Kul eûzü bi-rabbi’l-felak\" ve \"Kul eûzü bi-rabbi’n-nâs\" surelerini",
-      "meaning": "Yatarken İhlâs, Felak ve Nâs surelerini avuçlara okuyup vücuda sürmek (3 kez)",
-      "sourceLabel": "Buhârî rivayet etmiştir • Sahih Hadis"
+      "meaning": "Yatarken İhlâs, Felak ve Nâs surelerini avuçlara okuyup vücuda sürmek",
+      "sourceLabel": "Buhârî rivayet etmiştir • Sahih Hadis",
+      "repeatLabel": "Yatarken 3 kez"
     },
     {
       "id": 416,

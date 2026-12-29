@@ -1,7 +1,7 @@
 {
   "version": "1.0.3",
-  "updatedAt": "2026-12-23T11:35:51.9185696+00:00",
-  "contentHash": "8fdaed6d971ceabc2d4d2d5a4a4a13bca8f11b4946af88cb02d803ad2929b789",
+  "updatedAt": "2026-12-28T22:37:45.899627Z",
+  "contentHash": "ff8ceeae5693948f82231a38bf54e8082f8b104b4d53d333cfc94c19641b1ca3",
   "translations": [
     {
       "id": "tr",
@@ -15,7 +15,8 @@
       "hadithCount": 2150,
       "version": "1.0.2",
       "contentHash": "3121e42d4dbbd51ddba898f94de7e0e857ba6d299acda53b1f02d54f6dd76e47",
-      "file": "translations/tr.json"
+      "file": "translations/tr.json",
+      "sizeBytes": 5237550
     },
     {
       "id": "en",
@@ -29,7 +30,8 @@
       "hadithCount": 2328,
       "version": "1.0.0",
       "contentHash": "91f8cbfae9cdb4ba1ceeb4ea085c715beddb0ae29ef85047542fe25991018722",
-      "file": "translations/en.json"
+      "file": "translations/en.json",
+      "sizeBytes": 5631950
     },
     {
       "id": "fr",
@@ -43,7 +45,8 @@
       "hadithCount": 1790,
       "version": "1.0.0",
       "contentHash": "1eea62dd8df5cbf32e45cef3905bf678abc1e6820b66ff354a3ea1ec0537f3dc",
-      "file": "translations/fr.json"
+      "file": "translations/fr.json",
+      "sizeBytes": 4655810
     },
     {
       "id": "es",
@@ -57,7 +60,8 @@
       "hadithCount": 1966,
       "version": "1.0.0",
       "contentHash": "9f900e4d6cb05f2e9c80c1c4fb93e303a82c8ee8d9ef54cdd7d7de7281a15c1a",
-      "file": "translations/es.json"
+      "file": "translations/es.json",
+      "sizeBytes": 4786792
     },
     {
       "id": "pt",
@@ -71,7 +75,8 @@
       "hadithCount": 1382,
       "version": "1.0.0",
       "contentHash": "6aece195789affd594b976d3ff73e9900344fce2bef57a73b342170b6b366889",
-      "file": "translations/pt.json"
+      "file": "translations/pt.json",
+      "sizeBytes": 3449504
     },
     {
       "id": "de",
@@ -85,7 +90,8 @@
       "hadithCount": 622,
       "version": "1.0.0",
       "contentHash": "a7530d2206a78c558e81bd6521974af246e24d5f9c0580b5a97315384965fb88",
-      "file": "translations/de.json"
+      "file": "translations/de.json",
+      "sizeBytes": 1875638
     },
     {
       "id": "ro",
@@ -99,7 +105,8 @@
       "hadithCount": 768,
       "version": "1.0.0",
       "contentHash": "dafe691dde06f312ed798cf96c811b5527e430ae856afe487ee2d99094e84587",
-      "file": "translations/ro.json"
+      "file": "translations/ro.json",
+      "sizeBytes": 2357415
     },
     {
       "id": "nl",
@@ -113,7 +120,8 @@
       "hadithCount": 842,
       "version": "1.0.0",
       "contentHash": "f8bf209265db94415159be58c1c663e4fadcd1ff96534f61ef0c79a1b25ef728",
-      "file": "translations/nl.json"
+      "file": "translations/nl.json",
+      "sizeBytes": 2400022
     },
     {
       "id": "sv",
@@ -127,7 +135,8 @@
       "hadithCount": 633,
       "version": "1.0.0",
       "contentHash": "94d49b63b30ef06fe9a0c6018f7c4aedc39343cf8d175e7be3c431f0747c8636",
-      "file": "translations/sv.json"
+      "file": "translations/sv.json",
+      "sizeBytes": 1566364
     },
     {
       "id": "az",
@@ -141,7 +150,8 @@
       "hadithCount": 475,
       "version": "1.0.0",
       "contentHash": "1b500911f80c067c4f68f78a6a16e02d1e5001e49a35e63cd9030c8b593f86d7",
-      "file": "translations/az.json"
+      "file": "translations/az.json",
+      "sizeBytes": 1334842
     },
     {
       "id": "ka",
@@ -155,7 +165,8 @@
       "hadithCount": 841,
       "version": "1.0.0",
       "contentHash": "f3f7e75d139f0ec6797e30d29848f609b133761c7cda4b86b05db1993612ae91",
-      "file": "translations/ka.json"
+      "file": "translations/ka.json",
+      "sizeBytes": 5312322
     },
     {
       "id": "mk",
@@ -169,7 +180,8 @@
       "hadithCount": 841,
       "version": "1.0.0",
       "contentHash": "83ca253fe556c0f5d83c2b4c8f2423dc3c9763f0e0eceb5a7ecaf38ee85a7c1a",
-      "file": "translations/mk.json"
+      "file": "translations/mk.json",
+      "sizeBytes": 3589809
     },
     {
       "id": "sq",
@@ -183,7 +195,8 @@
       "hadithCount": 735,
       "version": "1.0.0",
       "contentHash": "bfdc9591ec0f58285ad094042c5404693ceba2aab041081f0883a8cf005acf65",
-      "file": "translations/sq.json"
+      "file": "translations/sq.json",
+      "sizeBytes": 1979748
     },
     {
       "id": "bs",
@@ -197,7 +210,8 @@
       "hadithCount": 2326,
       "version": "1.0.0",
       "contentHash": "630f42db0126980bafc0c71a55f75c870d2fdeac3a676ce4574f20581c0594d8",
-      "file": "translations/bs.json"
+      "file": "translations/bs.json",
+      "sizeBytes": 5142780
     },
     {
       "id": "sr",
@@ -211,7 +225,8 @@
       "hadithCount": 841,
       "version": "1.0.0",
       "contentHash": "e89ec67ca5391535b015b4574f462567cafd4dad8645aa42ab9c2ffa463d50d8",
-      "file": "translations/sr.json"
+      "file": "translations/sr.json",
+      "sizeBytes": 3387052
     },
     {
       "id": "lt",
@@ -225,7 +240,8 @@
       "hadithCount": 548,
       "version": "1.0.0",
       "contentHash": "3b0891501d1b43546586126690d463c66e70ba86f8a0010bc7e59f0fb235526c",
-      "file": "translations/lt.json"
+      "file": "translations/lt.json",
+      "sizeBytes": 1338515
     },
     {
       "id": "uz",
@@ -239,7 +255,8 @@
       "hadithCount": 420,
       "version": "1.0.0",
       "contentHash": "f879e668bc608f32c45b4f2e2c853bf5917695cf22b3312e30439de13168bff1",
-      "file": "translations/uz.json"
+      "file": "translations/uz.json",
+      "sizeBytes": 1583275
     },
     {
       "id": "tg",
@@ -253,7 +270,8 @@
       "hadithCount": 723,
       "version": "1.0.0",
       "contentHash": "15945a53be389898b7b5c191ee03cc85623fc9cc7acdaf6e38b2b9012a952f33",
-      "file": "translations/tg.json"
+      "file": "translations/tg.json",
+      "sizeBytes": 2925411
     },
     {
       "id": "ky",
@@ -267,7 +285,8 @@
       "hadithCount": 517,
       "version": "1.0.0",
       "contentHash": "2efc63a9319e3b8379d6aa7fcc46a3e0e446e006cfc2c8c162cd9db336effa64",
-      "file": "translations/ky.json"
+      "file": "translations/ky.json",
+      "sizeBytes": 2219445
     },
     {
       "id": "id",
@@ -281,7 +300,8 @@
       "hadithCount": 2260,
       "version": "1.0.0",
       "contentHash": "0d4d633cd096818f268d3743dd30234370931ce8b4ef5ce35b8f5b3a08fc93c1",
-      "file": "translations/id.json"
+      "file": "translations/id.json",
+      "sizeBytes": 5613984
     },
     {
       "id": "tl",
@@ -295,7 +315,8 @@
       "hadithCount": 1949,
       "version": "1.0.0",
       "contentHash": "ee9f98410e5fbc47cfa402333967b182d7d9c1392763758948cb8e1a14b92133",
-      "file": "translations/tl.json"
+      "file": "translations/tl.json",
+      "sizeBytes": 5581163
     },
     {
       "id": "zh",
@@ -309,7 +330,8 @@
       "hadithCount": 2256,
       "version": "1.0.0",
       "contentHash": "19cce2e2479723b2678116c5eb6cc509a889324917b9716db2afad92629c6455",
-      "file": "translations/zh.json"
+      "file": "translations/zh.json",
+      "sizeBytes": 3166362
     },
     {
       "id": "ug",
@@ -323,7 +345,8 @@
       "hadithCount": 1096,
       "version": "1.0.0",
       "contentHash": "9683391f744e8f75d7087cbb12e9786ec71f58bb8f1e1a41f7a337f0245a067b",
-      "file": "translations/ug.json"
+      "file": "translations/ug.json",
+      "sizeBytes": 4130623
     },
     {
       "id": "ja",
@@ -337,7 +360,8 @@
       "hadithCount": 281,
       "version": "1.0.0",
       "contentHash": "1c8839b346249ed37b3177877c48b3c84047fc42e9a7d19aceef4f1e80ffc9fc",
-      "file": "translations/ja.json"
+      "file": "translations/ja.json",
+      "sizeBytes": 877440
     },
     {
       "id": "vi",
@@ -351,7 +375,8 @@
       "hadithCount": 1203,
       "version": "1.0.0",
       "contentHash": "14340dc978f0e68187fe575e6c9c533436cec0480c8bc1e262949e15aae6534c",
-      "file": "translations/vi.json"
+      "file": "translations/vi.json",
+      "sizeBytes": 3557508
     },
     {
       "id": "th",
@@ -365,7 +390,8 @@
       "hadithCount": 846,
       "version": "1.0.0",
       "contentHash": "774cd4b4c24c11cddaad1f2231f795701d95c39fbc21b19c2a950d5d860d3fdc",
-      "file": "translations/th.json"
+      "file": "translations/th.json",
+      "sizeBytes": 5462887
     },
     {
       "id": "km",
@@ -379,7 +405,8 @@
       "hadithCount": 841,
       "version": "1.0.0",
       "contentHash": "d240edcbf5a562d02501d741ea6a7f92e39130e0aca980ac4f8b60e6a5651af6",
-      "file": "translations/km.json"
+      "file": "translations/km.json",
+      "sizeBytes": 5502385
     },
     {
       "id": "fa",
@@ -393,7 +420,8 @@
       "hadithCount": 2275,
       "version": "1.0.0",
       "contentHash": "2db392d1c1efdb3f8f2619de43df1795b37db7aa11a51234b9518f684c6d49ee",
-      "file": "translations/fa.json"
+      "file": "translations/fa.json",
+      "sizeBytes": 8215751
     },
     {
       "id": "ku",
@@ -407,7 +435,8 @@
       "hadithCount": 1938,
       "version": "1.0.0",
       "contentHash": "d81976fe0b6596077b30e99f5ed9d57983eed29882261bbb8224e5ab8fa014c5",
-      "file": "translations/ku.json"
+      "file": "translations/ku.json",
+      "sizeBytes": 7257600
     },
     {
       "id": "ps",
@@ -421,7 +450,8 @@
       "hadithCount": 795,
       "version": "1.0.0",
       "contentHash": "85cf9350e58a17e02ef85fd6579095a71dbb966dbaa82580f7aad6814d7922b8",
-      "file": "translations/ps.json"
+      "file": "translations/ps.json",
+      "sizeBytes": 2968544
     },
     {
       "id": "ur",
@@ -435,7 +465,8 @@
       "hadithCount": 2220,
       "version": "1.0.0",
       "contentHash": "c592e5bf5970fb0df574938fdaf899bfb9a37afcb67d777a7940244b00d4dbc5",
-      "file": "translations/ur.json"
+      "file": "translations/ur.json",
+      "sizeBytes": 7700583
     },
     {
       "id": "hi",
@@ -449,7 +480,8 @@
       "hadithCount": 2314,
       "version": "1.0.0",
       "contentHash": "2a9aae6d312793ca7ba0e11dcd36f09d76c8a7c5287b353273f628503ad650ab",
-      "file": "translations/hi.json"
+      "file": "translations/hi.json",
+      "sizeBytes": 9590600
     },
     {
       "id": "bn",
@@ -463,7 +495,8 @@
       "hadithCount": 1925,
       "version": "1.0.0",
       "contentHash": "982ddf3b9d19f00ec75c2702838b055d989a0cf6a08e24e748c9a27f6d97dc07",
-      "file": "translations/bn.json"
+      "file": "translations/bn.json",
+      "sizeBytes": 10361597
     },
     {
       "id": "te",
@@ -477,7 +510,8 @@
       "hadithCount": 854,
       "version": "1.0.0",
       "contentHash": "4c8b815e4b0abb2b0f012f6f6d7c6d910527294dd6a76de536d6ca49bc67bb15",
-      "file": "translations/te.json"
+      "file": "translations/te.json",
+      "sizeBytes": 6434853
     },
     {
       "id": "gu",
@@ -491,7 +525,8 @@
       "hadithCount": 842,
       "version": "1.0.0",
       "contentHash": "89d93683dead5a4d631f3f4be83704e20a0c4683a5c4b098082491dd48a1576a",
-      "file": "translations/gu.json"
+      "file": "translations/gu.json",
+      "sizeBytes": 4920702
     },
     {
       "id": "ml",
@@ -505,7 +540,8 @@
       "hadithCount": 920,
       "version": "1.0.0",
       "contentHash": "18b15c4e8e396e648a7dd7426c8c0fa313292f3ddf787ed77a5cbaf02cc7a46e",
-      "file": "translations/ml.json"
+      "file": "translations/ml.json",
+      "sizeBytes": 6270048
     },
     {
       "id": "kn",
@@ -519,7 +555,8 @@
       "hadithCount": 842,
       "version": "1.0.0",
       "contentHash": "791c5c03b6ce6cc15c86408deb63213595bfbd352ce169ba853941eb214a1c08",
-      "file": "translations/kn.json"
+      "file": "translations/kn.json",
+      "sizeBytes": 5738138
     },
     {
       "id": "as",
@@ -533,7 +570,8 @@
       "hadithCount": 851,
       "version": "1.0.0",
       "contentHash": "87eff7f0d5d069209e68ff1ecd21e8a1b20ea00c420951bcf1165057207e8b62",
-      "file": "translations/as.json"
+      "file": "translations/as.json",
+      "sizeBytes": 5247071
     },
     {
       "id": "pa",
@@ -547,7 +585,8 @@
       "hadithCount": 841,
       "version": "1.0.0",
       "contentHash": "cf80ed52c48c35e13c5637851cea5b5c632a95e9dd0ac56f6948aabc55d0f52c",
-      "file": "translations/pa.json"
+      "file": "translations/pa.json",
+      "sizeBytes": 4652019
     },
     {
       "id": "ta",
@@ -561,7 +600,8 @@
       "hadithCount": 737,
       "version": "1.0.0",
       "contentHash": "63d8c137125fe65236f995603d9b2b69a5547b52241f134805cb0a12e26d2eb5",
-      "file": "translations/ta.json"
+      "file": "translations/ta.json",
+      "sizeBytes": 5169593
     },
     {
       "id": "si",
@@ -575,7 +615,8 @@
       "hadithCount": 1318,
       "version": "1.0.0",
       "contentHash": "1f171b979962895b4fb61c79a7d196a2b2ae28a4685e335b228c179efbd7e5ae",
-      "file": "translations/si.json"
+      "file": "translations/si.json",
+      "sizeBytes": 7590895
     },
     {
       "id": "sw",
@@ -589,7 +630,8 @@
       "hadithCount": 919,
       "version": "1.0.0",
       "contentHash": "27c3cac462aa14e17d212c26cfde228a65a1c5e61d4175087bf3274f2cc86b78",
-      "file": "translations/sw.json"
+      "file": "translations/sw.json",
+      "sizeBytes": 2346867
     },
     {
       "id": "so",
@@ -603,7 +645,8 @@
       "hadithCount": 365,
       "version": "1.0.0",
       "contentHash": "7ea65a4a2f117cbd21e0580dcdd0f114be907f7c1ea0f167c40e3295498b5f00",
-      "file": "translations/so.json"
+      "file": "translations/so.json",
+      "sizeBytes": 843530
     },
     {
       "id": "am",
@@ -617,7 +660,8 @@
       "hadithCount": 779,
       "version": "1.0.0",
       "contentHash": "4c149171976f32a1dbf80ad38345d2414eda0b72127256668b86b9a68b735d44",
-      "file": "translations/am.json"
+      "file": "translations/am.json",
+      "sizeBytes": 3227192
     },
     {
       "id": "yo",
@@ -631,7 +675,8 @@
       "hadithCount": 406,
       "version": "1.0.0",
       "contentHash": "744ae1c841b3f26a6df988e73702ce05552f15be8dee30ed0c5c01fed8e0e559",
-      "file": "translations/yo.json"
+      "file": "translations/yo.json",
+      "sizeBytes": 1122856
     },
     {
       "id": "ha",
@@ -645,7 +690,8 @@
       "hadithCount": 1753,
       "version": "1.0.0",
       "contentHash": "60c57d28b0dfb6a000289be5f3acc1ee308eac396de53865448dd9fa5337fc79",
-      "file": "translations/ha.json"
+      "file": "translations/ha.json",
+      "sizeBytes": 3459793
     },
     {
       "id": "om",
@@ -659,7 +705,8 @@
       "hadithCount": 567,
       "version": "1.0.0",
       "contentHash": "ed22797042f5823be13fe391df5dd3410d3fc7683e13a25de4f0100252abe39d",
-      "file": "translations/om.json"
+      "file": "translations/om.json",
+      "sizeBytes": 1536620
     },
     {
       "id": "rw",
@@ -673,7 +720,8 @@
       "hadithCount": 562,
       "version": "1.0.0",
       "contentHash": "06c972b9b2b333ac82965b32709da3c6226a1b419fde60cfbb2d74b02ad896f0",
-      "file": "translations/rw.json"
+      "file": "translations/rw.json",
+      "sizeBytes": 1475387
     },
     {
       "id": "rn",
@@ -687,7 +735,8 @@
       "hadithCount": 185,
       "version": "1.0.0",
       "contentHash": "97475570eee74615b2454d9a24be0a995c8db50c0d5645098ac5bb7ab701bc48",
-      "file": "translations/rn.json"
+      "file": "translations/rn.json",
+      "sizeBytes": 618104
     },
     {
       "id": "mos",
@@ -701,7 +750,8 @@
       "hadithCount": 723,
       "version": "1.0.0",
       "contentHash": "3b60a6b50d64765c52144469a8add1ea4d9c99d94805a400c793629ac8c25958",
-      "file": "translations/mos.json"
+      "file": "translations/mos.json",
+      "sizeBytes": 2087773
     },
     {
       "id": "ak",
@@ -715,7 +765,8 @@
       "hadithCount": 73,
       "version": "1.0.0",
       "contentHash": "24617fc88ccc8418ff52b75efbd48960065759b4c797543430ecf02762be2d52",
-      "file": "translations/ak.json"
+      "file": "translations/ak.json",
+      "sizeBytes": 171379
     },
     {
       "id": "ff",
@@ -729,7 +780,8 @@
       "hadithCount": 182,
       "version": "1.0.0",
       "contentHash": "952b1408c67d1fa727c0c4364205475e2c365d8b1bb723d39afb38f213730e0b",
-      "file": "translations/ff.json"
+      "file": "translations/ff.json",
+      "sizeBytes": 366340
     },
     {
       "id": "ln",
@@ -743,7 +795,9 @@
       "hadithCount": 127,
       "version": "1.0.0",
       "contentHash": "2dcf0398f7910f44934e7bee463e308f9328de337bec84d2caac5ee57b40d469",
-      "file": "translations/ln.json"
+      "file": "translations/ln.json",
+      "sizeBytes": 306921
     }
-  ]
+  ],
+  "coreSizeBytes": 3238581
 }

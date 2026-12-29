@@ -2,9 +2,9 @@
   "id": "en",
   "language": "en",
   "title": "English (Duas & Adhkar)",
-  "version": "1.0.0",
-  "updatedAt": "2026-12-27T21:59:00.296Z",
-  "contentHash": "72a1980e83288fc81dcb3273e128de77dbd9e7fcedd1610b56684acffa1bce90",
+  "version": "1.0.1",
+  "updatedAt": "2026-12-28T22:37:45.899627Z",
+  "contentHash": "cb3f3a872efb831869a1a2494239403e1c966065aefa60a37dfff18b99c9d90c",
   "duaCount": 436,
   "categories": [
     {
@@ -670,7 +670,8 @@
       "id": 98,
       "title": "Quranic Dhikr — At-Tawbah 9:129",
       "meaning": "But if they turn away, [O Muḥammad], say, \"Sufficient for me is Allāh; there is no deity except Him. On Him I have relied, and He is the Lord of the Great Throne.\"",
-      "sourceLabel": "At-Tawbah 9:129"
+      "sourceLabel": "At-Tawbah 9:129",
+      "repeatLabel": "7 times morning & evening"
     },
     {
       "id": 99,
@@ -1186,31 +1187,36 @@
       "id": 184,
       "title": "I said four words three times after I had left you; if they were to be weighed against what you have been saying since morning, they would outweigh them",
       "meaning": "I said four words three times after I had left you; if they were to be weighed against what you have been saying since morning, they would outweigh them: Subhānallāh wa bihamdih, ‘adada khalqih, wa rida nafsih, a zinata ‘arshih, wa midāda kalimātih (Glory be to Allah and all praise is due to Him by the number of His creation, by His own pleasure, by the weight of His Throne, and by the ink of His words.).",
-      "sourceLabel": "Narrated by Muslim • Authentic"
+      "sourceLabel": "Narrated by Muslim • Authentic",
+      "repeatLabel": "3 times"
     },
     {
       "id": 185,
       "title": "{Say: \"He is Allah, the One\"} and Al-Mu'awwidhatān (Surat al-Falaq and Surat an-Nās) thrice in the evening and the morning, they will grant you protection from everything",
       "meaning": "} and Al-Mu'awwidhatān (Surat al-Falaq and Surat an-Nās) thrice in the evening and the morning, they will grant you protection from everything.",
-      "sourceLabel": "Narrated by Abu Dāwūd, At-Tirmidhi, and An-Nasā’i • Authentic"
+      "sourceLabel": "Narrated by Abu Dāwūd, At-Tirmidhi, and An-Nasā’i • Authentic",
+      "repeatLabel": "3 times morning & evening"
     },
     {
       "id": 186,
       "title": "Whoever says three times: 'In the name of Allah, with Whose name nothing in the earth or the heaven can cause harm, and He is the All-Hearing, the All-Knowing' will not suffer sudden affliction until the morning",
       "meaning": "Whoever says three times: 'In the name of Allah, with Whose name nothing in the earth or the heaven can cause harm, and He is the All-Hearing, the All-Knowing' will not suffer sudden affliction until the morning; and whoever says it in the morning three times will not suffer sudden affliction until the evening.",
-      "sourceLabel": "Narrated by Abu Dāwūd, At-Tirmidhi, and An-Nasā’i in Al-Kubra and by Ibn Mājah and Ahmad • Authentic"
+      "sourceLabel": "Narrated by Abu Dāwūd, At-Tirmidhi, and An-Nasā’i in Al-Kubra and by Ibn Mājah and Ahmad • Authentic",
+      "repeatLabel": "3 times morning & evening"
     },
     {
       "id": 187,
       "title": "Whoever says a hundred times in a day: \"La ilāha illallāhu wahdahu la sharīka lah, lahu al-mulku wa lahu al-hamdu wa huwa ‘ala kulli shay’in qadīr\" (There is no god but Allah. He is One, and He has no partner with Him; to Him belong the sovereignty and praise, and He is competent over all things)",
       "meaning": "(There is no god but Allah. He is One, and He has no partner with Him; to Him belong the sovereignty and praise, and He is competent over all things); he will have a reward equivalent to that of emancipating ten slaves; a hundred good deeds will be added to his record; a hundred of his sins will be erased; and he will be shielded against the devil on that day till the evening; and no one will exceed him in doing good deeds except someone who says more than that.",
-      "sourceLabel": "Agreed upon • Authentic"
+      "sourceLabel": "Agreed upon • Authentic",
+      "repeatLabel": "100 times a day"
     },
     {
       "id": 188,
-      "title": "Supplication for Health and Refuge from Disbelief & Poverty (3x Morning & Evening)",
+      "title": "Supplication for Health and Refuge from Disbelief & Poverty",
       "meaning": "O Allah, grant health to my body. O Allah, grant health to my hearing. O Allah, grant health to my sight. None has the right to be worshipped except You. O Allah, I seek refuge in You from disbelief and poverty, and I seek refuge in You from the punishment of the grave. None has the right to be worshipped except You.",
-      "sourceLabel": "Hisn al-Muslim | Abu Dawud, Adab 110; Ahmad"
+      "sourceLabel": "Hisn al-Muslim | Abu Dawud, Adab 110; Ahmad",
+      "repeatLabel": "3 times morning & evening"
     },
     {
       "id": 189,
@@ -1220,9 +1226,10 @@
     },
     {
       "id": 190,
-      "title": "Testimony of Tawhid Before Allah and His Creation (4x Morning & Evening)",
+      "title": "Testimony of Tawhid Before Allah and His Creation",
       "meaning": "O Allah, verily I have reached the morning (or evening) and call on You to witness, and I call on the bearers of Your Throne, Your angels, and all of Your creation to witness that You are Allah, none has the right to be worshipped except You alone, without partner, and that Muhammad is Your servant and Messenger.",
-      "sourceLabel": "Hisn al-Muslim | Abu Dawud, Adab 110; At-Tirmidhi"
+      "sourceLabel": "Hisn al-Muslim | Abu Dawud, Adab 110; At-Tirmidhi",
+      "repeatLabel": "4 times morning & evening"
     },
     {
       "id": 191,
@@ -1238,9 +1245,10 @@
     },
     {
       "id": 193,
-      "title": "Hasbiyallahu Dhikr (7x Morning & Evening)",
+      "title": "Hasbiyallahu Dhikr",
       "meaning": "Sufficient for me is Allah; there is no deity except Him. On Him I have relied, and He is the Lord of the Great Throne.",
-      "sourceLabel": "Hisn al-Muslim | Abu Dawud, Adab 110 (At-Tawbah 129)"
+      "sourceLabel": "Hisn al-Muslim | Abu Dawud, Adab 110 (At-Tawbah 129)",
+      "repeatLabel": "7 times morning & evening"
     },
     {
       "id": 194,
@@ -1252,7 +1260,8 @@
       "id": 195,
       "title": "Whenever the Messenger of Allah (may Allah’s peace and blessings be upon him) went to his bed, he would blow into his hands, recite the Mu‘awwidhāt, and then pass his hands over his body",
       "meaning": "Whenever the Prophet (may Allah's peace and blessings be upon him) went to his bed every night, he would join his hands together, blow into them, and recite in them Sūrat al-Ikhlās, Sūrat al-Falaq, and Sūrat An-Nās. He would then pass his hands over as much of his body as he could reach, beginning from his head, face, and the front of his body. He would do this three times.",
-      "sourceLabel": "Narrated by Bukhari • Authentic hadith"
+      "sourceLabel": "Narrated by Bukhari • Authentic hadith",
+      "repeatLabel": "3 times before sleep"
     },
     {
       "id": 196,
@@ -1270,7 +1279,8 @@
       "id": 198,
       "title": "Let me guide you to something better than what you asked for. When you go to bed, say ‘Subhān Allah' (glory be to Allah) thirty-three times, ‘Alhamdulillāh' (praise be to Allah) thirty-three times, and ‘Allāhu Akbar' (Allah is the Most Great) thirty-four times. This is better for you than a servant",
       "meaning": "Let me guide you to something better than what you asked for. When you go to bed, say ‘Subhān Allah' (glory be to Allah) thirty-three times, ‘Alhamdulillāh' (praise be to Allah) thirty-three times, and ‘Allāhu Akbar' (Allah is the Most Great) thirty-four times. This is better for you than a servant.",
-      "sourceLabel": "Agreed upon • Authentic"
+      "sourceLabel": "Agreed upon • Authentic",
+      "repeatLabel": "33× Subhānallāh, 33× Alhamdulillāh, 34× Allāhu Akbar"
     },
     {
       "id": 199,
@@ -1498,7 +1508,8 @@
       "id": 236,
       "title": "There are certain things, the sayer of which – or the performer of which – after every prescribed prayer will never be disappointed: Tasbīh (saying 'Subhānallāh') thirty-three times, Tahmīd (saying 'Al-hamdulillāh') thirty-three times, and Takbīr (saying 'Allāhu Akbar') thirty-four times",
       "meaning": "There are certain things, the sayer of which – or the performer of which – after every prescribed prayer will never be disappointed: Tasbīh (saying 'Subhānallāh') thirty-three times, Tahmīd (saying 'Al-hamdulillāh') thirty-three times, and Takbīr (saying 'Allāhu Akbar') thirty-four times.",
-      "sourceLabel": "Narrated by Muslim • Authentic"
+      "sourceLabel": "Narrated by Muslim • Authentic",
+      "repeatLabel": "After each obligatory prayer: 33× Subhānallāh, 33× Alhamdulillāh, 34× Allāhu Akbar"
     },
     {
       "id": 237,
@@ -1564,7 +1575,8 @@
       "id": 247,
       "title": "When the Messenger of Allah (may Allah's peace and blessings be upon him) got up to pray at night, he would make Takbīr and then say: Glory be to You, O Allah, and praise. Blessed is Your name, exalted is Your greatness, and there is nothing worthy of worship but You",
       "meaning": "I seek refuge in Allah, the All-Hearing and All-Knowing, from the accursed Devil, from his evil suggestions, blowing, and spitting.",
-      "sourceLabel": "Narrated by Ibn Majah - An-Nasaa’i - Narrated by Abu Daoud - Narrated by Ahmad • Authentic hadith"
+      "sourceLabel": "Narrated by Ibn Majah - An-Nasaa’i - Narrated by Abu Daoud - Narrated by Ahmad • Authentic hadith",
+      "repeatLabel": "3× Lā ilāha illallāh, 3× Allāhu Akbar kabīrā"
     },
     {
       "id": 248,
@@ -1624,13 +1636,15 @@
       "id": 257,
       "title": "Allahumma anta as-salām wa minka as-salām, tabārakta yadha al-jalāl wa al-ikrām",
       "meaning": "You say: Astaghfirullāh, astaghfirullāh (I seek forgiveness from Allah, I seek forgiveness from Allah).",
-      "sourceLabel": "Narrated by Muslim • Authentic"
+      "sourceLabel": "Narrated by Muslim • Authentic",
+      "repeatLabel": "3× Astaghfirullāh"
     },
     {
       "id": 258,
       "title": "Whoever glorifies Allah directly after each prayer thirty-three times, praises Allah thirty-three times, and proclaims the greatness of Allah thirty-three times, these are ninety-nine, and completes one hundred by saying: La ilāha illallāh wahdahu la sharīka lah, lahu al-mulku wa lahu al-hamdu wa huwa ‘ala kulli shay’in qadīr (There is no god except Allah. He is One and has no partner with Him. To Him belongs sovereignty and to Him belongs praise, and He is Omnipotent over everything), his sins will be forgiven even if they are like the sea foam",
       "meaning": "Whoever glorifies Allah directly after each prayer thirty-three times, praises Allah thirty-three times, and proclaims the greatness of Allah thirty-three times, these are ninety-nine, and completes one hundred by saying: La ilāha illallāh wahdahu la sharīka lah, lahu al-mulku wa lahu al-hamdu wa huwa ‘ala kulli shay’in qadīr (There is no god except Allah. He is One and has no partner with Him. To Him belongs sovereignty and to Him belongs praise, and He is Omnipotent over everything), his sins will be forgiven even if they are like the sea foam.",
-      "sourceLabel": "Narrated by Muslim • Authentic"
+      "sourceLabel": "Narrated by Muslim • Authentic",
+      "repeatLabel": "After each prayer: 33× Subhānallāh, 33× Alhamdulillāh, 33× Allāhu Akbar + Tahlīl (100)"
     },
     {
       "id": 259,
@@ -1706,9 +1720,10 @@
     },
     {
       "id": 271,
-      "title": "Dhikr After Witr Prayer (3x)",
+      "title": "Dhikr After Witr Prayer",
       "meaning": "Glory be to the Sovereign, the Most Holy.",
-      "sourceLabel": "Hisn al-Muslim | Abu Dawud, Witr 5; An-Nasa'i"
+      "sourceLabel": "Hisn al-Muslim | Abu Dawud, Witr 5; An-Nasa'i",
+      "repeatLabel": "3 times"
     },
     {
       "id": 272,
@@ -1780,7 +1795,8 @@
       "id": 283,
       "title": "O Messenger of Allah, the properties (livestock) have perished and the roads have been cut off. So supplicate Allah to send us rain",
       "meaning": "I do not know.",
-      "sourceLabel": "Agreed upon • Authentic"
+      "sourceLabel": "Agreed upon • Authentic",
+      "repeatLabel": "3 times"
     },
     {
       "id": 284,
@@ -1798,7 +1814,8 @@
       "id": 286,
       "title": "A mount was brought to ‘Ali (may Allah be pleased with him) to ride on, and when he put his foot in the stirrup, he said: In the name of Allah",
       "meaning": "Your Lord, the Exalted, is pleased when His slave seeks His forgiveness; he (the slave) knows that none can forgive sins except Allah.",
-      "sourceLabel": "Narrated by At-Termedhy - Narrated by Abu Daoud - Narrated by Ahmad • Authentic hadith"
+      "sourceLabel": "Narrated by At-Termedhy - Narrated by Abu Daoud - Narrated by Ahmad • Authentic hadith",
+      "repeatLabel": "3× Alhamdulillāh, 3× Allāhu Akbar"
     },
     {
       "id": 287,
@@ -1828,7 +1845,8 @@
       "id": 291,
       "title": "Whenever the Messenger of Allah (may Allah's peace and blessings be upon him) mounted his camel while setting out on a journey, he would say Takbīr three times and then say: Glory be to the One who subdued this (ride) for us and we were not ourselves powerful enough to use it as a ride, and to our Lord we shall, indeed, return",
       "meaning": "Whenever he returned from battles, Hajj or ‘Umrah.",
-      "sourceLabel": "Narrated by Muslim • Authentic hadith"
+      "sourceLabel": "Narrated by Muslim • Authentic hadith",
+      "repeatLabel": "3× Allāhu Akbar"
     },
     {
       "id": 292,
@@ -1852,7 +1870,8 @@
       "id": 295,
       "title": "O Allah, have mercy on those who shaved their heads. They said: And those who shortened their hair, O Messenger of Allah? He said: O Allah, have mercy on those who shaved their heads. They said: And those who shortened their hair, O Messenger of Allah? He said: O Allah, have mercy on those who shaved their heads. They said: And those who shortened their hair, O Messenger of Allah? He said: And those who shortened their hair",
       "meaning": "And those who shortened their hair.",
-      "sourceLabel": "Narrated by Bukhari & Muslim • Authentic hadith"
+      "sourceLabel": "Narrated by Bukhari & Muslim • Authentic hadith",
+      "repeatLabel": "3 times"
     },
     {
       "id": 296,
@@ -2008,7 +2027,8 @@
       "id": 321,
       "title": "That is Satan who is known as Khinzab. If you perceive his effect, seek refuge with Allah from him and spit three times to your left",
       "meaning": "That is Satan who is known as Khinzab. If you perceive his effect, seek refuge with Allah from him and spit three times to your left.",
-      "sourceLabel": "Narrated by Muslim • Authentic"
+      "sourceLabel": "Narrated by Muslim • Authentic",
+      "repeatLabel": "3 times"
     },
     {
       "id": 322,
@@ -2086,7 +2106,8 @@
       "id": 334,
       "title": "Put your hand on the part of your body where you feel the pain and say: 'Bismillāh (In the name of Allah)' three times; then say seven times: 'A‘ūdhu billāhi wa qudratihi min sharri mā ajidu wa uhādhir (I seek refuge with Allah and His power from the evil that I find and fear).'",
       "meaning": "Put your hand on the part of your body where you feel the pain and say: 'Bismillāh (In the name of Allah)' three times; then say seven times: 'A‘ūdhu billāhi wa qudratihi min sharri mā ajidu wa uhādhir (I seek refuge with Allah and His power from the evil that I find and fear).'",
-      "sourceLabel": "Narrated by Muslim • Authentic"
+      "sourceLabel": "Narrated by Muslim • Authentic",
+      "repeatLabel": "3× Bismillāh, 7× supplication"
     },
     {
       "id": 335,
@@ -2120,9 +2141,10 @@
     },
     {
       "id": 340,
-      "title": "Supplication for Healing the Sick (7x)",
+      "title": "Supplication for Healing the Sick",
       "meaning": "I ask Allah the Almighty, Lord of the Mighty Throne, to heal you.",
-      "sourceLabel": "Hisn al-Muslim | Abu Dawud, Jana'iz 8; At-Tirmidhi, Tibb 32"
+      "sourceLabel": "Hisn al-Muslim | Abu Dawud, Jana'iz 8; At-Tirmidhi, Tibb 32",
+      "repeatLabel": "7 times"
     },
     {
       "id": 341,
@@ -2380,7 +2402,8 @@
       "id": 383,
       "title": "Is anyone of you unable to earn a thousand good deeds every day?",
       "meaning": "He glorifies Allah a hundred times, a thousand good deeds will be recorded for him, or a thousand sins will be erased from his record.",
-      "sourceLabel": "Narrated by Muslim • Authentic"
+      "sourceLabel": "Narrated by Muslim • Authentic",
+      "repeatLabel": "100 times a day"
     },
     {
       "id": 384,
@@ -2494,13 +2517,15 @@
       "id": 402,
       "title": "Whoever says ‘subhān Allah wa bihamdih (glory be to Allah, and praise be to Him)’ one hundred times a day, his sins will be erased, even if they were as much as the foam of the sea",
       "meaning": "Whoever says ‘subhān Allah wa bihamdih (glory be to Allah, and praise be to Him)’ one hundred times a day, his sins will be erased, even if they were as much as the foam of the sea.",
-      "sourceLabel": "Agreed upon • Authentic"
+      "sourceLabel": "Agreed upon • Authentic",
+      "repeatLabel": "100 times a day"
     },
     {
       "id": 403,
       "title": "Whoever says ten times",
       "meaning": "Whoever says ten times ‘Lā ilāha illa Allah wahdahu lā sharīka lahu, lahu al-mulku wa lahu al-hamdu, wa huwa ‘ala kulli shay’in qadīr (There is no god but Allah, alone, with no partner; to Him belongs the dominion, and praise is due to Him, and He has power over all things)' will be the same (in reward) as the one who emancipated four slaves from the children of Ishmael.",
-      "sourceLabel": "Agreed upon • Authentic"
+      "sourceLabel": "Agreed upon • Authentic",
+      "repeatLabel": "10 times"
     },
     {
       "id": 404,
@@ -2572,7 +2597,8 @@
       "id": 415,
       "title": "When the Prophet (may Allah’s peace and blessings be upon him) went to bed every night, he would join his palms together and blow into them and recite the Surahs al-Ikhlās, al-Falaq, and an-Nās,",
       "meaning": "‘Ā’ishah (may Allah be pleased with her) reported: When the Prophet (may Allah’s peace and blessings be upon him) went to bed every night, he would join his palms together and blow into them and recite the Surahs al-Ikhlās, al-Falaq, and an-Nās, and then he would wipe with his hands over as many parts of his body as he could, starting with his head, face, and the front of his body. He used to do that three times.",
-      "sourceLabel": "Narrated by Al-Bukhāri • Authentic"
+      "sourceLabel": "Narrated by Al-Bukhāri • Authentic",
+      "repeatLabel": "3 times before sleep"
     },
     {
       "id": 416,

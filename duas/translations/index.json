@@ -1,7 +1,7 @@
 {
   "version": "1.0.0",
-  "updatedAt": "2026-12-27T21:59:00.296Z",
-  "contentHash": "c0a0c1e0355bc1835f2946fa9ab765d7f3ffa7efb466538c36b41c238735594f",
+  "updatedAt": "2026-12-28T22:37:45.899627Z",
+  "contentHash": "6419aa68f4c68feb80911f8e60c4521b322e71fad2628d63b16ab32b76124ca9",
   "translations": [
     {
       "id": "tr",
@@ -11,9 +11,10 @@
       "direction": "ltr",
       "isDefaultForLanguage": true,
       "duaCount": 436,
-      "version": "1.0.0",
-      "contentHash": "78bfc75a41cbab347b2d30a77474a2f7b3e703a2d8667279510ddc0ee2124c2b",
-      "file": "translations/tr.json"
+      "version": "1.0.1",
+      "contentHash": "cb2d6433abe0a8de287a6c837ba937b93508bd4a5a575055512a05695c0d84c3",
+      "file": "translations/tr.json",
+      "sizeBytes": 247731
     },
     {
       "id": "en",
@@ -23,9 +24,11 @@
       "direction": "ltr",
       "isDefaultForLanguage": true,
       "duaCount": 436,
-      "version": "1.0.0",
-      "contentHash": "72a1980e83288fc81dcb3273e128de77dbd9e7fcedd1610b56684acffa1bce90",
-      "file": "translations/en.json"
+      "version": "1.0.1",
+      "contentHash": "cb3f3a872efb831869a1a2494239403e1c966065aefa60a37dfff18b99c9d90c",
+      "file": "translations/en.json",
+      "sizeBytes": 253001
     }
-  ]
+  ],
+  "coreSizeBytes": 236672
 }
